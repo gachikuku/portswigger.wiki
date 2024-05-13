@@ -1,1 +1,1 @@
-Wiki for the Portswigger's Web Security Academy: https://portswigger.net/web-security/
+Wiki for the Portswigger Web Security Academy: https://portswigger.net/web-security/
