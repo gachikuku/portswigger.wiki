@@ -1,4 +1,4 @@
-All labs
+All labs:
 * [[SQL injection]]
 * [[]]
 * [[]]
