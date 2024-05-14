@@ -9,7 +9,7 @@
     'OR 1=1 --
     ```
 
-- NOTE
+- NOTE<br>
     Single quote **'** escapes the quotes and -- adds comments after anything else!
     <br>`sqlmap -u <URL> --batch` revealed that the DBMS was PostgreSQL.
 
