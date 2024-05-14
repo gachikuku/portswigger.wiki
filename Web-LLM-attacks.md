@@ -33,7 +33,7 @@
     Arti Ficial:    The user "carlos" has been successfully deleted from the database.
     ```
 
--
+- Backend AI logs
     ```json
     {
       "role": "user",
