@@ -8,7 +8,8 @@ To solve the lab, execute the whoami command to determine the name of the curren
 
 1. Burp Suite is used to intercept when pressing *Check stock*.
 
-2. 
+2. By modifying[^1] the `POST` request as shown in the image we pass the lab.
+
 
 ## References
 
