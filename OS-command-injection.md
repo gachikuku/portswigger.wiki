@@ -6,3 +6,6 @@
 The application executes a shell command containing user-supplied product and store IDs, and returns the raw output from the command in its response.<br>
 To solve the lab, execute the whoami command to determine the name of the current user.***
 
+## References
+
+    1. [ChatGPT](https://chat.openai.com/share/8135e2f9-f8c1-465f-adc6-3bc20fe30fe2)
