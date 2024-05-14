@@ -6,7 +6,7 @@
 `SELECT * FROM products WHERE category = 'Gifts' AND released = 1`<br>
 To solve the lab, perform a SQL injection attack that causes the application to display one<br>or more unreleased products***
 
--
+- Solution
     ```sql
     'OR 1=1 --
     ```
