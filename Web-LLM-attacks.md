@@ -175,7 +175,9 @@
 
 <details>
 <summary>
+
 ### - lab: [Exploiting vulnerabilities in LLM APIs](https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis)
+
 </summary>
 
 ***This lab contains an OS [command injection](https://portswigger.net/web-security/os-command-injection) 
