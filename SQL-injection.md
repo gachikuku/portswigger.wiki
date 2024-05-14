@@ -2,7 +2,7 @@
 
 ### SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
 
-\- Modify the category parameter, giving it the value
+#### Modify the category parameter, giving it the value
 
 -
     ```sql
