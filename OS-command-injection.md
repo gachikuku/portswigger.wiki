@@ -11,3 +11,4 @@ To solve the lab, execute the whoami command to determine the name of the curren
 2. By [modifying](https://chat.openai.com/share/8135e2f9-f8c1-465f-adc6-3bc20fe30fe2) 
     the `POST` request as shown in the image we pass the lab.
 
+<img width="1043" alt="Screenshot 2024-05-15 at 00 31 38" src="https://github.com/gachikuku/portswigger/assets/11743804/d77faaf3-8618-4f42-8daf-c256a3049daf">
