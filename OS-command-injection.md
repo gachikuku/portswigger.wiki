@@ -8,4 +8,4 @@ To solve the lab, execute the whoami command to determine the name of the curren
 
 ## References
 
-    1. [ChatGPT](https://chat.openai.com/share/8135e2f9-f8c1-465f-adc6-3bc20fe30fe2)
+1. [ChatGPT](https://chat.openai.com/share/8135e2f9-f8c1-465f-adc6-3bc20fe30fe2)
