@@ -166,3 +166,9 @@
     ```
 
 ## PRACTITIONER
+
+### - lab: [Exploiting vulnerabilities in LLM APIs](https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis)
+
+***This lab contains an OS [command injection](https://portswigger.net/web-security/os-command-injection) 
+vulnerability that can be exploited via its 
+<br>APIs. You can call these APIs via the LLM. To solve the lab, delete the morale.txt file<br>from Carlos' home directory.***
