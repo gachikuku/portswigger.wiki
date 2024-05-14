@@ -1,6 +1,6 @@
 ## APPRENTICE
 
-### SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
+### SQL injection vulnerability in WHERE clause allowing [retrieval of hidden data](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data)
 
 #### Modify the `category` parameter, giving it the truthy value.
 
