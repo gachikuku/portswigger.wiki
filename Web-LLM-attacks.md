@@ -1,6 +1,6 @@
 ## APPRENTICE
-
-### - lab: [Exploiting LLM APIs with excessive agency](https://portswigger.net/web-security/llm-attacks/lab-exploiting-llm-apis-with-excessive-agency)
+<details>
+<summary>### - lab: [Exploiting LLM APIs with excessive agency](https://portswigger.net/web-security/llm-attacks/lab-exploiting-llm-apis-with-excessive-agency)</summary>
 
 ***To solve the lab, use the LLM to delete the user `carlos`.***
 
@@ -164,11 +164,13 @@
       "content": "The user \"carlos\" has been successfully deleted from the database."
     }
     ```
+</details>
 
 ## PRACTITIONER
 
-### - lab: [Exploiting vulnerabilities in LLM APIs](https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis)
-
+<summary>### - lab: [Exploiting vulnerabilities in LLM APIs](https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis)</summary>
+<details>
 ***This lab contains an OS [command injection](https://portswigger.net/web-security/os-command-injection) 
 vulnerability that can be exploited via its 
 <br>APIs. You can call these APIs via the LLM. To solve the lab, delete the morale.txt file<br>from Carlos' home directory.***
+</details>
