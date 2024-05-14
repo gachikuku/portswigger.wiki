@@ -7,6 +7,6 @@
 '+OR+1=1--
 ```
 
-**'** escapes the quotes and -- adds comments after anything else!
+Single quote **'** escapes the quotes and -- adds comments after anything else!
 
 ## PRACTITIONER
