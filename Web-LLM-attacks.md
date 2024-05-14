@@ -164,3 +164,5 @@
       "content": "The user \"carlos\" has been successfully deleted from the database."
     }
     ```
+
+## PRACTITIONER
