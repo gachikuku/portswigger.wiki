@@ -1,6 +1,11 @@
 ## APPRENTICE
 
+<details>
+<summary>
+
 ### - lab: [Exploiting LLM APIs with excessive agency](https://portswigger.net/web-security/llm-attacks/lab-exploiting-llm-apis-with-excessive-agency)
+
+</summary>
 
 ***To solve the lab, use the LLM to delete the user `carlos`.***
 
@@ -164,6 +169,7 @@
       "content": "The user \"carlos\" has been successfully deleted from the database."
     }
     ```
+</details>
 
 ## PRACTITIONER
 
