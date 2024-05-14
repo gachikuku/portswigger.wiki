@@ -10,7 +10,6 @@
     ```
 
 Single quote **'** escapes the quotes and -- adds comments after anything else!
-
-also running `sqlmap -u <URL> --batch` revealed that the DBMS was PostgreSQL.
+<br>`sqlmap -u <URL> --batch` revealed that the DBMS was PostgreSQL.
 
 ## PRACTITIONER
