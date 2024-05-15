@@ -1,6 +1,3 @@
-Solarized dark             |  Solarized Ocean
-:-------------------------:|:-------------------------:
-<img width="346" alt="Screenshot 2024-05-15 at 17 07 46" src="https://github.com/gachikuku/portswigger/assets/11743804/3a030697-65f9-442c-9474-da34d734ef23">  |  ![](https://github.com/altercation/solarized/raw/master/img/solarized-fontsamples-dark.png)
 
 ## APPRENTICE
 
@@ -18,8 +15,10 @@ Solarized dark             |  Solarized Ocean
 1. Burp Suite is used to intercept when pressing *Check stock*.
 
 2. By modifying the `POST` request as shown below, we pass the lab.
+    Solarized dark             |  Solarized Ocean
+    :-------------------------:|:-------------------------:
+    <img width="346" alt="Screenshot 2024-05-15 at 17 07 46" src="https://github.com/gachikuku/portswigger/assets/11743804/3a030697-65f9-442c-9474-da34d734ef23">  | <img width="532" alt="Screenshot 2024-05-15 at 17 08 36" src="https://github.com/gachikuku/portswigger/assets/11743804/953cacef-2d13-42ae-bde0-9663ecfd904a">
 
-<img width="532" alt="Screenshot 2024-05-15 at 17 08 36" src="https://github.com/gachikuku/portswigger/assets/11743804/953cacef-2d13-42ae-bde0-9663ecfd904a">
 
 3. Result
 <img width="1005" alt="Screenshot 2024-05-15 at 17 10 58" src="https://github.com/gachikuku/portswigger/assets/11743804/3e16bfe8-1681-4038-9348-6c9f2087fca0">
