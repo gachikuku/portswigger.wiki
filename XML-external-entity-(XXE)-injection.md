@@ -19,8 +19,7 @@ Solarized dark             |  Solarized Ocean
 
 2. By modifying the `POST` request as shown below, we pass the lab.
 
-        
-<img width="1043" alt="Screenshot 2024-05-15 at 00 31 38" src="https://github.com/gachikuku/portswigger/assets/11743804/126576c4-398d-4307-86a0-0334b0c478fb">
+
 
 </details>
 
