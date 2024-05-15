@@ -21,7 +21,6 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
     ```
 
 </details>
-
 <details>
 <summary>
 
