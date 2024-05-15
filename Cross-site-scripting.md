@@ -22,5 +22,28 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
 
 </details>
 
+<details>
+<summary>
+
+### Lab: [Stored XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded)
+
+</summary>
+
+***This lab contains a [stored cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/stored)
+vulnerability in the comment functionality.<br>
+To solve this lab, submit a comment that calls the `alert` function when the blog post is<br>
+viewed.***
+
+- Simply make a comment
+    ```html
+    <script>alert(1)</script>
+    ```
+
+- Note
+    Stored XSS is in the database so it will not be immediately visible.<br>
+    So when viewing the blog post again `alert(1)` will be displayed.
+
+</details>
+
 ## PRACTITIONER
 
