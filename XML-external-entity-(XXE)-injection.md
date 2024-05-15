@@ -12,7 +12,7 @@ Solarized dark             |  Solarized Ocean
 </summary>
 
 ***This lab has a "Check stock" feature that parses XML input and returns any unexpected<br>values in the response.<br>
-    To solve the lab, inject an XML external entity to retrieve the contents of the `/etc<br>/passwd` file.***
+    To solve the lab, inject an XML external entity to retrieve the contents of the `/etc/passwd` file.***
 
 1. Burp Suite is used to intercept when pressing *Check stock*.
 
