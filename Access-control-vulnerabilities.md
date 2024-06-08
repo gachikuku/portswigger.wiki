@@ -37,4 +37,9 @@ Solve the lab by deleting the user `carlos`.***
 ***This lab has an unprotected admin panel. It's located at an unpredictable location, but the location is disclosed somewhere in the application.<br>
 Solve the lab by accessing the admin panel, and using it to delete the user `carlos`.***
 
+- Solution 
+
+    Checking source `view-source:https://<uuid>.web-security-academy.net/`.<br>
+    We get an interisting endpoint `/admin-7eqvdh` and poor carlos gets deleted.
+
 </details>
