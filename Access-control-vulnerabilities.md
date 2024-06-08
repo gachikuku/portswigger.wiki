@@ -43,3 +43,16 @@ Solve the lab by accessing the admin panel, and using it to delete the user `car
     We get an interisting endpoint `/admin-7eqvdh` and poor carlos gets deleted.
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [User role controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter)
+
+</summary>
+
+***This lab has an admin panel at `/admin`, which identifies administrators using a forgeable cookie.<br>
+Solve the lab by accessing the admin panel and using it to delete the user `carlos`.<br>
+You can log in to your own account using the following credentials: `wiener:peter`***
+
+</details>
