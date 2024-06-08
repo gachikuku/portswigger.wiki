@@ -55,4 +55,11 @@ Solve the lab by accessing the admin panel, and using it to delete the user `car
 Solve the lab by accessing the admin panel and using it to delete the user `carlos`.<br>
 You can log in to your own account using the following credentials: `wiener:peter`***
 
+- Solution
+
+    1. Log on with `wiener:peter`.
+    2. Chrome: ⌘ +⌥ +I Application panel, cookies section we notice a cookie.
+    3. Setting `Admin`, from `false` to `true` under the currect session cookie <br>
+       and refreshing we get to access the *Admin panel* and delete `carlos`.
+
 </details>
