@@ -15,11 +15,9 @@ Solve the lab by deleting the user `carlos`.***
     ```
     ffuf -u 'https://<uuid>.web-security-academy.net/FUZZ' \
          -w wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt
-    ```
 
-    After running the above command we get an interisting endpoint.
+    ...
 
-    ```
     login                   [Status: 200, Size: 3133, Words: 1309, Lines: 64, Duration: 65ms]
     login/                  [Status: 200, Size: 3133, Words: 1309, Lines: 64, Duration: 63ms]
     logout                  [Status: 302, Size: 0, Words: 1, Lines: 1, Duration: 64ms]
