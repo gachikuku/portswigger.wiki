@@ -27,3 +27,14 @@ Solve the lab by deleting the user `carlos`.***
 
 </details>
 
+<details>
+<summary>
+
+### Lab: [Unprotected admin functionality with unpredictable URL](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url)
+
+</summary>
+
+***This lab has an unprotected admin panel. It's located at an unpredictable location, but the location is disclosed somewhere in the application.<br>
+Solve the lab by accessing the admin panel, and using it to delete the user `carlos`.***
+
+</details>
