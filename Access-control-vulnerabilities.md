@@ -63,3 +63,16 @@ You can log in to your own account using the following credentials: `wiener:pete
        and refreshing `⌘+R` we get to access the *Admin panel* and delete `carlos`.
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [User role can be modified in user profile](https://portswigger.net/web-security/access-control/lab-user-role-can-be-modified-in-user-profile)
+
+</summary>
+
+***This lab has an admin panel at `/admin`. It's only accessible to logged-in users with a `roleid` of 2.<br>
+Solve the lab by accessing the admin panel and using it to delete the user `carlos`.<br>
+You can log in to your own account using the following credentials: `wiener:peter`***
+
+</details>
