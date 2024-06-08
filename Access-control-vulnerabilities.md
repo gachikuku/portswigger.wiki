@@ -25,7 +25,7 @@ Solve the lab by deleting the user `carlos`.***
     robots.txt              [Status: 200, Size: 45, Words: 3, Lines: 3, Duration: 72ms]
     ```
 
-    Looking the `/robots.txt` endpoint we get `Disallow: /administrator-panel`.
+    Looking at the `/robots.txt` endpoint we get `Disallow: /administrator-panel`.<br>
     After accessing the admin panel we are able to delete poor carlos.
 
 
