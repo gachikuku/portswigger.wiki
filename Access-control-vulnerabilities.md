@@ -14,7 +14,7 @@ Solve the lab by deleting the user `carlos`.***
 
     ```
     ffuf -u 'https://<uuid>.web-security-academy.net/FUZZ' \
-         -w Developer/wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt
+         -w wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt
     ```
 
     After running the above command we get an interisting endpoint.
