@@ -18,10 +18,6 @@ Solve the lab by deleting the user `carlos`.***
 
     ...
 
-    login                   [Status: 200, Size: 3133, Words: 1309, Lines: 64, Duration: 65ms]
-    login/                  [Status: 200, Size: 3133, Words: 1309, Lines: 64, Duration: 63ms]
-    logout                  [Status: 302, Size: 0, Words: 1, Lines: 1, Duration: 64ms]
-    logout/                 [Status: 302, Size: 0, Words: 1, Lines: 1, Duration: 64ms]
     robots.txt              [Status: 200, Size: 45, Words: 3, Lines: 3, Duration: 72ms]
     ```
 
