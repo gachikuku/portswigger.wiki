@@ -14,7 +14,7 @@ Solve the lab by deleting the user `carlos`.***
 
 ```
 ffuf -u 'https://0afe00d1039a61c7833cdd5d00f300a6.web-security-academy.net/FUZZ' \
-            -w Developer/wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt
+     -w Developer/wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt
 ```
 
 
