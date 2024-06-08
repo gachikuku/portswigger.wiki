@@ -60,6 +60,6 @@ You can log in to your own account using the following credentials: `wiener:pete
     1. Log on with `wiener:peter`.
     2. Chrome: `⌘+⌥+I`, Application panel, cookies section we notice a cookie with a boolean.
     3. Setting `Admin`, from `false` to `true` under the currect session cookie <br>
-       and refreshing (`⌘+R`) we get to access the *Admin panel* and delete `carlos`.
+       and refreshing `⌘+R` we get to access the *Admin panel* and delete `carlos`.
 
 </details>
