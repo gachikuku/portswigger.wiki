@@ -58,7 +58,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 - Solution
 
     1. Log on with `wiener:peter`.
-    2. Chrome: `⌘ +⌥ + I` Application panel, cookies section we notice a cookie.
+    2. Chrome: `⌘+⌥+I` Application panel, cookies section we notice a cookie.
     3. Setting `Admin`, from `false` to `true` under the currect session cookie <br>
        and refreshing we get to access the *Admin panel* and delete `carlos`.
 
