@@ -9,8 +9,7 @@
 
 \- **[Blaklis](https://discord.com/channels/777985331579453441/937771705957507162/1146157587302203562)**
 
-If for whatever reason you want to expand all the collapsed sections, <br>
-paste the command below in the Developer Console.
+### If for whatever reason you want to expand all the collapsed sections, paste the command below in the Developer Console.
 
 ```js
 document.querySelectorAll('details').forEach(detail => detail.open = true);
