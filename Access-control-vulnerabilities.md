@@ -198,7 +198,7 @@ Solve the lab by finding the password for the user `carlos`, and logging into th
     4. View downloaded file and log in as `carlos`.
 
 > NOTE:<br>
-> There may be a need to change a number in more than one *Request*.
+> There may be a need to change more than just one *Request*.
 
 </details>
 
