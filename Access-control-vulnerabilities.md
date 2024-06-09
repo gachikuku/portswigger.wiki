@@ -143,4 +143,9 @@ You can log in to your own account using the following credentials: `wiener:pete
     3. Send request to repeater `^ ⌘ R`. Observe the code `302` *Found*. Look through the *Response*.
     4. Sumbit `carlos`'s api key from the redirected *Response*.
 
+- Note
+
+    1. `carlos`'s api key is briefly leaked during the redirection.
+    2. Without an interception with a repeater for each *Request*, the leaked data would not have been captured.
+
 </details>
