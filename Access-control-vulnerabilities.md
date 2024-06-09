@@ -124,3 +124,16 @@ You can log in to your own account using the following credentials: `wiener:pete
     5. Retrieve and submit `carlos`'s API key.
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [User ID controlled by request parameter with data leakage in redirect](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect)
+
+</summary>
+
+***This lab contains an [access control](https://portswigger.net/web-security/access-control) vulnerability where sensitive information is leaked in the body of a redirect response.<br>
+To solve the lab, obtain the API key for the user `carlos` and submit it as the solution.<br>
+You can log in to your own account using the following credentials: `wiener:peter`***
+
+</details>
