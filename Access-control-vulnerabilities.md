@@ -80,7 +80,7 @@ You can log in to your own account using the following credentials: `wiener:pete
     1. Log in with `wiener:peter`.
     2. Use Burp to intercept the *Update email* functionality.
     3. Observe the `POST` request made. Send it to *repeater* `^+⌘+R` for further investigation.
-    4. Copy the fields from the json *Response* and change the `roleid` to 2 as described in the lab's description.
+    4. Copy the json fields from *Response* to *Request* and set the `roleid` to 2 as described in the lab description.
     5. Refresh the page, and *Admin panel* is available. Delete poor carlos.
 
 </details>
