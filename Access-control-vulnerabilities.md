@@ -136,4 +136,11 @@ You can log in to your own account using the following credentials: `wiener:pete
 To solve the lab, obtain the API key for the user `carlos` and submit it as the solution.<br>
 You can log in to your own account using the following credentials: `wiener:peter`***
 
+- Solution
+
+    1. Log in with `wiener:peter`.
+    2. Change the *id* parementer to `carlos`. Intercept before sumbiting.
+    3. Send request to repeater `^ ⌘ R`. Observe the code `302` *Found*. Look through the *Response*.
+    4. Sumbit `carlos`'s api key from the redirected *Response*.
+
 </details>
