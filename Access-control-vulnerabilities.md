@@ -183,7 +183,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Lab: [Insecure direct object references](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
+### Lab: [Insecure direct object references (IDOR)](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
 
 </summary>
 
