@@ -12,7 +12,7 @@ Solve the lab by deleting the user `carlos`.***
 
 - Solution
 
-    ```
+    ```sh
     ffuf -u 'https://<uuid>.web-security-academy.net/FUZZ' \
          -w wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt
 
