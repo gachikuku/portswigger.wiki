@@ -103,3 +103,16 @@ You can log in to your own account using the following credentials: `wiener:pete
     3. Sumbit carlos's API Key.
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids)
+
+</summary>
+
+***This lab has a horizontal privilege escalation vulnerability on the user account page, but identifies users with GUIDs.<br>
+To solve the lab, find the GUID for `carlos`, then submit his API key as the solution.<br>
+You can log in to your own account using the following credentials: `wiener:peter`***
+
+</details>
