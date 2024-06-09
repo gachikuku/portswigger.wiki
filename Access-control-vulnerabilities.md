@@ -193,7 +193,7 @@ Solve the lab by finding the password for the user `carlos`, and logging into th
 - Solution
 
     1. Head over to *Live chat* functionality. Intercept before *View transcript*.
-    2. Ater couple *Requests*, there is a `GET` method for downloading transcripts.
+    2. After couple *Requests*, there is a `GET` method for downloading transcripts.
     3. Change the number in the `GET` *Request* endpoint.
     4. View downloaded file and log in as `carlos`.
 
