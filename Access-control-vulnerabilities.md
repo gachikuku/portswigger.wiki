@@ -164,7 +164,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 - Solution
 
     1. Log in with `wiener:peter`.
-    2. Fuzz the *id* paremeter.
+    2. Fuzz the *id* paremeter.<br>
     ```sh
     ffuf -u 'https://uuid.web-security-academy.net/my-account?id=FUZZ' \
          -w wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt -fc 302
