@@ -132,15 +132,9 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 </summary>
 
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
-
 ***This lab contains an [access control](https://portswigger.net/web-security/access-control) vulnerability where sensitive information is leaked in the body of a redirect response.<br>
 To solve the lab, obtain the API key for the user `carlos` and submit it as the solution.<br>
 You can log in to your own account using the following credentials: `wiener:peter`***
-
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
 
 - Solution
 
@@ -149,12 +143,9 @@ You can log in to your own account using the following credentials: `wiener:pete
     3. Send request to repeater `^ ⌘ R`. Observe the code `302` *Found*. Look through the *Response*.
     4. Sumbit `carlos`'s api key from the redirected *Response*.
 
->[!NOTE]
->`carlos`'s api key is briefly leaked during the redirection.
-  Without an interception with a repeater for each *Request*, the leaked data would not have been captured.
-
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
+> NOTE
+>`carlos`'s api key is briefly leaked during the redirection.<br>
+> Without an interception with a repeater for each *Request*, the leaked data would have been missed.
 
 
 </details>
