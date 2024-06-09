@@ -75,4 +75,12 @@ You can log in to your own account using the following credentials: `wiener:pete
 Solve the lab by accessing the admin panel and using it to delete the user `carlos`.<br>
 You can log in to your own account using the following credentials: `wiener:peter`***
 
+- Solution
+
+    1. Log in with `winer:peter`.
+    2. Use Burp to intercept the *Update email* functionality.
+    3. Observe the `POST` request made. Send it to *repeater*. `^+⌘+R` for further investigation.
+    4. Copy the fields from the json *Response* and change the `roleid` to 2 as described in the lab's description.
+    5. Refresh the page, and *Admin panel* is available. Delete poor carlos.
+
 </details>
