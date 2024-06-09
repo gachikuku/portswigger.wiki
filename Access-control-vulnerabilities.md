@@ -84,3 +84,16 @@ You can log in to your own account using the following credentials: `wiener:pete
     5. Refresh the page, and *Admin panel* is available. Delete poor carlos.
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [User ID controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter)
+
+</summary>
+
+***This lab has a horizontal privilege escalation vulnerability on the user account page.<br>
+To solve the lab, obtain the API key for the user `carlos` and submit it as the solution.<br>
+You can log in to your own account using the following credentials: `wiener:peter`***
+
+</details>
