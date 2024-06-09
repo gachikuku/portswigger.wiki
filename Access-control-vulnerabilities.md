@@ -179,3 +179,25 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [Insecure direct object references](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
+
+</summary>
+
+***This lab stores user chat logs directly on the server's file system, and retrieves them using static URLs.<br>
+Solve the lab by finding the password for the user `carlos`, and logging into their account.***
+
+- Solution
+
+    1. Head over to *Live chat* functionality. Intercept before *View transcript*.
+    2. Ater couple *Requests*, there is a `GET` method for downloading transcripts.
+    3. Change the number in the `GET` *Request* endpoint.
+    4. View downloaded file and log in as `carlos`.
+
+> NOTE:<br>
+> There may be a need to change a number in more than one *Request*.
+
+</details>
