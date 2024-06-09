@@ -144,8 +144,8 @@ You can log in to your own account using the following credentials: `wiener:pete
     4. Sumbit `carlos`'s api key from the redirected *Response*.
 
 > [!NOTE]
-> `carlos`'s api key is briefly leaked during the redirection.
-> Without an interception with a repeater for each *Request*, the leaked data would not have been captured.
+> `carlos`'s api key is briefly leaked during the redirection.<br>
+  Without an interception with a repeater for each *Request*, the leaked data would not have been captured.
 
 
 </details>
