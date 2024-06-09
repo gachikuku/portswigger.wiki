@@ -96,4 +96,10 @@ You can log in to your own account using the following credentials: `wiener:pete
 To solve the lab, obtain the API key for the user `carlos` and submit it as the solution.<br>
 You can log in to your own account using the following credentials: `wiener:peter`***
 
+- Solution
+
+    1. Log in with `wiener:peter`.
+    2. Notice the url parameter *id* is set to `wiener`. Change it to `carlos`.
+    3. Sumbit carlos's API Key.
+
 </details>
