@@ -1,4 +1,4 @@
-## [[Home]]
+<h2 align="center"><a href="https://github.com/gachikuku/portswigger/wiki">Home</a></h1>
 
 Server-side topics:
 * [[SQL injection]]
