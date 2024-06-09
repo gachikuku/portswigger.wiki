@@ -201,3 +201,17 @@ Solve the lab by finding the password for the user `carlos`, and logging into th
 > There may be a need to change a number in more than one *Request*.
 
 </details>
+
+
+## PRACTITIONER
+
+<details>
+<summary>
+
+### Lab: [URL-based access control can be circumvented](https://portswigger.net/web-security/access-control/lab-url-based-access-control-can-be-circumvented)
+
+</summary>
+
+******
+
+</details>
