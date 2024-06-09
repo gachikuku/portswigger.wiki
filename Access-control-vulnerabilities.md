@@ -165,15 +165,14 @@ You can log in to your own account using the following credentials: `wiener:pete
 
     1. Log in with `wiener:peter`.
     2. Fuzz the *id* paremeter.
-
     ```sh
     ffuf -u 'https://uuid.web-security-academy.net/my-account?id=FUZZ' \
          -w wordlist/SecLists/Fuzzing/fuzz-Bo0oM.txt -fc 302
+    
     ...
 
     administrator           [Status: 200, Size: 3825, Words: 1526, Lines: 71, Duration: 103ms]
     ```
-
     3. Use `administrator` in the *id* paramenter and sumbit.
     4. Password is masked. View-source `⌘ ⌥ U` and find the value of the masked password.
     5. Log out, and login with the `admin`'s credentials. Browse to *Admin panel* and delete `carlos`.
