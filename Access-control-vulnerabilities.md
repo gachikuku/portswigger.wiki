@@ -115,4 +115,11 @@ You can log in to your own account using the following credentials: `wiener:pete
 To solve the lab, find the GUID for `carlos`, then submit his API key as the solution.<br>
 You can log in to your own account using the following credentials: `wiener:peter`***
 
+- Solution
+
+    1. Log in with `wiener:peter`.
+    2. Browse each blog post.
+    3. We come across a blog post which `carlos` has made. When clicking on his name, his GUID is disclosed in the URL.
+    4. Browse back to *My account* and use `carlos`'s GUID in the url's *id* parementer in place of wiener's
+
 </details>
