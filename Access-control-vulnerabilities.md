@@ -149,3 +149,16 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [User ID controlled by request parameter with password disclosure](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure)
+
+</summary>
+
+***This lab has user account page that contains the current user's existing password, prefilled in a masked input.<br>
+To solve the lab, retrieve the administrator's password, then use it to delete the user `carlos`.<br>
+You can log in to your own account using the following credentials: `wiener:peter`***
+
+</details>
