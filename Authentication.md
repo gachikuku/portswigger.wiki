@@ -54,7 +54,7 @@
 - ***Your credentials: `wiener:peter`***
 - ***Victim's credentials `carlos:montoya`***
 
-- Solution
+- [Solution](https://portswigger.net/web-security/authentication/multi-factor#bypassing-two-factor-authentication)
 
     1. Log in as `wiener:peter`.
     2. Enter 2FA code.
