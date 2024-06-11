@@ -76,3 +76,21 @@
 ******
 
 </details>
+
+
+
+
+
+
+<details>
+<summary>
+  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+    <span>### Lab: <a href="https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic">2FA broken logic</a></span>
+    <span style="white-space: nowrap;">PRACTITIONER</span>
+  </div>
+</summary>
+
+******
+
+</details>
+
