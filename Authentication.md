@@ -35,7 +35,7 @@
         ```
     7. Boom
 
-> NOTE:
+> NOTE:<br>
 > Using `hydra` can be tricky to use. *View-source* `⌘ ⌥ U` when using `hydra`. <br>
 > For example is the method *http* or *https*, is the type of the input *user* or *username*?
 
