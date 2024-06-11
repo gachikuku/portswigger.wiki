@@ -3,7 +3,7 @@
 <details>
 <summary>
 
-### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) [APPRENTICE]
+### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) <span style="float: right;">[APPRENTICE]</span>
 
 </summary>
 
