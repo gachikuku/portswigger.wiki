@@ -29,7 +29,7 @@
         ```
 
 - NOTE:
-> Using `hydra` can be tricky. *View-source* when using `hydra`. <br>
-> For example the method is *http* or *https*, is it *user* or *username*?
+    > Using `hydra` can be tricky. *View-source* when using `hydra`. <br>
+    > For example the method is *http* or *https*, is it *user* or *username*?
 
 </details>
