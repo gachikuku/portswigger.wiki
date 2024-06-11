@@ -5,7 +5,8 @@
 
 ### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) [APPRENTICE]
 
-<h3 align="right"> meow </h3>
+<div style="text-align: right"> your-text-here </div>
+
 
 </summary>
 
