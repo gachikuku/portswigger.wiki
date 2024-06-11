@@ -28,9 +28,8 @@
         hydra -V -I -l meow -p passwords.txt uuid.web-security-academy.net https-post-form "/login:username=meow&password=^PASS^:Incorrect password" 
         ```
 
--
-    > NOTE:
-    > Using `hydra` can be tricky. *View-source* when using `hydra`. <br>
-    > For example the method is *http* or *https*, is it *user* or *username*?
+- NOTE:
+> Using `hydra` can be tricky. *View-source* when using `hydra`. <br>
+> For example the method is *http* or *https*, is it *user* or *username*?
 
 </details>
