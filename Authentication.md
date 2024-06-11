@@ -1,7 +1,5 @@
 ## APPRENTICE
-
 ### password-based
-
 <details>
 <summary>
 
@@ -45,7 +43,6 @@
 </details>
 
 ### multi-factor
-
 <details>
 <summary>
 
@@ -69,9 +66,7 @@
 </details>
 
 ## PRACTITIONER
-
 ### multi-factor
-
 <details>
 <summary>
 
