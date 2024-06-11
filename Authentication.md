@@ -37,7 +37,7 @@
         ```
 
 - Note
-    > Using `hydra` can be tricky. *View-source* `⌘ ⌥ U` when using `hydra`. <br>
-    > For example the method is *http* or *https*, is it *user* or *username*?
+    > Using `hydra` can be tricky to use. *View-source* `⌘ ⌥ U` when using `hydra`. <br>
+    > For example is the method *http* or *https*, is it *user* or *username*?
 
 </details>
