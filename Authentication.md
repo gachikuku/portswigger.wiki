@@ -15,6 +15,8 @@
 ***To solve the lab, enumerate a valid username, brute-force this user's password, then access their account page.***
 
 - Solution
+
+
     
     1. 
         Find out the username.
@@ -29,7 +31,7 @@
         ```
 
 - Note
-    > Using `hydra` can be tricky. *View-source* when using `hydra`. <br>
+    > Using `hydra` can be tricky. *View-source* `⌘ ⌥ U` when using `hydra`. <br>
     > For example the method is *http* or *https*, is it *user* or *username*?
 
 </details>
