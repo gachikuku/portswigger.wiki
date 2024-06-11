@@ -1,11 +1,9 @@
-## APPRENTICE
-
-### password-based
+## password-based
 
 <details>
 <summary>
 
-#### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) [APPRENTICE]
+### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) [APPRENTICE]
 
 </summary>
 
@@ -44,12 +42,12 @@
 
 </details>
 
-### multi-factor
+## multi-factor
 
 <details>
 <summary>
 
-#### Lab: [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass)
+### Lab: [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) {APPRENTICE}
 
 </summary>
 
@@ -68,14 +66,10 @@
 
 </details>
 
-## PRACTITIONER
-
-### multi-factor
-
 <details>
 <summary>
 
-#### Lab: [2FA broken logic](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic)
+### Lab: [2FA broken logic](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic) *PRACTITIONER*
 
 </summary>
 
