@@ -1,9 +1,7 @@
-## APPRENTICE
-
 <details>
 <summary>
 
-### Lab: [Unprotected admin functionality](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality)
+### Apprentice: [Unprotected admin functionality](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality)
 
 </summary>
 
@@ -30,7 +28,7 @@ Solve the lab by deleting the user `carlos`.***
 <details>
 <summary>
 
-### Lab: [Unprotected admin functionality with unpredictable URL](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url)
+### Apprentice: [Unprotected admin functionality with unpredictable URL](https://portswigger.net/web-security/access-control/lab-unprotected-admin-functionality-with-unpredictable-url)
 
 </summary>
 
@@ -47,7 +45,7 @@ Solve the lab by accessing the admin panel, and using it to delete the user `car
 <details>
 <summary>
 
-### Lab: [User role controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter)
+### Apprentice: [User role controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-role-controlled-by-request-parameter)
 
 </summary>
 
@@ -67,7 +65,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Lab: [User role can be modified in user profile](https://portswigger.net/web-security/access-control/lab-user-role-can-be-modified-in-user-profile)
+### Apprentice: [User role can be modified in user profile](https://portswigger.net/web-security/access-control/lab-user-role-can-be-modified-in-user-profile)
 
 </summary>
 
@@ -88,7 +86,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Lab: [User ID controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter)
+### Apprentice: [User ID controlled by request parameter](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter)
 
 </summary>
 
@@ -107,7 +105,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Lab: [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids)
+### Apprentice: [User ID controlled by request parameter, with unpredictable user IDs](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-unpredictable-user-ids)
 
 </summary>
 
@@ -128,7 +126,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Lab: [User ID controlled by request parameter with data leakage in redirect](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect)
+### Apprentice: [User ID controlled by request parameter with data leakage in redirect](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-data-leakage-in-redirect)
 
 </summary>
 
@@ -153,7 +151,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Lab: [User ID controlled by request parameter with password disclosure](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure)
+### Apprentice: [User ID controlled by request parameter with password disclosure](https://portswigger.net/web-security/access-control/lab-user-id-controlled-by-request-parameter-with-password-disclosure)
 
 </summary>
 
@@ -183,7 +181,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Lab: [Insecure direct object references (IDOR)](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
+### Apprentice: [Insecure direct object references (IDOR)](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
 
 </summary>
 
@@ -202,13 +200,10 @@ Solve the lab by finding the password for the user `carlos`, and logging into th
 
 </details>
 
-
-## PRACTITIONER
-
 <details>
 <summary>
 
-### Lab: [URL-based access control can be circumvented](https://portswigger.net/web-security/access-control/lab-url-based-access-control-can-be-circumvented)
+### Practitioner: [URL-based access control can be circumvented](https://portswigger.net/web-security/access-control/lab-url-based-access-control-can-be-circumvented)
 
 </summary>
 
