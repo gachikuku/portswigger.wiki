@@ -63,3 +63,16 @@
     5. When prompted for 2FA verification, paste the url as if already logged in. `https://uuid.web-security-academy.net/my-account?id=carlos`
 
 </details>
+
+## PRACTITIONER
+
+<details>
+<summary>
+
+#### Lab: [2FA broken logic](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic)
+
+</summary>
+
+******
+
+</details>
