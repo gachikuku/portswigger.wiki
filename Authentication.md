@@ -57,7 +57,7 @@
 - Solution ([Explaination](https://portswigger.net/web-security/authentication/multi-factor#bypassing-two-factor-authentication))
 
     1. Log in as `wiener:peter`.
-    2. Enter 2FA code.
+    2. Enter 2FA code, sent via email.
     3. Notice the url once logged in as `wiener:peter`. `https://uuid.web-security-academy.net/my-account?id=wiener`
     4. Log out, and log back in as `carlos:montoya`.
     5. When prompted for 2FA verification, paste the url as if already logged in. `https://uuid.web-security-academy.net/my-account?id=carlos`
