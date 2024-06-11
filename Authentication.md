@@ -41,3 +41,25 @@
 > For example is the method *http* or *https*, is the type of the input *user* or *username*?
 
 </details>
+
+<details>
+<summary>
+
+### Lab: [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass)
+
+</summary>
+
+***This lab's two-factor authentication can be bypassed. You have already obtained a valid username and password, but do not have access to the user's 2FA verification code. To solve the lab, access Carlos's account page.***
+
+- ***Your credentials: `wiener:peter`***
+- ***Victim's credentials `carlos:montoya`***
+
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Enter 2FA code.
+    3. Notice the url once logged in as `wiener:peter`. `https://uuid.web-security-academy.net/my-account?id=wiener`
+    4. Log out, and log back in as `carlos:montoya`.
+    5. When prompted for 2FA verification, paste the url as if already logged in. `https://uuid.web-security-academy.net/my-account?id=carlos`
+
+</details>
