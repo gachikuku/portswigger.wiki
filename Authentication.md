@@ -47,7 +47,7 @@
 <details>
 <summary>
 
-### Apprentice: [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass) {APPRENTICE}
+### Apprentice: [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass)
 
 </summary>
 
@@ -69,7 +69,7 @@
 <details>
 <summary>
 
-### Practitioner: [2FA broken logic](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic) *PRACTITIONER*
+### Practitioner: [2FA broken logic](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic)
 
 </summary>
 
