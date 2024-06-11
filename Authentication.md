@@ -7,6 +7,7 @@
 
 <div style="text-align: right"> your-text-here </div>
 
+<h2 align="center"><a href="https://github.com/gachikuku/portswigger/wiki">Home</a></h1>
 
 </summary>
 
