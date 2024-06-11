@@ -1,9 +1,11 @@
 ## APPRENTICE
+
 ### password-based
+
 <details>
 <summary>
 
-#### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses)
+#### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) [APPRENTICE]
 
 </summary>
 
@@ -43,6 +45,7 @@
 </details>
 
 ### multi-factor
+
 <details>
 <summary>
 
@@ -66,7 +69,9 @@
 </details>
 
 ## PRACTITIONER
+
 ### multi-factor
+
 <details>
 <summary>
 
