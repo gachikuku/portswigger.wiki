@@ -1,9 +1,7 @@
-## APPRENTICE
-
 <details>
 <summary>
 
-### Lab: [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost)
+### Apprentice lab: [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost)
 
 </summary>
 
@@ -12,6 +10,4 @@
     at<br>`http://localhost/admin` and delete the user `carlos`.***
 
 </details>
-
-## PRACTITIONER
 
