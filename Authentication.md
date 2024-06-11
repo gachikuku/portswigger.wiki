@@ -5,6 +5,8 @@
 
 ### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) [APPRENTICE]
 
+<h3 align="right"> meow </h3>
+
 </summary>
 
 ***This lab is vulnerable to username enumeration and password brute-force attacks. It has an account with a predictable username and password, which can be found in the following wordlists:***
