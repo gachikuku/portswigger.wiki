@@ -3,11 +3,7 @@
 <details>
 <summary>
 
-<h3>
-  Lab: <a href="https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses">Username enumeration via different responses</a>
-  <span style="float: right;">[APPRENTICE]</span>
-</h3>
-
+### Lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses) [APPRENTICE]
 
 </summary>
 
