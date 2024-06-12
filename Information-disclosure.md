@@ -31,3 +31,19 @@
     3. Observe the error messege.
 
 </details>
+
+<details>
+<summary>
+
+### Apprentice lab: [Information disclosure on debug page](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-on-debug-page)
+
+</summary>
+
+***This lab contains a debug page that discloses sensitive information about the application. To solve the lab, obtain and submit the `SECRET_KEY` environment variable.***
+
+- Solution
+
+    1. View-source. Notice in the commends there is an interisting endpoint.
+    2. Search and find (`⌘ F`) for `SECRET_KEY`
+
+</details>
