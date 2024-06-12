@@ -47,3 +47,16 @@
     2. Search and find (`⌘ F`) for `SECRET_KEY`.
 
 </details>
+
+<details>
+<summary>
+
+### Apprentice lab: [Lab: Authentication bypass via information disclosure](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass)
+
+</summary>
+
+***This lab's administration interface has an authentication bypass vulnerability, but it is impractical to exploit without knowledge of a custom HTTP header used by the front-end.<br>
+To solve the lab, obtain the header name then use it to bypass the lab's authentication. Access the admin interface and delete the user `carlos`.<br>
+You can log in to your own account using the following credentials: `wiener:peter`***
+
+</details>
