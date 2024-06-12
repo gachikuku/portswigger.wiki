@@ -44,6 +44,6 @@
 - Solution
 
     1. View-source. Notice in the commends there is an interisting endpoint.
-    2. Search and find (`⌘ F`) for `SECRET_KEY`
+    2. Search and find (`⌘ F`) for `SECRET_KEY`.
 
 </details>
