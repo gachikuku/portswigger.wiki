@@ -71,8 +71,13 @@
         scan_ip(ip_address)
     ```
 
-    3. Intercept *Check stock* functionality, and change the `stockApi` to the internal IP Address. 
+    3. Intercept *Check stock* functionality, and change the `stockApi` to the internal IP Address with the `/admin` endpoint.
 
-    
+    4. set the `stockApi` equal to `http://192.168.0.82:8080/admin/delete?username=carlos` encoded.
+
+    5. Deactivate (optional) the python virtual environment.
+    ```
+    deactivate
+    ```
 
 </details>
