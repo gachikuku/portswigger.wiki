@@ -30,7 +30,7 @@
 - Solution
 
     1. Create a python virual environment
-    ```sh
+    ```
     1. python3 -m venv .
     2. source bin/activate
     ```
