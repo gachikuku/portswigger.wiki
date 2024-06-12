@@ -26,6 +26,10 @@
 </summary>
 
     https://chatgpt.com/share/f11e5ffc-be5b-4717-8dbf-2a9abfb807d3
+    `python3 -m venv .`
+    `source bin/activate`
+    `deactivate`
+    
 
 ***This lab has a stock check feature which fetches data from an internal system. To solve the lab, use the stock check functionality to scan the internal `192.168.0.X` range for an admin interface on port 8080, then use it to delete the user `carlos`.***
 
