@@ -40,7 +40,7 @@
     import requests
 
     # Base configuration
-    url = "https://0a8000cb0428499681df99ab0010006c.web-security-academy.net/product/stock"
+    url = "https://uuid.web-security-academy.net/product/stock"
     headers = {
         "Content-Type": "application/x-www-form-urlencoded",
         "Cookie": "session=7bX4Nrzi0Q27kyqGvWqlQYzqhTc8WB7h",
@@ -49,8 +49,8 @@
         "Sec-Fetch-Mode": "cors",
         "Sec-Fetch-Dest": "empty",
         "Accept": "*/*",
-        "Origin": "https://0a8000cb0428499681df99ab0010006c.web-security-academy.net",
-        "Referer": "https://0a8000cb0428499681df99ab0010006c.web-security-academy.net/product?productId=4",
+        "Origin": "https://uuid.web-security-academy.net",
+        "Referer": "https://uuid.web-security-academy.net/product?productId=4",
         "Accept-Encoding": "gzip, deflate, br",
         "Accept-Language": "en-GB,en-US;q=0.9,en;q=0.8"
     }
@@ -71,6 +71,8 @@
         scan_ip(ip_address)
     ```
 
-    3. Intercept *Check stock* functionality, and change the `stockApi
+    3. Intercept *Check stock* functionality, and change the `stockApi` to the internal IP Address. 
+
+    
 
 </details>
