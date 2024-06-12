@@ -16,7 +16,7 @@
     3. In the *Request* make the `stockApi` equal to `http://localhost` (URL encode it `⌘ U`) and foward.
     4. Notice we get an *Admin panel* in the *Response*. `/admin` endpoint has been exposed.
     5. Attempting to delete `carlos` reveals `/admin/delete?username=carlos`
-    6. Intercept *Check stoke* and make `stockApi` equal to `http://localhost/admin/delete?username=carlos`
+    6. Intercept *Check stoke* and make `stockApi` equal to `http://localhost/admin/delete?username=carlos` delivering a SSRF attack.
 
 </details>
 
