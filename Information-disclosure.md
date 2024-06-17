@@ -59,4 +59,8 @@
 To solve the lab, obtain the header name then use it to bypass the lab's authentication. Access the admin interface and delete the user `carlos`.<br>
 You can log in to your own account using the following credentials: `wiener:peter`***
 
+- Solution ([Explaination](https://portswigger.net/web-security/information-disclosure/exploiting#information-disclosure-due-to-insecure-configuration))
+
+
+
 </details>
