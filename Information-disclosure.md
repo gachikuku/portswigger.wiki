@@ -69,6 +69,6 @@ You can log in to your own account using the following credentials: `wiener:pete
     6. Delete poor carlos.
 
 >NOTE:<br>
->In this lab `localhost` did not work! After many tries thought of `127.0.0.1`.
+>In this lab `localhost` did not work!
 
 </details>
