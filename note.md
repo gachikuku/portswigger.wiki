@@ -1,9 +1,9 @@
-Tools:
+Tools:<br>
 Ghauri
 
-IRC channels:
+IRC channels:<br>
 ircs://irc.hackthissite.org:7000/
 https://asahilinux.org/community/#irc
 
-Commands:
+`mitmproxy`<br>
 set modify_headers /X/meow
