@@ -61,10 +61,10 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 - Solution ([Explaination](https://portswigger.net/web-security/information-disclosure/exploiting#information-disclosure-due-to-insecure-configuration))
 
-    1. Start `mitmproxy` port on `8080`.
-    2. Fuzz. `/admin` panel is found.
-    3. Use `TRACE` method to inspect further the response.
-    4. Notice there is `X-Custom-IP-Authorization: <IP-Address>` in the *Response*. It's only accessible to **local** users.
+    1. Start `mitmproxy` on port `8080`.
+    2. `/admin` panel is accessible to **local** users only.
+    3. Use `TRACE` method to inspect further the Response.
+    4. Notice there is a strange Header `X-Custom-IP-Authorization: <IP-Address>` in the *Response*.
     5. `set modify_headers /X-Custom-IP-Authorization/127.0.0.1` is same as *"Match and Replace"* in Burp.
     6. Delete poor carlos.
 
