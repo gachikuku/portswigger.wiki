@@ -61,6 +61,13 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 - Solution ([Explaination](https://portswigger.net/web-security/information-disclosure/exploiting#information-disclosure-due-to-insecure-configuration))
 
+    1. Start `mitmproxy` port `8080`.
+    2. Fuzz, `/admin` panel is found.
+    3. Use `TRACE` method to inspect further the response.
+    4. Notice there is `X-Custom-IP-Authorization: <IP-Address>` in the *Response*.
+    5. 
 
+>NOTE:<br>
+>In this lab `localhost` did not work! After many tries thought of `127.0.0.1`.
 
 </details>
