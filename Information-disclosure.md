@@ -65,7 +65,8 @@ You can log in to your own account using the following credentials: `wiener:pete
     2. Fuzz. `/admin` panel is found.
     3. Use `TRACE` method to inspect further the response.
     4. Notice there is `X-Custom-IP-Authorization: <IP-Address>` in the *Response*. It's only accessible to **local** users.
-    5. `set modify_headers /X-Custom-IP-Authorization/1270.0.0.1`
+    5. `set modify_headers /X-Custom-IP-Authorization/127.0.0.1` is same as *"Match and Replace"* in Burp.
+    6. Delete poor carlos.
 
 >NOTE:<br>
 >In this lab `localhost` did not work! After many tries thought of `127.0.0.1`.
