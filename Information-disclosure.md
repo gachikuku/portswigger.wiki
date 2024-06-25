@@ -135,7 +135,7 @@ You can log in to your own account using the following credentials: `wiener:pete
     ```
     6. Do a `git restore admin_panel.php` and then `cat *`.
 
-    7. Log in as `administrator` and delete poor `carlos`.
+    7. go to `/login` and login as `administrator` and delete poor `carlos`.
 
 > NOTE:<br>
 > `git checkout 9ef3a53` can also be used.
