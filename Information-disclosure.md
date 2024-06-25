@@ -133,7 +133,9 @@ You can log in to your own account using the following credentials: `wiener:pete
 
     no changes added to commit (use "git add" and/or "git commit -a")
     ```
-    6. Do a `git 
+    6. Do a `git restore admin_panel.php` and then `cat *`.
+
+    7. Log in as `administrator` and delete poor `carlos`.
 
 > NOTE:<br>
 > `git checkout 9ef3a53` can also be used.
