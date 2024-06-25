@@ -1,7 +1,7 @@
 <details>
 <summary>
 
-### $${\color{lightgreen}Apprentice}$$ lab: [Source code disclosure via backup files](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-via-backup-files)
+### Apprentice lab: [Source code disclosure via backup files](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-via-backup-files)
 
 </summary>
 
