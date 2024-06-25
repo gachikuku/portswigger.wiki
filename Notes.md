@@ -12,7 +12,7 @@ IRC > (discord) channels:
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
-- ~u .* (intercept all requests)
+- ~u .* & ~q (intercept all requests and not responses)
 
 Split html into many lines: https://littleforest.co.uk/split-up-xml-or-html-elements-in-vim/
 - `:%s/></>\r</g` (Use \r instead of \n for new line).
