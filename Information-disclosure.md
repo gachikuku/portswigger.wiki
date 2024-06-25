@@ -51,7 +51,7 @@
 <details>
 <summary>
 
-### Apprentice lab: [Lab: Authentication bypass via information disclosure](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass)
+### Apprentice lab: [Authentication bypass via information disclosure](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-authentication-bypass)
 
 </summary>
 
@@ -76,7 +76,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Practitioner lab: [Lab: Information disclosure in version control history](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-version-control-history)
+### Practitioner lab: [Information disclosure in version control history](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-version-control-history)
 
 </summary>
 
