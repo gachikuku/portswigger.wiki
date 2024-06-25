@@ -1,5 +1,5 @@
 Tools:
-- Ghauri (possibly better than sqlmap)
+- `ghauri` (possibly better than sqlmap)
 
 Tomnomnom's one liner for github repo secrets:
 -   ```sh
@@ -11,7 +11,7 @@ IRC > (discord) channels:
 - https://asahilinux.org/community/#irc
 
 mitmproxy > (burp, zap, caido) imo
-- set modify_headers /X/meow
+- `set modify_headers /X/meow`
 
 Split html into many lines: https://littleforest.co.uk/split-up-xml-or-html-elements-in-vim/
-- :%s/></>\r</g (Use \r instead of \n for new line).
+- `:%s/></>\r</g` (Use \r instead of \n for new line).
