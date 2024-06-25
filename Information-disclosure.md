@@ -72,3 +72,28 @@ You can log in to your own account using the following credentials: `wiener:pete
 >In this lab `localhost` did not work!
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner lab: [Lab: Information disclosure in version control history](https://portswigger.net/web-security/information-disclosure/exploiting/lab-infoleak-in-version-control-history)
+
+</summary>
+
+***This lab discloses sensitive information via its version control history. To solve the lab, obtain the password for the `administrator` user then log in and delete the user `carlos`.***
+
+- Solution
+
+    1. Use `ffuf` to discover endpoints. `.git` has to be investigated further.
+    ```
+    ffuf -u "https://uuid.web-security-academy.net/FUZZ" -w SecLists/Discovery/Web-Content/dsstorewordlist.txt -c
+    ...
+    admin                   [Status: 401, Size: 2617, Words: 1049, Lines: 54, Duration: 162ms]
+    .git                    [Status: 200, Size: 1201, Words: 256, Lines: 27, Duration: 253ms]
+    login                   [Status: 200, Size: 3192, Words: 1315, Lines: 64, Duration: 75ms]
+    analytics               [Status: 200, Size: 0, Words: 1, Lines: 1, Duration: 71ms]
+    logout                  [Status: 302, Size: 0, Words: 1, Lines: 1, Duration: 108ms]
+    ```
+    2. 
+
+</details>
