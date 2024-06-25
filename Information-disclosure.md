@@ -84,7 +84,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 - Solution
 
-    1. Use the `SecLists/Discovery/Web-Content/dsstorewordlist.txt` wordlist, to discover endpoints.
+    1. Use the `dsstorewordlist.txt` wordlist, to discover endpoints.
     ```
     ffuf -u "https://uuid.web-security-academy.net/FUZZ" -w SecLists/Discovery/Web-Content/dsstorewordlist.txt -c
     ...
