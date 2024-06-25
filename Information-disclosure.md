@@ -139,7 +139,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 - Solution (Better)
 
-    1. Repeat steps one and two.
+    1. Repeat steps one, two and three.
     2. Do a `git diff 9ef3a53`.
     3. Delete `carlos`.
 
