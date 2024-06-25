@@ -92,4 +92,13 @@
 - ***Your credentials: `wiener:peter`***
 - ***Victim's username: `carlos`***
 
+- Solution
+
+    1. Go to `/login` page, and click on *Forgot password?*
+    2. Enter `wiener`.
+    3. In the email client, click the *reset your password* link.
+    4. Enter password twice and intercept the *Request*.
+    5. In the *POST Request* change the username form from `wiener` to `carlos`.
+    6. Now login with the new password for `carlos`.
+
 </details>
