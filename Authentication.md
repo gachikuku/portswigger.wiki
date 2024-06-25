@@ -76,3 +76,20 @@
 ******
 
 </details>
+
+
+## other-mechanisms
+
+<details>
+<summary>
+
+### Apprentice lab: [Password reset broken logic](https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-reset-broken-logic)
+
+</summary>
+
+***This lab's password reset functionality is vulnerable. To solve the lab, reset Carlos's password then log in and access his "My account" page.***
+
+    - Your credentials: `wiener:peter`
+    - Victim's username: `carlos`
+
+</details>
