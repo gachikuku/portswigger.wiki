@@ -98,7 +98,7 @@ You can log in to your own account using the following credentials: `wiener:pete
     ```
     wget -r "https://uuid.web-security-academy.net/.git"
     ```
-    3. Change into the `.git` directory and do a `git log`.
+    3. Change into the downloaded directory and do a `git log`.
     ```
     commit b3c75939ffb61480adac0253742b29af73bb9492 (HEAD -> master)
     Author: Carlos Montoya <carlos@carlos-montoya.net>
@@ -141,6 +141,6 @@ You can log in to your own account using the following credentials: `wiener:pete
 
     1. Repeat steps one, two and three.
     2. Do a `git diff 9ef3a53`.
-    3. Delete `carlos`.
+    3. Repeat last step.
 
 </details>
