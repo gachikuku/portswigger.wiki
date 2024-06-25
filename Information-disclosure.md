@@ -84,7 +84,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 - Solution
 
-    1. Use `SecLists/Discovery/Web-Content/dsstorewordlist.txt` wordlist, to discover endpoints.
+    1. Use the `SecLists/Discovery/Web-Content/dsstorewordlist.txt` wordlist, to discover endpoints.
     ```
     ffuf -u "https://uuid.web-security-academy.net/FUZZ" -w SecLists/Discovery/Web-Content/dsstorewordlist.txt -c
     ...
@@ -123,8 +123,19 @@ You can log in to your own account using the following credentials: `wiener:pete
 
     no changes added to commit (use "git add" and/or "git commit -a")
     ```
+    5. Do a `git checkout 9ef3a538bab5e38d702bab0a8fa411a34fc60b0a` and a `git status` again.
+    ```
+    HEAD detached at 9ef3a53
+    Changes not staged for commit:
+      (use "git add/rm <file>..." to update what will be committed)
+      (use "git restore <file>..." to discard changes in working directory)
+            deleted:    admin_panel.php
 
->NOTE:<br>
->
+    no changes added to commit (use "git add" and/or "git commit -a")
+    ```
+    6. Do a `git 
+
+> NOTE:<br>
+> `git checkout 9ef3a53` can also be used.
 
 </details>
