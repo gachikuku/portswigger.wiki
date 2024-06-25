@@ -1,11 +1,11 @@
-Tools:<br>
+Tools:
 - Ghauri
 
-IRC channels:<br>
+IRC channels:
 - ircs://irc.hackthissite.org:7000/
 - https://asahilinux.org/community/#irc
 
-`mitmproxy`<br>
+mitmproxy
 - set modify_headers /X/meow
 
 split html into many lines: https://littleforest.co.uk/split-up-xml-or-html-elements-in-vim/
