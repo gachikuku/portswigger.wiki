@@ -121,7 +121,6 @@
 
 </details>
 
-
 ## other-mechanisms
 
 <details>
@@ -144,5 +143,23 @@
     4. Enter password twice and intercept the *Request*.
     5. In the *POST Request* change the username form from `wiener` to `carlos`.
     6. Now login with the new password for `carlos`.
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner lab: [Offline password cracking](https://portswigger.net/web-security/authentication/other-mechanisms/lab-offline-password-cracking)
+
+</summary>
+
+***This lab stores the user's password hash in a cookie. The lab also contains an XSS vulnerability in the comment functionality. To solve the lab, obtain Carlos's `stay-logged-in` cookie and use it to crack his password. Then, log in as `carlos` and delete his account from the "My account" page.***
+
+- Solution
+
+    1.
+    ```
+    hashcat -m 0 -a 0 md5hash.txt passwords.txt --show
+    ```
 
 </details>
