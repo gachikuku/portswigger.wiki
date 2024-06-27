@@ -15,4 +15,7 @@ mitmproxy > (burp, zap, caido) imo
 - ~u .* & ~q (intercept all requests and not responses)
 
 Split html into many lines: https://littleforest.co.uk/split-up-xml-or-html-elements-in-vim/
-- `:%s/></>\r</g` (Use \r instead of \n for new line).
+- :%s/></>\r</g (Use \r instead of \n for new line).
+
+Mobile hacking set up:
+- https://github.com/stulle123/kakaotalk_analysis/blob/main/doc/SETUP.md
