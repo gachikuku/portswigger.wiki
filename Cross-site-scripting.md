@@ -47,3 +47,17 @@ viewed.***
 
 </details>
 
+## dom-based
+
+<details>
+<summary>
+
+### Apprentice lab: [DOM XSS in `document.write` sink using source `location.search`](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink)
+
+</summary>
+
+***This lab contains a [DOM-based cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/dom-based) vulnerability in the search query tracking functionality. It uses the JavaScript `document.write` function, which writes data out to the page. The `document.write` function is called with data from `location.search`, which you can control using the website URL.<br> To solve this lab, perform a cross-site scripting attack that calls the `alert` function.***
+
+- Solution
+
+</details>
