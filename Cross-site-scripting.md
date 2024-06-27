@@ -1,9 +1,9 @@
-## APPRENTICE
+## reflected
 
 <details>
 <summary>
 
-### Lab: [Reflected XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded)
+### Apprentice lab: [Reflected XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded)
 
 </summary>
 
@@ -21,10 +21,13 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
     ```
 
 </details>
+
+## stored
+
 <details>
 <summary>
 
-### Lab: [Stored XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded)
+### Apprentice lab: [Stored XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded)
 
 </summary>
 
@@ -43,6 +46,4 @@ viewed.***
     So when viewing the blog post again `alert(1)` will be displayed.
 
 </details>
-
-## PRACTITIONER
 
