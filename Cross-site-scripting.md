@@ -60,4 +60,7 @@ viewed.***
 
 - Solution
 
+    1. Open Firefox's *Debugger* `⌘ ⌥ Z` and use search [`⌘ ⇧ F`](https://firefox-source-docs.mozilla.org/devtools-user/keyboard_shortcuts/index.html#debugger).
+    2. 
+
 </details>
