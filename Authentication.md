@@ -162,7 +162,7 @@
 
     1. Command [explaination](https://www.freecodecamp.org/news/hacking-with-hashcat-a-practical-guide/).
     ```
-    hashcat -m 0 -a 0 md5.txt ~/Developer/wordlist/rockyou.txt
+    hashcat -m 0 -a 0 md5.txt wordlist/rockyou.txt
     ```
 
 > NOTE:<br>
