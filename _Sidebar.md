@@ -16,7 +16,7 @@ Server-side topics:
 * [[API testing]]
 
 Client-side topics:
-* [[Cross-site scripting]]
+* [[Cross-site scripting (XSS)]]
 * [[Cross-site request forgery (CSRF)]]
 * [[Cross-origin resource sharing (CORS)]]
 * [[Clickjacking]]
