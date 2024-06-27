@@ -41,9 +41,9 @@ viewed.***
     <script>alert(1)</script>
     ```
 
-#### NOTE
--   Stored XSS is in the database so it will not be immediately visible.<br>
-    So when viewing the blog post again `alert(1)` will be displayed.
+> NOTE:<br>
+>   Stored XSS is in the database so it will not be immediately visible.<br>
+>   So when viewing the blog post again `alert(1)` will be displayed.
 
 </details>
 
