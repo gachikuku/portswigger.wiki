@@ -162,7 +162,11 @@
 
     1. Command [explaination](https://www.freecodecamp.org/news/hacking-with-hashcat-a-practical-guide/).
     ```
-    hashcat -m 0 -a 0 md5hash.txt passwords.txt --show
+    hashcat -m 0 -a 0 md5.txt ~/Developer/wordlist/rockyou.txt
     ```
+
+> NOTE:<br>
+> Brute force attacks generally take way longer than dictionary attacks.<br>
+> Choosing the correct wordlist (or dictionary) is wiser.
 
 </details>
