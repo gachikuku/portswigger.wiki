@@ -22,3 +22,6 @@ Mobile hacking set up:
 
 Interisting Sites that do not have RSS feed and likely not to be updated.
 - https://fravia.deadbsd.org/search.lores.eu/indexo.html
+
+domxxswiki
+- https://github.com/wisec/domxsswiki/wiki/location,-documentURI-and-URL-sources
