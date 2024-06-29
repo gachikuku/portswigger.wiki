@@ -19,3 +19,6 @@ Split html into many lines: https://littleforest.co.uk/split-up-xml-or-html-elem
 
 Mobile hacking set up:
 - https://github.com/stulle123/kakaotalk_analysis/blob/main/doc/SETUP.md
+
+Interisting Sites that do not have RSS feed and likely not to be updated.
+- https://fravia.deadbsd.org/search.lores.eu/indexo.html
