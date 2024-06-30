@@ -137,7 +137,12 @@ viewed.***
         document.write('</select>');
         ```
     3. Craft the XSS payload.
+        ```html
+        /product?productId=2&storeId=</option><option><script>alert(1)</script>
         ```
-        ```
+
+> NOTE:<br>
+> Trying things out, and observing changes in the page, it's best for crafting XSS payloads.
+> In this case use *Inspector* `⌘ ⌥ C` and *search HTML* `⌘ F`.
 
 </details>
