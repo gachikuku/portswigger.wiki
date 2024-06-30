@@ -161,7 +161,7 @@ viewed.***
     1. Use the search functionality and search for *script* tags using the *debugger*. 
     2. Vulnerable JavaScript.
         ```js
-            function doSearchQuery(query) {
+        function doSearchQuery(query) {
             document.getElementById('searchMessage').innerHTML = query;
         }
         var query = (new URLSearchParams(window.location.search)).get('search');
