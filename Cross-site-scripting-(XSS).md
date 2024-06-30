@@ -3,7 +3,7 @@
 <details>
 <summary>
 
-### Apprentice lab: [Reflected XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded)
+### Apprentice lab:<br> [Reflected XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded)
 
 </summary>
 
@@ -27,7 +27,7 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
 <details>
 <summary>
 
-### Apprentice lab: [Stored XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded)
+### Apprentice lab:<br> [Stored XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded)
 
 </summary>
 
@@ -52,7 +52,7 @@ viewed.***
 <details>
 <summary>
 
-### Apprentice lab: [DOM XSS in `document.write` sink using source `location.search`](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink)
+### Apprentice lab:<br> [DOM XSS in `document.write` sink using source `location.search`](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink)
 
 </summary>
 
