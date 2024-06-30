@@ -146,3 +146,14 @@ viewed.***
 > In this case use *Inspector* `⌘ ⌥ C` and *search HTML* `⌘ F`.
 
 </details>
+
+<details>
+<summary>
+
+### Apprentice lab:<br> [DOM XSS in `innerHTML` sink using source `location.search`](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-innerhtml-sink)
+
+</summary>
+
+***This lab contains a [DOM-based cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/dom-based) vulnerability in the search blog functionality. It uses an `innerHTML` assignment, which changes the HTML contents of a `div` element, using data from `location.search`.<br> To solve this lab, perform a cross-site scripting attack that calls the `alert` function.***
+
+</details>
