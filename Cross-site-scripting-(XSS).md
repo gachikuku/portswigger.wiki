@@ -16,7 +16,7 @@ When clicking on *Search* we notice we have a `?search=` parameter.<br>
 So by encapsulating `alert(1)` within script tags we pass the lab.
 
 - Url encoded, has been the default in the browser.
-    ```
+    ```html
     /?search=<script>alert(1)</script>
     ```
 
@@ -73,7 +73,7 @@ viewed.***
         }
         ```
     4. Craft the XSS payload based on the code above.
-        ```
+        ```html
         /?search="><script>alert(1)</script>
         ```
 
