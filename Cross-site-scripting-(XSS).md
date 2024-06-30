@@ -111,7 +111,7 @@ viewed.***
 <details>
 <summary>
 
-### Practitioner lab: [DOM XSS in `document.write` sink using source `location.search` <br> inside a select element](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element)
+### Practitioner lab:<br> [DOM XSS in `document.write` sink using source `location.search` inside a select element](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element)
 
 </summary>
 
