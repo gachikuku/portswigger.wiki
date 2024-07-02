@@ -189,11 +189,11 @@ viewed.***
 
     1. Use a crawler to get endpoints.
         ```sh
-        echo "https://0a900049041418188197d42c00f3003e.web-security-academy.net/" | hakrawler
+        echo "https://uuid.web-security-academy.net/" | hakrawler
         ```
     2. 
         ```sh
-        curl "https://0a6b003104fc980e82270b7300c00057.web-security-academy.net/feedback?returnPath=/" | sed -n '/<script>/,/<\/script>/p'
+        curl "https://uuid.web-security-academy.net/feedback?returnPath=/" | sed -n '/<script>/,/<\/script>/p'
         ```
 
 </details>
