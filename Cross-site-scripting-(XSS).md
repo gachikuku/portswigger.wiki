@@ -185,4 +185,12 @@ viewed.***
 
 ***This lab contains a [DOM-based cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/dom-based) vulnerability in the submit feedback page. It uses the jQuery library's `$` selector function to find an anchor element, and changes its `href` attribute using data from `location.search`.<br> To solve this lab, make the "back" link alert `document.cookie`.***
 
+- Solution
+
+    1. Navigate to *Sumbit feedback.
+    2. Open *Debugger* and search for *script* tags.
+
+> NOTE:<br>
+> There should be a tool for searching script tags within the website without having to visit every thing.
+
 </details>
