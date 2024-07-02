@@ -201,7 +201,7 @@ viewed.***
         ```
     2. Exploit this.
         ```html
-        https://0a6b003104fc980e82270b7300c00057.web-security-academy.net/feedback?returnPath=/feedback
+        https://uuid.web-security-academy.net/feedback?returnPath=/feedback
         <script>
             $(function() {
                 $('#backLink').attr("href", (new URLSearchParams(window.location.search)).get('returnPath'));
