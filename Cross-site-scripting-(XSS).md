@@ -179,7 +179,7 @@ viewed.***
 <details>
 <summary>
 
-### Apprentice lab:<br> [DOM XSS in jQuery anchor href attribute sink using location.search source](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink)
+### Apprentice lab:<br> [DOM XSS in jQuery anchor `href` attribute sink using `location.search` source](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink)
 
 </summary>
 
