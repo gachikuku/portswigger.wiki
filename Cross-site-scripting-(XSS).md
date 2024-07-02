@@ -187,10 +187,13 @@ viewed.***
 
 - Solution
 
-    1. Navigate to *Sumbit feedback.
-    2. Open *Debugger* and search for *script* tags.
-
-> NOTE:<br>
-> There should be a tool for searching script tags within the website without having to visit every thing.
+    1. Use a crawler to get endpoints.
+        ```sh
+        echo "https://0a900049041418188197d42c00f3003e.web-security-academy.net/" | hakrawler
+        ```
+    2. 
+        ```sh
+        curl "https://0a6b003104fc980e82270b7300c00057.web-security-academy.net/feedback?returnPath=/" | sed -n '/<script>/,/<\/script>/p'
+        ```
 
 </details>
