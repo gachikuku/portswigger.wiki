@@ -208,7 +208,7 @@ viewed.***
             });
         </script>
         ```
-    3. Exploitation.
+    3. [Exploitation](https://portswigger.net/web-security/cross-site-scripting/dom-based#dom-xss-in-jquery).
         ```html
         /feedback?returnPath=javascript:alert(1)
         ```
