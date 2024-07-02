@@ -25,3 +25,6 @@ Interisting Sites that do not have RSS feed and likely not to be updated.
 
 domxxswiki
 - https://github.com/wisec/domxsswiki/wiki/location,-documentURI-and-URL-sources
+
+Firefox plugins
+- Foxyproxy (remember to turn no proxy in the firefox settings and set it up in HTTP no HTTPS!)
