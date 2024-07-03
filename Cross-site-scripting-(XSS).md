@@ -207,7 +207,7 @@ viewed.***
 
 </details>
 
-## Scripts/tools used
+## Scripts
 
 - Script used to fetch vulnerable code found inbetween *script* tags.
     ```sh
