@@ -213,4 +213,7 @@ viewed.***
         /feedback?returnPath=javascript:alert(1)
         ```
 
+> NOTE:<br>
+> Script does not work if lab requires to modify a *sumbit* paremeter.
+
 </details>
