@@ -1,5 +1,3 @@
-## APPRENTICE
-
 <details>
 <summary>
 
