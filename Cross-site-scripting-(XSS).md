@@ -187,18 +187,7 @@ viewed.***
 
 - Solution
 
-    1. Find vulnerable code using this script.
-        ```sh
-        #!/bin/bash
-
-        domains=$(echo "https://uuid.web-security-academy.net/" | hakrawler)
-
-        for domain in $domains
-        do
-            echo "$domain"
-            curl -s "$domain" | sed -n '/<script>/,/<\/script>/p'
-        done
-        ```
+    1. Use script.
     2. Vulnerable endpoint, and the code associated with it.
         ```html
         https://uuid.web-security-academy.net/feedback?returnPath=/feedback
@@ -217,3 +206,17 @@ viewed.***
 > Script does not work if lab requires to modify a *sumbit* paremeter.
 
 </details>
+
+## Scripts/tools used
+
+```sh
+#!/bin/bash
+                                                                     
+domains=$(echo "https://uuid.web-security-academy.net/" | hakrawler)
+                                                                     
+for domain in $domains
+do
+    echo "$domain"
+    curl -s "$domain" | sed -n '/<script>/,/<\/script>/p'
+done
+```
