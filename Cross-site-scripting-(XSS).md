@@ -235,7 +235,8 @@ viewed.***
 
 ## Scripts
 
-- Fetch vulnerable code found inbetween *script* tags.
+- Fetch vulnerable code found inbetween *script* tags.<br>
+  Usage: `./fetch.sh https://uuid.web-security-academy.net/`
     ```sh
     #!/bin/bash
                                                                          
