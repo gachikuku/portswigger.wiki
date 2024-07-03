@@ -229,7 +229,7 @@ viewed.***
         ```html
         <iframe src="https://uuid.web-security-academy.net/#" onload="this.src+='<img src=1 onerror=print(1)>'">
         ```
-    3. Click *Store* and *Delivere exploit to victim*.
+    3. Click *Store* and *Deliver exploit to victim*.
     
 </details>
 
