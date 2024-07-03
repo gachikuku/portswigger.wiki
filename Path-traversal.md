@@ -21,8 +21,8 @@
             </div>
         ```
         
-        after inspecting `/product?productId=` and `/image?filename=38.jpg`<br>
-        we see the correct parameter to further investigate it's the latter.
+        After inspecting `/product?productId=` and `/image?filename=38.jpg`<br>
+        we see that, the correct parameter to investigate it's the latter.
 
     2. When using the browswer to get the contents of the crafted url<br>
       `https://uuid.web-security-academy.net/image?filename=../../../etc/passwd`<br>
