@@ -209,7 +209,7 @@ viewed.***
 
 ## Scripts/tools used
 
--
+- Script used to fetch vulnerable code found inbetween *script* tags.
     ```sh
     #!/bin/bash
                                                                          
