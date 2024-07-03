@@ -10,6 +10,7 @@ The application executes a shell command containing user-supplied product and st
 To solve the lab, execute the whoami command to determine the name of the current user.***
 
 - Solution
+
     1. `mitmproxy` is used to intercept when pressing *Check stock*.
     2. Modify the `POST` request in the parameters by adding `&whoami`. The lab is completed.
 
