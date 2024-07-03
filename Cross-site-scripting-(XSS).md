@@ -209,14 +209,15 @@ viewed.***
 
 ## Scripts/tools used
 
-```sh
-#!/bin/bash
-                                                                     
-domains=$(echo "https://uuid.web-security-academy.net/" | hakrawler)
-                                                                     
-for domain in $domains
-do
-    echo "$domain"
-    curl -s "$domain" | sed -n '/<script>/,/<\/script>/p'
-done
-```
+-
+    ```sh
+    #!/bin/bash
+                                                                         
+    domains=$(echo "https://uuid.web-security-academy.net/" | hakrawler)
+                                                                         
+    for domain in $domains
+    do
+        echo "$domain"
+        curl -s "$domain" | sed -n '/<script>/,/<\/script>/p'
+    done
+    ```
