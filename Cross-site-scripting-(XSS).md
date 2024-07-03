@@ -239,7 +239,7 @@ viewed.***
     ```sh
     #!/bin/bash
                                                                          
-    domains=$(echo "https://uuid.web-security-academy.net/" | hakrawler)
+    domains=$(echo "$1" | hakrawler)
                                                                          
     for domain in $domains
     do
