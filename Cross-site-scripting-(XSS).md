@@ -240,7 +240,7 @@ viewed.***
     ```sh
     #!/bin/bash
                                                                          
-    domains=$(echo "$1" | hakrawler)
+    domains=$(echo "$1" | hakrawler | sort -u)
                                                                          
     for domain in $domains
     do
