@@ -242,12 +242,14 @@ viewed.***
 
 ***This lab contains a [DOM-based cross-site scripting](https://portswigger.net/web-security/cross-site-scripting/dom-based) vulnerability in a AngularJS expression within the search functionality.<br>AngularJS is a popular JavaScript library, which scans the contents of HTML nodes containing the `ng-app` attribute (also known as an AngularJS directive). When a directive is added to the HTML code, you can execute JavaScript expressions within double curly braces. This technique is useful when angle brackets are being encoded.<br>To solve this lab, perform a cross-site scripting attack that executes an AngularJS expression and calls the `alert` function.***
 
+- Solution 
+
 </details>
 
 ## Scripts
 
 - Fetch vulnerable code found inbetween *script* tags.<br>
-  Limitations: Does not work on parameters or input fields.
+  Limitations: Does not work on parameters or input fields.<br>
   Usage: `fetch.sh https://uuid.web-security-academy.net/`
     ```sh
     #!/bin/bash
