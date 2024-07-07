@@ -9,4 +9,12 @@
 
 - Solution
 
+    1. Visit `/admin` endpoint.
+    2. Intercept on and reload page.
+    3. Notice an HTTP/2 Request is made. Add `:authority:` Header and set it to localhost.
+    4. Do the same for delete poor `carlos` request.
+
+> IMPORTANT NOTE:<br>
+> See [discussion](https://github.com/mitmproxy/mitmproxy/discussions/7006) for this topic.
+
 </details>
