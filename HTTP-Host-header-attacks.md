@@ -15,6 +15,6 @@
     4. Do the same for delete poor `carlos` request.
 
 > IMPORTANT NOTE:<br>
-> See [discussion](https://github.com/mitmproxy/mitmproxy/discussions/7006) for this topic.
+> See [discussion](https://github.com/mitmproxy/mitmproxy/discussions/7006) as on why `:authority` is used instead of `Host`.
 
 </details>
