@@ -1,7 +1,7 @@
 <details>
 <summary>
 
-### Apprentice lab:<br> [Host header authentication bypass](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-authentication-bypass)
+### Apprentice [lab](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-authentication-bypass):<br> Host header authentication bypass
 
 </summary>
 
