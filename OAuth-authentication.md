@@ -9,6 +9,29 @@
 
 - Solution
 
-    1.
+    1. Click on *My account*. Notice `Connection: keep-alive` header is needed.
+    2. Switch on using HTTP/1 protocol.
+    3. Study the *requests* made.
+    4. Modify the `POST` *request* made.
+        ` from
+        ```json
+        {
+            "email": "wiener@hotdog.com",
+            "token": "qDqwIzbwJZ1uu2KnQNpoMyp5gUtTiRib5g0w-4W-T7j",
+            "username": "wiener"
+        }
+        ```
+        ` to
+        ```json
+        {
+            "email": "carlos@carlos-montoya.net",
+            "token": "qDqwIzbwJZ1uu2KnQNpoMyp5gUtTiRib5g0w-4W-T7j",
+            "username": "carlos"
+        }
+        ```
+    5. Lab is solved.
+
+> NOTE:<br>
+> Burp swithces protocols automatically.
 
 </details>
