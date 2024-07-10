@@ -11,7 +11,7 @@
 
     1. Click on *My account*. Notice `Connection: keep-alive` header is needed.
     2. Switch on using HTTP/1 protocol.
-    3. Study the *requests* made.
+    3. Study the *requests* made, after you log in as `wiener:peter`.
     4. Modify the `POST` *request* made.
         ` from
         ```json
