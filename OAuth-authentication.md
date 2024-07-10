@@ -13,7 +13,7 @@
     2. Switch on using HTTP/1 protocol.
     3. Study the *requests* made, after you log in as `wiener:peter`.
     4. Modify the `POST` *request* made.
-        ` from
+        - from
         ```json
         {
             "email": "wiener@hotdog.com",
@@ -21,7 +21,7 @@
             "username": "wiener"
         }
         ```
-        ` to
+        - to
         ```json
         {
             "email": "carlos@carlos-montoya.net",
