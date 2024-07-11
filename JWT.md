@@ -13,6 +13,30 @@
     2. Visit `/admin`.
     3. Notice the cookie that has been generated is a JWT.
     4. Craft a JWT at [jwt.io](https://jwt.io), naming the `sub` as `administrator`.
+        - from 
+            ```json
+            {
+              "alg": "HS256",
+              "typ": "JWT"
+            }
+            {
+              "sub": "1234567890",
+              "name": "John Doe",
+              "iat": 1516239022
+            }
+            ```
+        - to
+            ```json
+            {
+              "alg": "HS256",
+              "typ": "JWT"
+            }
+            {
+              "sub": "administrator",
+              "name": "John Doe",
+              "iat": 1516239022
+            }
+            ```
     5. Set the generated JWT as the cookie for the rest of the *requests*.
     6. Delete poor `carlos`.
 
