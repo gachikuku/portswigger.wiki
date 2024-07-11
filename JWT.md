@@ -133,4 +133,7 @@
     5. Use the modified JWT on the rest of the *requests*.
     6. Delete poor `carlos`.
 
+> NOTE:<br>
+> When using `hashcat`, paste the whole JWT no just the third part of it.
+
 </details>
