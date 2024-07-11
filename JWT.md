@@ -7,7 +7,7 @@
 
 ***This lab uses a JWT-based mechanism for handling sessions. Due to implementation flaws, the server doesn't verify the signature of any JWTs that it receives.<br>To solve the lab, modify your session token to gain access to the admin panel at `/admin`, then delete the user `carlos`.<br>You can log in to your own account using the following credentials: `wiener:peter`***
 
-- Solution
+- Solution (manual)
 
     1. Log in as `wiener:peter`.
     2. Visit `/admin`.
@@ -51,7 +51,7 @@
 
 ***This lab uses a JWT-based mechanism for handling sessions. The server is insecurely configured to accept unsigned JWTs.<br>To solve the lab, modify your session token to gain access to the admin panel at `/admin`, then delete the user `carlos`.<br>You can log in to your own account using the following credentials: `wiener:peter`***
 
-- Solution
+- Solution (manual)
 
     1. Log in as `wiener:peter`.
     2. Notice the cookie has been set to a generated JWT.
@@ -95,7 +95,7 @@
 
 ***This lab uses a JWT-based mechanism for handling sessions. It uses an extremely weak secret key to both sign and verify tokens. This can be easily brute-forced using a [wordlist of common secrets](https://github.com/wallarm/jwt-secrets/blob/master/jwt.secrets.list).<br>To solve the lab, first brute-force the website's secret key. Once you've obtained this, use it to sign a modified session token that gives you access to the admin panel at `/admin`, then delete the user `carlos`.<br>You can log in to your own account using the following credentials: `wiener:peter`***
 
-- Solution
+- Solution (manual)
 
     1. Log in as `wiener:peter`, and visit the `/admin` endpoint.
     2. Copy the generated JWT from the cookie.
@@ -147,7 +147,7 @@
 
 ***This lab uses a JWT-based mechanism for handling sessions. The server supports the `jwk` parameter in the JWT header. This is sometimes used to embed the correct verification key directly in the token. However, it fails to check whether the provided key came from a trusted source.<br>To solve the lab, modify and sign a JWT that gives you access to the admin panel at `/admin`, then delete the user `carlos`.<br>You can log in to your own account using the following credentials: `wiener:peter`***
 
-- Solution
+- Solution (automatic)
 
     1. Get ticarpi's [`jwt_tool`](https://github.com/ticarpi/jwt_tool).
     2. Log in as `wiener:peter`.
@@ -175,7 +175,7 @@
 
 ***This lab uses a JWT-based mechanism for handling sessions. The server supports the `jku` parameter in the JWT header. However, it fails to check whether the provided URL belongs to a trusted domain before fetching the key.<br>To solve the lab, forge a JWT that gives you access to the admin panel at `/admin`, then delete the user `carlos`.<br>You can log in to your own account using the following credentials: `wiener:peter`***
 
-- Solution
+- Solution (automatic)
 
     1. Log in as `wiener:peter`.
     2. Run [`jwt_tool`](https://github.com/ticarpi/jwt_tool):
@@ -200,5 +200,15 @@
 </summary>
 
 ***This lab uses a JWT-based mechanism for handling sessions. In order to verify the signature, the server uses the `kid` parameter in JWT header to fetch the relevant key from its filesystem.<br>To solve the lab, forge a JWT that gives you access to the admin panel at `/admin`, then delete the user `carlos`.<br>You can log in to your own account using the following credentials: `wiener:peter`***
+
+- Solution (automatic)
+
+    1. Log in as `wiener:peter`.
+    2. Run:
+        ```sh
+        python3 jwt_tool <JWT> -I -hc kid -hv '../../../../../dev/null' -pc sub -pv administrator -S hs256 -p ''
+        ```
+    3. Set the JWT as the cookie for the rest of the *requests*.
+    4. Go to `/admin` panel and delete poor `carlos`.
 
 </details>
