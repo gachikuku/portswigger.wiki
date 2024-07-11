@@ -177,6 +177,22 @@
 
 - Solution
 
-    1.
+    1. Log in as `wiener:peter`.
+    2. Run command:
+        ```sh
+        python3 jwt_tool.py <JWT> -X s -T
+        ```
+    3. Copy the generated output from the url onto the *exploit* server.
+    4. Run command:
+        ```sh
+
+        ```
+    5. During tampering change:
+            
+            1. `"kid": "uuid"` -> `"kid": "jwt_tool"`.
+            2. `"sub": "wiener"` -> `"sub": "administrator"`.
+
+    6. Use cookie to access `/admin` panel.
+    7. Delete poor `carlos`.
 
 </details>
