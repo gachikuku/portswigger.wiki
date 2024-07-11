@@ -157,8 +157,8 @@
         ```
     4. During tampering change:
         
-        1. `"kid": "uuid"` to `"kid": "jwt_tool"`.
-        2. `"sub": "wiener"` to `"sub": "administrator"`.
+        1. `"kid": "uuid"` -> `"kid": "jwt_tool"`.
+        2. `"sub": "wiener"` -> `"sub": "administrator"`.
 
     5. Use crafted JWT to set the cookie.
     6. Delete poor `carlos`.
