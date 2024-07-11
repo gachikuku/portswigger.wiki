@@ -133,6 +133,8 @@
     5. Use the modified JWT on the rest of the *requests*.
     6. Delete poor `carlos`.
 
+</details>
+
 > NOTE:<br>
 > When using `hashcat`, paste the whole JWT no just the last third part of it.
 
@@ -148,16 +150,5 @@
 - Solution
 
     1. wow
-
-</details>
-
-<details>
-<summary>
-
-### Lab: wow
-
-</summary>
-
-******
 
 </details>
