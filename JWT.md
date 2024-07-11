@@ -9,6 +9,9 @@
 
 - Solution
 
-    1. 
+    1. Log in as `wiener:peter`.
+    2. Visit `/admin`.
+    3. Notice the *JWT* generated, stored in the cookie. 
+    4. Paste the token to `jwt.io`.
 
 </details>
