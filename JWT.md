@@ -13,7 +13,7 @@
     2. Visit `/admin`.
     3. Notice the cookie that has been generated is a JWT.
     4. Craft a JWT at [jwt.io](https://jwt.io), naming the `sub` as `administrator`.
-        - from 
+        - from (default boilerplate)
             ```json
             {
               "alg": "HS256",
