@@ -37,6 +37,12 @@
               "iat": 1516239022
             }
             ```
+    | meow | meow |
+    | ---- | ---- |
+    | ```  | ```  |
+    | meow | mwow |
+    | ```  | ```  |
+
     5. Set the generated JWT as the cookie for the rest of the *requests*.
     6. Delete poor `carlos`.
 
