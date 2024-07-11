@@ -16,16 +16,16 @@
         | from | to                |
         | ---- | ----              |
         | ```  | ```               |
-        |   {                      | {
-        |     "alg": "HS256",      |   "alg": "HS256",
-        |     "typ": "JWT"         |   "typ": "JWT" 
-        |   }                      | }
-        |   {                      | {
-        |     "sub": "1234567890", |  "sub": "administrator",     
-        |     "name": "John Doe",  |  "name": "John Doe",   
-        |     "iat": 1516239022    |  "iat": 1516239022   
-        |   }                      | }             
-        |                          |          
+        |   {                        {
+        |     "alg": "HS256",          "alg": "HS256",
+        |     "typ": "JWT"             "typ": "JWT" 
+        |   }                        }
+        |   {                        {
+        |     "sub": "1234567890",    "sub": "administrator",     
+        |     "name": "John Doe",     "name": "John Doe",   
+        |     "iat": 1516239022       "iat": 1516239022   
+        |   }                        }             
+        |                                     
         | ```  | ```               |
     5. Set the generated JWT as the cookie for the rest of the *requests*.
     6. Delete poor `carlos`.
