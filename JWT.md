@@ -178,7 +178,7 @@
 - Solution
 
     1. Log in as `wiener:peter`.
-    2. Run command:
+    2. Run [`jwt_tool`](https://github.com/ticarpi/jwt_tool):
         ```sh
         python3 jwt_tool.py <JWT> -X s -T
         ```
