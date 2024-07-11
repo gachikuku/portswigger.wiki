@@ -11,7 +11,9 @@
 
     1. Log in as `wiener:peter`.
     2. Visit `/admin`.
-    3. Notice the *JWT* generated, stored in the cookie. 
-    4. Paste the token to `jwt.io`.
+    3. Notice the cookie that has been generated is a JWT.
+    4. Craft a JWT in **jwt.io**, naming the `sub` as `administrator`.
+    5. Set the generated JWT as the cookie for the rest of the *requests*.
+    6. Delete poor `carlos`.
 
 </details>
