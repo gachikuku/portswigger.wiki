@@ -134,6 +134,4 @@
     6. Delete poor `carlos`.
 
 > NOTE:<br>
-> When using `hashcat`, paste the whole JWT no just the third part of it.
-
-</details>
+> When using `hashcat`, paste the whole JWT no just the last third part of it.
