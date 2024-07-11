@@ -99,7 +99,7 @@
 
     1. Log in as `wiener:peter`, and visit the `/admin` endpoint.
     2. Copy the generated JWT from the cookie.
-    3. Run `hashcat`.
+    3. Run command.
         ```sh
         hashcat -a 0 -m 16500 "<copied JWT>" https://github.com/wallarm/jwt-secrets/blob/master/jwt.secrets.list
         ```
