@@ -149,7 +149,19 @@
 
 - Solution
 
-    1. wow
+    1. Get ticarpi's [`jwt_tool`](https://github.com/ticarpi/jwt_tool).
+    2. Log in as `wiener:peter`.
+    3. Run command:
+        ```sh
+        python3 jwt_tool.py <JWT> -X i -T
+        ```
+    4. During tampering change:
+        
+        1. `"kid": "uuid"` to `"kid": "jwt_tool"`.
+        2. `"sub": "wiener"` to `"sub": "administrator"`.
+
+    5. Use crafted JWT to set the cookie.
+    6. Delete poor `carlos`.
 
 
 </details>
