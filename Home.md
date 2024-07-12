@@ -8,7 +8,7 @@
 *experience of bug bounty, but where you know for sure that there are some* 
 *vulnerabilities. HackTheBox is also a great resource to learn some deep and* 
 *advanced ways to exploit vulnerabilities on real environments."*<br><br>
-\- **[Blaklis](https://discord.com/channels/777985331579453441/937771705957507162/1146157587302203562)** *during AWC24 `#guidance` discord*.
+\- ***[Blaklis](https://discord.com/channels/777985331579453441/937771705957507162/1146157587302203562)*** *during AWC24 `#guidance` discord*.
 <br>
 
 
