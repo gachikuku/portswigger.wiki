@@ -1,1 +1,14 @@
-meow
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/race-conditions/lab-race-conditions-limit-overrun):<br>Limit overrun race conditions
+
+</summary>
+
+***This lab's purchasing flow contains a race condition that enables you to purchase items for an unintended price.<br>To solve the lab, successfully purchase a "Lightweight L33t Leather Jacket".<br>You can log in to your account with the following credentials: `wiener:peter`.***
+
+- Solution
+
+    1.
+
+</details>

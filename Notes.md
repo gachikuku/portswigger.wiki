@@ -14,6 +14,7 @@ mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
 - ~u .* & ~q (intercept all requests and not responses)
 - https://quickref.me/mitmproxy.html
+- Portswigger filter expression: ~u academy & !(~u resources | ~u image | ~u LabHeader | ~u favicon)
 
 Split html into many lines: https://littleforest.co.uk/split-up-xml-or-html-elements-in-vim/
 - :%s/></>\r</g (Use \r instead of \n for new line).
@@ -29,3 +30,5 @@ domxxswiki
 
 Firefox plugins
 - Foxyproxy (remember to turn no proxy in the firefox settings and set it up in HTTP no HTTPS!)
+
+
