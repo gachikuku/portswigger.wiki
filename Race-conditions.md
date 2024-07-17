@@ -7,7 +7,7 @@
 
 ***This lab's purchasing flow contains a race condition that enables you to purchase items for an unintended price.<br>To solve the lab, successfully purchase a "Lightweight L33t Leather Jacket".<br>You can log in to your account with the following credentials: `wiener:peter`.***
 
-- Solution
+- Solution ([script](https://github.com/nxenon/h2spacex/blob/main/examples/portswigger-limit-over-run-rc.py))
 
     1.
 
