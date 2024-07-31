@@ -7,8 +7,7 @@ Tomnomnom's one liner for github repo secrets:
     ```
 
 IRC > (discord) channels:
-- ircs://irc.hackthissite.org:7000/
-- https://asahilinux.org/community/#irc
+- https://www.ircdriven.com
 - https://www.irchelp.org/
 
 mitmproxy > (burp, zap, caido) imo
