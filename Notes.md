@@ -10,6 +10,7 @@ IRC > (discord) channels:
 - ircs://irc.hackthissite.org:7000/
 - https://asahilinux.org/community/#irc
 - Phrack: #hack on IRCnet and also #shells on efnet(ehrm! ;>)
+- ssl.ircnet.ovh
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
