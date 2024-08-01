@@ -10,6 +10,8 @@ IRC > (discord) channels:
 - https://www.ircdriven.com
 - https://www.irchelp.org/
 - https://github.com/sm00th/bitlbee-discord/
+- https://www.hackint.org/faq
+- https://old.reddit.com/r/onions/comments/11b0dmm/irc_solid_server_multiple_hidden_services_been_up/
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
