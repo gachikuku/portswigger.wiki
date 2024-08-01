@@ -9,6 +9,7 @@ Tomnomnom's one liner for github repo secrets:
 IRC > (discord) channels:
 - https://www.ircdriven.com
 - https://www.irchelp.org/
+- https://github.com/sm00th/bitlbee-discord/
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
