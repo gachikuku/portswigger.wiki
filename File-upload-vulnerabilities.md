@@ -1,7 +1,7 @@
 <details>
 <summary>
 
-### Apprentice lab: [Remote code execution via web shell upload](https://portswigger.net/web-security/file-upload/lab-file-upload-remote-code-execution-via-web-shell-upload)
+### Apprentice [lab](https://portswigger.net/web-security/file-upload/lab-file-upload-remote-code-execution-via-web-shell-upload):<br>Remote code execution via web shell upload
 
 </summary>
 
