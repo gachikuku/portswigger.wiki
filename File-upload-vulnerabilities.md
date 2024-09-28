@@ -33,7 +33,7 @@
     2. Upload a sample image. (1px ideally).
     3. Locate the file that has been uploaded. (i.e. files/avatars/image.png)
     4. Analyse the POST request made and the GET request of the image.
-    5. **`D`**uplicate the `POST /my-account/avatar` request.
+    5. `D`uplicate the `POST /my-account/avatar` request.
     6. On a duplicated POST request press `ea` to open and edit the request body.
     7. Edit the binary file
         ```
