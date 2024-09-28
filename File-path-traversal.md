@@ -1,9 +1,7 @@
 <details>
 <summary>
 
-### Apprentice lab:<br> [File path traversal, simple case](https://portswigger.net/web-security/file-path-traversal/lab-simple)
-
-</summary>
+### Apprentice [lab](https://portswigger.net/web-security/file-path-traversal/lab-simple):<br>File path traversal, simple case
 
 ***This lab contains a path traversal vulnerability in the display of product images.<br>To solve the lab, retrieve the contents of the /etc/passwd file.***
 
@@ -24,12 +22,30 @@
         After inspecting `/product?productId=` and `/image?filename=38.jpg`<br>
         we see that, the correct parameter to investigate it's the latter.
 
-    2. When using the browswer to get the contents of the crafted url<br>
+    2. When using the browser to get the contents of the crafted URL<br>
       `https://uuid.web-security-academy.net/image?filename=../../../etc/passwd`<br>
-      we get *the image ^url^ cannot be displayed, because it contains errors.*<br>
+      we get *the image ^URL^ cannot be displayed, because it contains errors.*<br>
       When using `curl` to view we got the contents thus pass the lab.
         ```bash
         curl "https://uuid.web-security-academy.net/image?filename=../../../etc/passwd"
         ```
+
+</details>
+
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/file-path-traversal/lab-absolute-path-bypass):<br>File path traversal, traversal sequences blocked with absolute path bypass
+
+</summary>
+
+***This lab contains a [path traversal](https://portswigger.net/web-security/file-path-traversal) vulnerability in the display of product images.<br>The application blocks traversal sequences but treats the supplied filename as being relative to a default working directory.<br>To solve the lab, retrieve the contents of the `/etc/passwd` file.***
+
+- Solution
+
+    1. Launch the lab.
+    2. Inspect the requests made, and notice parameters like `/image?filename=36.jpg`.
+    3. Change it to `image?filename=/etc/passwd`.
 
 </details>
