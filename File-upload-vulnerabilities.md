@@ -10,6 +10,10 @@
 - Solution
 
     1. Log in as `wiener:peter`.
-    2. 
+    2. Upload a sample image. (1px ideally).
+    3. Locate the file that has been uploaded. (i.e. files/avatars/image.png)
+    4. Analise the POST request made and the GET request of the image.
+    5. [Change](https://portswigger.net/web-security/file-upload#exploiting-unrestricted-file-uploads-to-deploy-a-web-shell) the POST request and see it reflect to the GET request.
+    6. Read secret and sumbit.
 
 </details>
