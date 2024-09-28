@@ -70,3 +70,18 @@
     5. To view "errors" do, `curl "https://uuid.web-security-academy.net/image?filename=....//....//....//etc/passwd"`
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab]():<br>
+
+</summary>
+
+******
+
+- Solution 
+
+    1. check https://github.com/1N3/IntruderPayloads/blob/master/FuzzLists/traversal.txt
+
+</details>
