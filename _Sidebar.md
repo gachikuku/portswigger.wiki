@@ -3,7 +3,7 @@
 Server-side topics:
 * [[SQL injection]]
 * [[Authentication]]
-* [[Path traversal]]
+* [[File path traversal]]
 * [[OS command injection]]
 * [[Business logic vulnerabilities]]
 * [[Information disclosure]]
