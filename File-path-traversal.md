@@ -49,7 +49,7 @@
     1. Launch the lab.
     2. Inspect the requests made, and notice parameters like `/image?filename=36.jpg`.
     3. Change it to `image?filename=/etc/passwd`.
-    4. Firefox displays an error: `The image "https://uuid.web-security-academy.net/image?filename=/etc/passwd" cannot be displayed because it contains errors.`
+    4. Firefox displays an error: *`The image "https://uuid.web-security-academy.net/image?filename=/etc/passwd" cannot be displayed because it contains errors.`*
     5. To view "errors" do, `curl "https://uuid.web-security-academy.net/image?filename=/etc/passwd"`
 
 </details>
