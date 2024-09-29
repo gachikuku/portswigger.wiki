@@ -74,14 +74,19 @@
 <details>
 <summary>
 
-### Practitioner [lab]():<br>
+### Practitioner [lab](https://portswigger.net/web-security/file-path-traversal/lab-superfluous-url-decode):<br>File path traversal, traversal sequences stripped with superfluous URL-decode
 
 </summary>
 
-******
+***This lab contains a [path traversal](https://portswigger.net/web-security/file-path-traversal) vulnerability in the display of product images.<br>The application blocks input containing path traversal sequences. It then performs a URL-decode of the input before using it.<br>To solve the lab, retrieve the contents of the `/etc/passwd` file.***
 
 - Solution 
 
-    1. check https://github.com/1N3/IntruderPayloads/blob/master/FuzzLists/traversal.txt
+    1. Use the predefined [payload](https://github.com/1N3/IntruderPayloads/blob/master/FuzzLists/traversal.txt) for fuzzing path traversal.
+    2. ffuf
+        ```sh
+        ffuf -u "https://uuid.web-security-academy.net/image?filename=FUZZ" -w traversal.txt -c
+        ```
+    3. `curl` an URL that is `200` matched.
 
 </details>
