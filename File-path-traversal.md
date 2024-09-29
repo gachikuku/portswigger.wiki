@@ -1,4 +1,4 @@
-<details>
+<Details>
 <summary>
 
 ### Apprentice [lab](https://portswigger.net/web-security/file-path-traversal/lab-simple):<br>File path traversal, simple case
@@ -113,7 +113,7 @@
 
 </summary>
 
-***This lab contains a [path traversal](https://portswigger.net/web-security/file-path-traversal) vulnerability in the display of product images.<br><The application validates that the supplied filename ends with the expected file extension.<br>To solve the lab, retrieve the contents of the `/etc/passwd` file.***
+***This lab contains a [path traversal](https://portswigger.net/web-security/file-path-traversal) vulnerability in the display of product images.<br>The application validates that the supplied filename ends with the expected file extension.<br>To solve the lab, retrieve the contents of the `/etc/passwd` file.***
 
 - Solution
 
