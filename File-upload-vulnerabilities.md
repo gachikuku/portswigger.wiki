@@ -37,8 +37,8 @@
     6. On a duplicated POST request press `ea` to open and edit the request body.
     7. Edit the binary file
         ```diff
-            -----------------------------110021003736074269862781810296
-            Content-Disposition: form-data; name="avatar"; filename="exploit.php"
+         -----------------------------110021003736074269862781810296
+         Content-Disposition: form-data; name="avatar"; filename="exploit.php"
        - Content-Type: text/plain
        + Content-Type: image/png
 
