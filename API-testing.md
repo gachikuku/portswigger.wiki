@@ -12,6 +12,6 @@
     1. Login as `wiener:peter`.
     2. Recon, find out an endpoint for an api. It's `/api`
     3. Read it's documentation.
-    4. Do **`e5`** to change the verb to **`DELETE`** (`flow.set @focus method value`) and send that request to `/api/user/calors` endpoint.
+    4. Do **`e5`** to change the verb to **`DELETE`** (`flow.set @focus method VERB`) and send that request to `/api/user/calors` endpoint.
 
 </details>
