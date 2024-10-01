@@ -99,3 +99,14 @@
     9. Exfiltrate flag with `cmd=cat%20/home/carlos/secret`.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab]():<br>
+
+</summary>
+
+******
+
+</details>
