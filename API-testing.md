@@ -29,14 +29,15 @@ To solve the lab, exploit a hidden API endpoint to buy a **Lightweight l33t Leat
 
     1. Log in as `wiener:peter`.
     2. Browse to the desired item, and observe the requests made. `/api/products/1/price` looks interesting.
-    3. ***`ea`*** to change the method of the request. After trying couple of [Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods) `PATCH` works.
-    4. Follow the error messages. Add request header `content-type:application/json`.
+    3. ***`e5`*** to change the method of the request. After trying couple of [Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods) `PATCH` works.
+    4. Follow the error messages.***`e8`*** to add a request header `content-type:application/json`.
     5. Send a json PATCH request.
         ```json
         {
             "price": 0
         }
         ```
-    6. Status 200, price is updated to 0 dollars.
+    6. STATUS 200, price is updated to 0 dollars.
+    7. Add item to cart and check the f**k out.
 
 </details>
