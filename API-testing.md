@@ -57,8 +57,8 @@ To solve the lab, find and exploit a mass assignment vulnerability to buy a **Li
     2. Place an order like someone would normally do. Study the requests made.
     3. Extra info for API can be found in the `/api` endpoint.
     4. The GET `/api/checkout` response reveals parameters in json format, which should be tinkered further.
-    5. Change the parameters and see what works. ***`r`*** play the requests and also change the method to POST.
-    6. HTTP STATUS 201 lab solved.
+    5. Change the parameters and see what works. ***`r`*** eplay the requests and also change the method to POST.
+    6. HTTP `STATUS 201` lab solved.
 
 
 </details>
