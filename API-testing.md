@@ -23,6 +23,6 @@ To solve the lab, find the exposed API documentation and delete `carlos`. You ca
 
 </summary>
 
-To solve the lab, exploit a hidden API endpoint to buy a *Lightweight l33t Leather Jacket.* You can log in to your own account using the following credentials: `wiener:peter`.
+To solve the lab, exploit a hidden API endpoint to buy a **Lightweight l33t Leather Jacket.** You can log in to your own account using the following credentials: `wiener:peter`.
 
 </details>
