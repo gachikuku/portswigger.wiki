@@ -25,4 +25,18 @@ To solve the lab, find the exposed API documentation and delete `carlos`. You ca
 
 To solve the lab, exploit a hidden API endpoint to buy a **Lightweight l33t Leather Jacket.** You can log in to your own account using the following credentials: `wiener:peter`.
 
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Browse to the desired item, and observe the requests made. `/api/products/1/price` looks interesting.
+    3. ***`ea`*** to change the method of the request. After trying couple of [Methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods) `PATCH` works.
+    4. Follow the error messages. Add request header `content-type:application/json`.
+    5. Send a json PATCH request.
+        ```json
+        {
+            "price": 0
+        }
+        ```
+    6. Status 200, price is updated to 0 dollars.
+
 </details>
