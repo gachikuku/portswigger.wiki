@@ -66,11 +66,11 @@ To solve the lab, find and exploit a mass assignment vulnerability to buy a **Li
 <details>
 <summary>
 
-### Practitioner [lab]():<br>
+### Practitioner [lab](https://portswigger.net/web-security/api-testing/server-side-parameter-pollution/lab-exploiting-server-side-parameter-pollution-in-query-string):<br>Exploiting server-side parameter pollution in a query string
 
 </summary>
 
-******
+To solve the lab, log in as the `administrator` and delete `carlos`.
 
 - Solution
 
@@ -78,6 +78,10 @@ To solve the lab, find and exploit a mass assignment vulnerability to buy a **Li
         ```sh
         echo "https://uuid.web-security-academy.net/" | hakrawler | sort -u
         ```
-    2. Make sure `:set nofixeol` is set!
+    2. Make sure `:set nofixeol` is set! If using vim or neovim.
+    3. 
+
+> NOTE:<br>
+> [Many editors will silently add a newline to the final line of a document (I'm looking at you, Vim).](https://github.com/mitmproxy/mitmproxy/blob/870dd03b172cfb3dfb74a5a57761b335fd9f1eab/mitmproxy/utils/strutils.py#L143)
 
 </details>
