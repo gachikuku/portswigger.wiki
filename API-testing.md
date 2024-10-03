@@ -62,3 +62,21 @@ To solve the lab, find and exploit a mass assignment vulnerability to buy a **Li
 
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab]():<br>
+
+</summary>
+
+******
+
+- Solution
+
+    1. Run a quick overview on the lab
+        ```sh
+        echo "https://uuid.web-security-academy.net/" | hakrawler | sort -u
+        ```
+
+</details>
