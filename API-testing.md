@@ -82,6 +82,6 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
     3. 
 
 > NOTE:<br>
-> [Many editors will silently add a newline to the final line of a document (I'm looking at you, Vim).](https://github.com/mitmproxy/mitmproxy/blob/870dd03b172cfb3dfb74a5a57761b335fd9f1eab/mitmproxy/utils/strutils.py#L143)
+> [*Many editors will silently add a newline to the final line of a document (I'm looking at you, Vim).*](https://github.com/mitmproxy/mitmproxy/blob/870dd03b172cfb3dfb74a5a57761b335fd9f1eab/mitmproxy/utils/strutils.py#L143)
 
 </details>
