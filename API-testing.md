@@ -78,5 +78,6 @@ To solve the lab, find and exploit a mass assignment vulnerability to buy a **Li
         ```sh
         echo "https://uuid.web-security-academy.net/" | hakrawler | sort -u
         ```
+    2. Make sure `:set nofixeol` is set!
 
 </details>
