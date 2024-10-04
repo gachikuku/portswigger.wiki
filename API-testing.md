@@ -81,7 +81,7 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
     2. Notice an interesting endpoint `/forgot-password`, which otherwise could be found by exploring the application.
     3. Try SSPP the data of the POST request of `/forgot-password` endpoint. Quick way to URL encode characters.
         ```sh
-        echo -n "=" | jq -sRr @uri
+        echo -n "<insert character>" | jq -sRr @uri
         ```
     5. **`x4`** to export a raw_request to a designated file, to FUZZ.
     6. Using **[Server-side variable names](https://github.com/antichown/burp-payloads/blob/master/Server-side%20variable%20names.pay)** payload, find out the value for `field`.
