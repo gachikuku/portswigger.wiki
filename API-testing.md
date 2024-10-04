@@ -83,7 +83,7 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
         ```sh
         echo -n "<insert character>" | jq -sRr @uri
         ```
-    3. Export (**`x4`**) a raw_request to a designated file.
+    3. Export (**`x4`**) a raw_request to a file (request.txt).
     4. FUZZ using **[Server-side variable names](https://github.com/antichown/burp-payloads/blob/master/Server-side%20variable%20names.pay)** payload, to find out the value of `field`.
         ```sh
         ffuf -request request.txt -w serversidevariablenames.txt -u https://uuid.web-security-academy.net/forgot-password -c
