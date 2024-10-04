@@ -79,7 +79,7 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
         echo "https://uuid.web-security-academy.net/" | hakrawler | sort -u
         ```
        Notice an interesting endpoint `/forgot-password`, which otherwise could be found by exploring the application.
-    2. Try SSPPoluting the data of the POST request of `/forgot-password` endpoint. Quick way to URL encode characters.
+    2. SSPP the data of the POST request of `/forgot-password` endpoint. Quick way to URL encode characters.
         ```sh
         echo -n "<insert character>" | jq -sRr @uri
         ```
