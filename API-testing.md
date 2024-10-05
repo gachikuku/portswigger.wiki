@@ -72,7 +72,7 @@ To solve the lab, find and exploit a mass assignment vulnerability to buy a **Li
 
 To solve the lab, log in as the `administrator` and delete `carlos`.
 
-- Solution
+#### - Solution
 
 1. Run a quick overview on the lab
     ```sh
@@ -110,9 +110,10 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
     ```
 5. Through BF, `username` and `email` are found as valid fields, because the response was the same as original.
 
+6. Inspect `/static/js/forgotPassword.js` to find out that `field` can take `reset_token` as a parameter.
 <details>
 <summary>
-6. Inspect `/static/js/forgotPassword.js` to find out that `field` can take `reset_token` as a parameter.
+JavaScript source code.
 </summary>
 
 ```js
