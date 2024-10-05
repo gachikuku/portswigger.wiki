@@ -110,12 +110,13 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
         ```
     5. Through BF, `username` and `email` are found as valid fields, because the response was the same as original.
 
+    6. Inspect `/static/js/forgotPassword.js` to find out that `field` can take `reset_token` as a parameter.
+
     <details>
     <summary>
-    6. Inspect `/static/js/forgotPassword.js` to find out that `field` can take `reset_token` as a parameter.
+            ```js
     </summary>
 
-            ```js
             let forgotPwdReady = (callback) => {
                 if (document.readyState !== "loading") callback();
                 else document.addEventListener("DOMContentLoaded", callback);
