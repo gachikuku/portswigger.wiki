@@ -109,7 +109,15 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
         csrf=YCtubTgoFPyal8fAO0kXNuKC90RZvtTi&username=administrator%26field=FUZZ%23
         ```
     5. Through BF, `username` and `email` are found as valid fields, because the response was the same as original.
+
+<details>
+
+<summary>
+
     6. Inspect `/static/js/forgotPassword.js` to find out that `field` can take `reset_token` as a parameter.
+
+</summary>
+
         ```js
         let forgotPwdReady = (callback) => {
             if (document.readyState !== "loading") callback();
@@ -187,6 +195,9 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
             }
         });
         ```
+
+</details>
+
     7. Make another POST request to `/forgot-password` endpoint but with data as shown below
         ```sh
         csrf=AonxPpz8VTPuuniYxXhxTIZChWrKwBRk&username=administrator%26field=reset_token%23
