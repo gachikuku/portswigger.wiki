@@ -110,13 +110,13 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
         ```
     5. Through BF, `username` and `email` are found as valid fields, because the response was the same as original.
 
-<details>
+    <details>
 
-<summary>
+    <summary>
 
     6. Inspect `/static/js/forgotPassword.js` to find out that `field` can take `reset_token` as a parameter.
 
-</summary>
+    </summary>
 
         ```js
         let forgotPwdReady = (callback) => {
@@ -194,9 +194,8 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
                 forgotPasswordBtn.addEventListener("click", displayMsg);
             }
         });
-        ```
-
-</details>
+    ```
+    </details>
 
     7. Make another POST request to `/forgot-password` endpoint but with data as shown below
         ```sh
