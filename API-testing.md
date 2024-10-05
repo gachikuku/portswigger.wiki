@@ -187,7 +187,7 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
             }
         });
         ```
-    7. Make another POST request to `forgot-password` endpoint but with data as shown below
+    7. Make another POST request to `/forgot-password` endpoint but with data as shown below
         ```sh
         csrf=AonxPpz8VTPuuniYxXhxTIZChWrKwBRk&username=administrator%26field=reset_token%23
         ```
@@ -195,7 +195,7 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
         ```sh
         /forgot-password?reset_token=<token>
         ```
-    9. Set a password, login in as `administrator` and access the `/admin` panel to delete poor `carlos`.
+    9. Set a password, login in as `administrator`, and access the `/admin` panel to delete poor `carlos`.
 
 > NOTE:<br>
 > [*Many editors will silently add a newline to the final line of a document (I'm looking at you, Vim).*](https://github.com/mitmproxy/mitmproxy/blob/870dd03b172cfb3dfb74a5a57761b335fd9f1eab/mitmproxy/utils/strutils.py#L143)
