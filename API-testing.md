@@ -192,7 +192,7 @@ To solve the lab, log in as the `administrator` and delete `carlos`.
             }
         });
         ```
-        <details>
+        </details>
 
     7. Make another POST request to `/forgot-password` endpoint but with data as shown below
         ```sh
