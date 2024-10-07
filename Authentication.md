@@ -188,3 +188,22 @@ This lab stores the user's password hash in a cookie. The lab also contains an X
 > Choosing the correct wordlist (or dictionary) is wiser.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/authentication/other-mechanisms/lab-brute-forcing-a-stay-logged-in-cookie):<br>Brute-forcing a stay-logged-in cookie
+
+</summary>
+
+This lab allows users to stay logged in even after they close their browser session. The cookie used to provide this functionality is vulnerable to brute-forcing.
+
+To solve the lab, brute-force Carlos's cookie to gain access to his "My account" page.
+
+- Your credentials: `wiener:peter`
+- Victim's username: `carlos`
+- [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
+
+- Solution
+
+</details>
