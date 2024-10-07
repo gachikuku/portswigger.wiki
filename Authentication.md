@@ -207,8 +207,11 @@ To solve the lab, brute-force Carlos's cookie to gain access to his "My account"
 - Solution
 
     1. Log in as `wiener:peter` with the `stay-logged-in` checkbox checked.
-    2. Notice the `stay-logged-in` cookie is in the form of `base64(username:md5hash)`.
-    3. Run python script to covert the wordlist into the desirable format for the cookie.
+    2. Then logout, and go to the login page.
+    3. Command+option+K to open konsole and go to the storage tab under cookies and insert the previous `stay-logged-in` cookie.
+    4. After refreshing and visiting *my account*, we verify that we can still be logged just with the `stay-logged-in` cookie.
+    5. Notice the `stay-logged-in` cookie is in the form of `base64(username:md5hash)`.
+    6. Run python script to covert the wordlist into the desirable format for the cookie.
         ```python
         import hashlib
         import base64
@@ -238,8 +241,8 @@ To solve the lab, brute-force Carlos's cookie to gain access to his "My account"
         process_file(input_file, output_file)
         print(f"Processed {input_file} and wrote the results to {output_file}")
         ```
-    4. Select and export (**`x4`**) the raw_request to FUZZ the `stay-logged-in` cookie, Change the endpoint to carlos instead of wiener.
-    5. FUZZzzzzzzzzzzzzzzz
+    7. Select and export (**`x4`**) the raw_request to FUZZ the `stay-logged-in` cookie, Change the endpoint to carlos instead of wiener.
+    8. FUZZzzzzzzzzzzzzzzz
         ```sh
         ffuf -request request -w output.txt -fc 302
         ```
