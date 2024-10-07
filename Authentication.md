@@ -181,6 +181,7 @@ This lab stores the user's password hash in a cookie. The lab also contains an X
         ```
         hashcat -m 0 -a 0 hash wordlist/rockyou.txt
         ```
+    8. Delete poor `carlos`.
 
 > NOTE:<br>
 > Brute force attacks generally take way longer than dictionary attacks.<br>
