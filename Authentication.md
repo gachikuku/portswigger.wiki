@@ -232,7 +232,7 @@ To solve the lab, brute-force Carlos's cookie to gain access to his "My account"
                     processed_line = process_line(line)
                     outfile.write(processed_line + '\n')
 
-        input_file = 'wordlist.txt'  # Replace with your input file name
+        input_file = 'wordlist.txt'
         output_file = 'output.txt'
 
         process_file(input_file, output_file)
