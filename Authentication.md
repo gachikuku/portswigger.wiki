@@ -12,7 +12,7 @@ This lab is vulnerable to username enumeration and password brute-force attacks.
 - [Candidate usernames](https://portswigger.net/web-security/authentication/auth-lab-usernames)
 - [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
 
-***To solve the lab, enumerate a valid username, brute-force this user's password, then access their account page.***
+To solve the lab, enumerate a valid username, brute-force this user's password, then access their account page.
 
 - Solution
 
