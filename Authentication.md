@@ -3,11 +3,11 @@
 <details>
 <summary>
 
-### Apprentice lab: [Username enumeration via different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses)
+### Apprentice [lab](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-different-responses):<br>Username enumeration via different responses
 
 </summary>
 
-***This lab is vulnerable to username enumeration and password brute-force attacks. It has an account with a predictable username and password, which can be found in the following wordlists:***
+This lab is vulnerable to username enumeration and password brute-force attacks. It has an account with a predictable username and password, which can be found in the following wordlists:
 
 - ***[Candidate usernames](https://portswigger.net/web-security/authentication/auth-lab-usernames)***
 - ***[Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)***
@@ -45,17 +45,16 @@
 <details>
 <summary>
 
-### Practitioner lab: [Username enumeration via subtly different responses](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-subtly-different-responses)
+### Practitioner [lab](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-subtly-different-responses):<br>Username enumeration via subtly different responses
 
 </summary>
 
-***This lab is subtly vulnerable to username enumeration and password brute-force attacks. It has an account with a predictable username and password, which can be found in the following wordlists:***
+This lab is subtly vulnerable to username enumeration and password brute-force attacks. It has an account with a predictable username and password, which can be found in the following wordlists:
 
-- ***[Candidate usernames](https://portswigger.net/web-security/authentication/auth-lab-usernames)***
-- ***[Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)***
+- [Candidate usernames](https://portswigger.net/web-security/authentication/auth-lab-usernames)
+- [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
 
-***To solve the lab, enumerate a valid username, brute-force this user's password, then access their account page.***
-
+To solve the lab, enumerate a valid username, brute-force this user's password, then access their account page.
 
 - Solution
 
@@ -91,14 +90,14 @@
 <details>
 <summary>
 
-### Apprentice lab: [2FA simple bypass](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass)
+### Apprentice [lab](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-simple-bypass):<br>2FA simple bypass
 
 </summary>
 
-***This lab's two-factor authentication can be bypassed. You have already obtained a valid username and password, but do not have access to the user's 2FA verification code. To solve the lab, access Carlos's account page.***
+This lab's two-factor authentication can be bypassed. You have already obtained a valid username and password, but do not have access to the user's 2FA verification code. To solve the lab, access Carlos's account page.
 
-- ***Your credentials: `wiener:peter`***
-- ***Victim's credentials `carlos:montoya`***
+- Your credentials: `wiener:peter`
+- Victim's credentials `carlos:montoya`
 
 - Solution ([Explaination](https://portswigger.net/web-security/authentication/multi-factor#bypassing-two-factor-authentication))
 
@@ -113,7 +112,7 @@
 <details>
 <summary>
 
-### Practitioner lab: [2FA broken logic](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic)
+### Practitioner [lab](https://portswigger.net/web-security/authentication/multi-factor/lab-2fa-broken-logic):<br>2FA broken logic
 
 </summary>
 
@@ -126,14 +125,14 @@
 <details>
 <summary>
 
-### Apprentice lab: [Password reset broken logic](https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-reset-broken-logic)
+### Apprentice [lab](https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-reset-broken-logic):<br>Password reset broken logic
 
 </summary>
 
-***This lab's password reset functionality is vulnerable. To solve the lab, reset Carlos's password then log in and access his "My account" page.***
+This lab's password reset functionality is vulnerable. To solve the lab, reset Carlos's password then log in and access his "My account" page.
 
-- ***Your credentials: `wiener:peter`***
-- ***Victim's username: `carlos`***
+- Your credentials: `wiener:peter`
+- Victim's username: `carlos`
 
 - Solution
 
@@ -149,14 +148,14 @@
 <details>
 <summary>
 
-### Practitioner lab: [Offline password cracking](https://portswigger.net/web-security/authentication/other-mechanisms/lab-offline-password-cracking)
+### Practitioner [lab](https://portswigger.net/web-security/authentication/other-mechanisms/lab-offline-password-cracking):<br>Offline password cracking
 
 </summary>
 
-***This lab stores the user's password hash in a cookie. The lab also contains an XSS vulnerability in the comment functionality. To solve the lab, obtain Carlos's `stay-logged-in` cookie and use it to crack his password. Then, log in as `carlos` and delete his account from the "My account" page.***
+This lab stores the user's password hash in a cookie. The lab also contains an XSS vulnerability in the comment functionality. To solve the lab, obtain Carlos's `stay-logged-in` cookie and use it to crack his password. Then, log in as `carlos` and delete his account from the "My account" page.
 
-- ***Your credentials: `wiener:peter`***
-- ***Victim's username: `carlos`***
+- Your credentials: `wiener:peter`
+- Victim's username: `carlos`
 
 - Solution
 
