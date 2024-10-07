@@ -169,3 +169,19 @@ This lab stores the user's password hash in a cookie. The lab also contains an X
 > Choosing the correct wordlist (or dictionary) is wiser.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/authentication/other-mechanisms/lab-offline-password-cracking):<br>Offline password cracking
+
+</summary>
+
+This lab stores the user's password hash in a cookie. The lab also contains an XSS vulnerability in the<br>comment functionality. To solve the lab, obtain Carlos's `stay-logged-in` cookie and use it to crack his<br>password. Then, log in as `carlos` and delete his account from the "My account" page.
+
+- Your credentials: `wiener:peter`
+- Victim's username: `carlos`
+
+- Solution
+
+</details>
