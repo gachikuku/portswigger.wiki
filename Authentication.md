@@ -83,6 +83,23 @@ To solve the lab, enumerate a valid username, brute-force this user's password, 
 >   hydra -L usernames.txt -P passwords.txt uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=^PASS^:Invalid username or password."
 >   ```
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/authentication/password-based/lab-username-enumeration-via-response-timing):<br>Username enumeration via response timing
+
+</summary>
+
+This lab is vulnerable to username enumeration using its response times. To solve the lab, enumerate a<br>valid username, brute-force this user's password, then access their account page.
+
+- Your credentials: `wiener:peter`
+- [Candidate usernames](https://portswigger.net/web-security/authentication/auth-lab-usernames)
+- [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
+
+- Solution
+
+</details>
+
 </details>
 
 ## multi-factor
