@@ -208,7 +208,7 @@ To solve the lab, brute-force Carlos's cookie to gain access to his "My account"
 
     1. Log in as `wiener:peter` with the `stay-logged-in` checkbox checked.
     2. Then logout.
-    3. Command+option+K to open konsole and go to the storage tab under cookies and insert the previous `stay-logged-in` cookie.
+    3. **`⌘ ⌥ K`** (*Firefox shortcut*)to open konsole and go to the storage tab under cookies and insert the previous `stay-logged-in` cookie.
     4. After refreshing and visiting *my account*, we verify that we can still be logged in just with the `stay-logged-in` cookie set.
     5. Notice the `stay-logged-in` cookie is in the form of `base64(username:md5hash)`.
     6. Run python script to covert the wordlist into the desirable format for the cookie.
