@@ -238,7 +238,7 @@ To solve the lab, brute-force Carlos's cookie to gain access to his "My account"
         process_file(input_file, output_file)
         print(f"Processed {input_file} and wrote the results to {output_file}")
         ```
-    4. Select and export (***`x4`***) the raw_request to FUZZ the `stay-logged-in` cookie, Change the endpoint to carlos instead of wiener.
+    4. Select and export (**`x4`**) the raw_request to FUZZ the `stay-logged-in` cookie, Change the endpoint to carlos instead of wiener.
     5. FUZZzzzzzzzzzzzzzzz
         ```sh
         ffuf -request request -w output.txt -fc 302
