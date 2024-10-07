@@ -159,7 +159,16 @@ This lab stores the user's password hash in a cookie. The lab also contains an X
 
 - Solution
 
-    1. Command [explaination](https://www.freecodecamp.org/news/hacking-with-hashcat-a-practical-guide/).
+    1. Login in as `wiener:peter` with `stay-logged-in` checkbox checked.
+    2. Notice in the response of the POST flow in the `set-cookie` header the cookie `stay-logged-in=d2llbmVyOjUxZGMzMGRkYzQ3M2Q0M2E2MDExZTllYmJhNmNhNzcw`
+    3. Decoding it reveals a `username:hash`.
+        ```sh
+        echo "d2llbmVyOjUxZGMzMGRkYzQ3M2Q0M2E2MDExZTllYmJhNmNhNzcw" | base64 -d
+        wiener:51dc30ddc473d43a6011e9ebba6ca770%
+        ```
+
+
+    10 . Command [explaination](https://www.freecodecamp.org/news/hacking-with-hashcat-a-practical-guide/).
     ```
     hashcat -m 0 -a 0 md5.txt wordlist/rockyou.txt
     ```
