@@ -35,8 +35,7 @@ To solve the lab, enumerate a valid username, brute-force this user's password, 
         ```
     7. Boom
 
-<br>
-
+> NOTE<br>
 > Using `hydra` can be tricky to use. *View-source* `⌘ ⌥ U` when using `hydra`. <br>
 > For example is the method *http* or *https*, is the type of the input *user* or *username*?
 
@@ -82,6 +81,7 @@ To solve the lab, enumerate a valid username, brute-force this user's password, 
 >   ```
 >   hydra -L usernames.txt -P passwords.txt uuid.web-security-academy.net https-post-form "/login:username=^USER^&password=^PASS^:Invalid username or password."
 >   ```
+</details>
 
 <details>
 <summary>
@@ -97,8 +97,6 @@ This lab is vulnerable to username enumeration using its response times. To solv
 - [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
 
 - Solution
-
-</details>
 
 </details>
 
