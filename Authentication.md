@@ -128,7 +128,7 @@ This lab is vulnerable due to a logic flaw in its password brute-force protectio
 - [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
 - Solution
 
-    1. Log in as `wiener:peter`, log out, and extract (**`x4`**) POST request to a file i.e. *request.txt*.
+    1. Log in as `wiener:peter`, log out, and extract (**`x4`**) the POST request to a file i.e. *request.txt*.
     2. Notice login gets blocked after some unsuccessful attempts so, alternate successful/unsuccessful login attempts to remain unblocked.
     3. Create usernames.txt wordlist.
         ```sh
