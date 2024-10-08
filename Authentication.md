@@ -110,7 +110,7 @@ This lab is vulnerable to username enumeration using its response times. To solv
         ```sh
         ffuf -request request -w passwords.txt:FUZZ -w range.txt:FOO -mode pitchfork
         ```
-    7. Seeing again something different, response time or even status code 302 means it's valid password for the enumerated user.
+    7. Seeing again something different, response time or even a different status code, means it's valid password for the enumerated user.
 
 
 </details>
