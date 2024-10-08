@@ -132,7 +132,7 @@ This lab is vulnerable due to a logic flaw in its password brute-force protectio
     2. Notice login gets blocked after some unsuccessful attempts so, alternate successful/unsuccessful login attempts to remain unblocked.
     3. Create usernames.txt wordlist.
         ```sh
-        seq 1 200 | awk 'NR % 2{print "carlos"} NR % 2 == 0 {print "wiener"}' > usernames.txt
+        seq 1 200 | awk 'NR % 2 != 0 {print "carlos"} NR % 2 == 0 {print "wiener"}' > usernames.txt
         ```
     4. Modify passwords.txt wordlist, by adding `peter` after every password. Vim macros can accomplish it easily.
     5. Fuzzzzzz fasterrrrr  uuuuuuuuuuuuuuuuuuuuuuuuuu fououuouououuuuuuuuuuuuuuuuuuul
