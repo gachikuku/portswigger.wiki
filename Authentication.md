@@ -102,11 +102,11 @@ This lab is vulnerable to username enumeration using its response times. To solv
     2. Modify the request query password so it's very very long. Replay (**`r`**) the request and notice the response time is much longer.
     3. Fuzz for username enumeration. Notice a limit protection has been implemented on the web app.
     4. In order to use pitchfork mode in `ffuf` we need a range of numbers within a text file. Open vim and type<br>[`:%!seq 100 200`](https://vi.stackexchange.com/questions/12/how-can-i-generate-a-list-of-sequential-numbers-one-per-line#answer-18)
-    5. In the extracted request add `X-Forwarded-For` header and set it to FOO (range.txt), username to FUZZ (usernames.txt), and the password to a very long lengthy one (response time differences).
+    5. In the extracted request add `X-Forwarded-For` header and set it to *FOO* (range.txt), username to *FUZZ* (usernames.txt), and the password to a very long lengthy one (response time differences).
         ```sh
         ffuf -request request -w usernames.txt:FUZZ -w range.txt:FOO -mode pitchfork
         ```
-    6. After finding the username successfully by seeing a much different response time, time to Change password query to FUZZ and brute force the password like so.
+    6. After finding the username successfully by seeing a much different response time, time to Change password query to *FUZZ* and brute force the password like so.
         ```sh
         ffuf -request request -w passwords.txt:FUZZ -w range.txt:FOO -mode pitchfork -c
         ```
