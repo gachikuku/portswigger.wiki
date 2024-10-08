@@ -106,7 +106,7 @@ This lab is vulnerable to username enumeration using its response times. To solv
         ```sh
         ffuf -request request -w usernames.txt:FUZZ -w range.txt:FOO -mode pitchfork
         ```
-    6. After finding the username successfully by seeing a much different response time, time to brute force the password like so.
+    6. After finding the username successfully by seeing a much different response time, time to Change password query to FUZZ and brute force the password like so.
         ```sh
         ffuf -request request -w passwords.txt:FUZZ -w range.txt:FOO -mode pitchfork
         ```
