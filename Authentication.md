@@ -128,6 +128,11 @@ This lab is vulnerable due to a logic flaw in its password brute-force protectio
 - [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
 - Solution
 
+    1. 
+        ```sh
+        awk 'NR % 2{print "odd"} NR % 2 == 0 { print "even"}' test.txt
+        ```
+
 </details>
 
 ## multi-factor
