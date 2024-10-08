@@ -108,7 +108,7 @@ This lab is vulnerable to username enumeration using its response times. To solv
         ```
     6. After finding the username successfully by seeing a much different response time, time to Change password query to FUZZ and brute force the password like so.
         ```sh
-        ffuf -request request -w passwords.txt:FUZZ -w range.txt:FOO -mode pitchfork
+        ffuf -request request -w passwords.txt:FUZZ -w range.txt:FOO -mode pitchfork -c
         ```
     7. Seeing again something different, response time or even a different status code, means it's valid password for the enumerated user.
 
