@@ -159,7 +159,7 @@ This lab is vulnerable to username enumeration. It uses account locking, but thi
 
 - Solution 
     
-    1. Create a list of usernames duplicated 5x.
+    1. To simulate an account lock, and thus creating a different unique response, create a list of usernames duplicated 5x.
         ```sh
         awk '{print $0 "\n" $0 "\n" $0 "\n" $0 "\n" $0}' usernames.txt > usernames5x.txt
         ```
