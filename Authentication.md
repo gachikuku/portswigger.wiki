@@ -191,7 +191,7 @@ This lab's password change functionality makes it vulnerable to brute-force atta
 
     1. Log in as `wiener:peter`.
     2. Notice in the POST request `username` is a hidden parameter which we can change.
-    3. Modify the POST request *data* `username` from `wiener` to `carlos` and replay (**`x`**) the request to make sure it's status code match the original. Export (**`x4`**) the request for ffuf.
+    3. Modify the POST request *data* `username` from `wiener` to `carlos` and replay (**`r`**) the request to make sure it's status code match the original. Export (**`x4`**) the request for ffuf.
     4. Try changing the password using *Change password* functionality and map out it's permutations.
          current-password  | new-password-1 | new-password-2 | response          | 
         | :--------------: | :------------: | :------------: | :---------------: |
