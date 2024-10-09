@@ -191,10 +191,12 @@ This lab's password change functionality makes it vulnerable to brute-force atta
 
     1. Log in as `wiener:peter`.
     2. Try changing the password using *Change password* functionality and map out it's permutations.
-         current-password  | new-password-1 | new-password-2 | response | 
-        | ------------- | ------------- | ------------- | ------------- |
-        | Content Cell  | Content Cell  | aaaaaaaaaaaaa | aaaaaaaaaaaaa |
-        | Content Cell  | Content Cell  | aaaaaaaaaaaaa | aaaaaaaaaaaaa |
+         current-password  | new-password-1 | new-password-2 | response          | 
+        | ---------------- | -------------- | -------------- | ----------------- |
+        | *Valid*          | `test`         | `test`         | `200` *Password changed successfully!* |
+        | *Valid*          | `test`         | `meow`         | `200` *New passwords do not match*     |
+        | *Invalid*        | `test`         | `test`         | `302`                                  |
+        | *Invalid*        | `test`         | `meow`         | `200` *Current password is incorrect*  |
 
 </details>
 
