@@ -208,6 +208,8 @@ This lab's password change functionality makes it vulnerable to brute-force atta
         ffuf -request request.txt -w passwords.txt:FUZZ -c
         ```
 
+> NOTE:<br>
+> Good practice is to change the request within mitmproxy first and then export it for fuzzing.
 
 </details>
 
