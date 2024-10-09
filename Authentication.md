@@ -175,43 +175,6 @@ This lab is vulnerable to username enumeration. It uses account locking, but thi
 
 </details>
 
-<details>
-<summary>
-
-### Practitioner [lab](https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-brute-force-via-password-change):<br>Password brute-force via password change
-
-</summary>
-
-This lab's password change functionality makes it vulnerable to brute-force attacks. To solve the lab, use the list of candidate passwords to brute-force Carlos's account and access his "My account" page.
-
-- Your credentials: `wiener:peter`
-- Victim's username: `carlos`
-- [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
-- Solution
-
-    1. Log in as `wiener:peter`.
-    2. Notice in the POST request `username` is a hidden parameter which we can change.
-    3. Modify the POST request *data* `username` from `wiener` to `carlos` and replay (**`r`**) the request to make sure it's status code match the original. Export (**`x4`**) the request for ffuf.
-    4. Try changing the password using *Change password* functionality and map out it's permutations.
-         current-password  | new-password-1 | new-password-2 | response          | 
-        | :--------------: | :------------: | :------------: | :---------------: |
-        | *Valid*          | `test`         | `test`         | `200` *Password changed successfully!* |
-        | *Valid*          | `test`         | `meow`         | `200` *New passwords do not match*     |
-        | *Invalid*        | `test`         | `test`         | `302`                                  |
-        | *Invalid*        | `test`         | `meow`         | `200` *Current password is incorrect*  |
-    5. Based on the table we want to fuzz for *current-password*, but with *new-password-1* and *new-password-2* to be different.
-        ```
-        username=carlos&current-password=FUZZ&new-password-1=test&new-password-2=meow
-        ```
-    6. Fuzz with ffuf and filter through sizes to pick the odd one out as the password.
-        ```sh
-        ffuf -request request.txt -w passwords.txt:FUZZ -c
-        ```
-
-> NOTE:<br>
-> Good practice is to change the request within mitmproxy first and then export it for fuzzing.
-
-</details>
 
 ## multi-factor
 
@@ -374,5 +337,43 @@ To solve the lab, brute-force Carlos's cookie to gain access to his "My account"
         ```sh
         ffuf -request request -w output.txt -fc 302
         ```
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-brute-force-via-password-change):<br>Password brute-force via password change
+
+</summary>
+
+This lab's password change functionality makes it vulnerable to brute-force attacks. To solve the lab, use the list of candidate passwords to brute-force Carlos's account and access his "My account" page.
+
+- Your credentials: `wiener:peter`
+- Victim's username: `carlos`
+- [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Notice in the POST request `username` is a hidden parameter which we can change.
+    3. Modify the POST request *data* `username` from `wiener` to `carlos` and replay (**`r`**) the request to make sure it's status code match the original. Export (**`x4`**) the request for ffuf.
+    4. Try changing the password using *Change password* functionality and map out it's permutations.
+         current-password  | new-password-1 | new-password-2 | response          | 
+        | :--------------: | :------------: | :------------: | :---------------: |
+        | *Valid*          | `test`         | `test`         | `200` *Password changed successfully!* |
+        | *Valid*          | `test`         | `meow`         | `200` *New passwords do not match*     |
+        | *Invalid*        | `test`         | `test`         | `302`                                  |
+        | *Invalid*        | `test`         | `meow`         | `200` *Current password is incorrect*  |
+    5. Based on the table we want to fuzz for *current-password*, but with *new-password-1* and *new-password-2* to be different.
+        ```
+        username=carlos&current-password=FUZZ&new-password-1=test&new-password-2=meow
+        ```
+    6. Fuzz with ffuf and filter through sizes to pick the odd one out as the password.
+        ```sh
+        ffuf -request request.txt -w passwords.txt:FUZZ -c
+        ```
+
+> NOTE:<br>
+> Good practice is to change the request within mitmproxy first and then export it for fuzzing.
 
 </details>
