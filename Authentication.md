@@ -190,7 +190,7 @@ This lab's password change functionality makes it vulnerable to brute-force atta
 - Solution
 
     1. Log in as `wiener:peter`.
-    2. Go to `/change-password` functionality and explore the permutations.
+    2. Try changing the password using *Change password* functionality and map out it's permutations.
          First Header  | Second Header |
         | ------------- | ------------- |
         | Content Cell  | Content Cell  |
