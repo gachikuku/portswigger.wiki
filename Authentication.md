@@ -189,7 +189,12 @@ This lab's password change functionality makes it vulnerable to brute-force atta
 - [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
 - Solution
 
-    1. 
+    1. Log in as `wiener:peter`.
+    2. Go to `/change-password` functionality and explore the permutations.
+         First Header  | Second Header |
+        | ------------- | ------------- |
+        | Content Cell  | Content Cell  |
+        | Content Cell  | Content Cell  |
 
 </details>
 
