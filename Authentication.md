@@ -190,13 +190,21 @@ This lab's password change functionality makes it vulnerable to brute-force atta
 - Solution
 
     1. Log in as `wiener:peter`.
-    2. Try changing the password using *Change password* functionality and map out it's permutations.
+    2. Notice in the POST request `username` is a hidden parameter which we can change.
+    3. Modify the POST request *data* `username` from `wiener` to `carlos` and replay (**`x`**) the request to make sure it's status code match the original. Export (**`x4`**) the request for ffuf.
+    4. Try changing the password using *Change password* functionality and map out it's permutations.
          current-password  | new-password-1 | new-password-2 | response          | 
         | :--------------: | :------------: | :------------: | :---------------: |
         | *Valid*          | `test`         | `test`         | `200` *Password changed successfully!* |
         | *Valid*          | `test`         | `meow`         | `200` *New passwords do not match*     |
         | *Invalid*        | `test`         | `test`         | `302`                                  |
         | *Invalid*        | `test`         | `meow`         | `200` *Current password is incorrect*  |
+    5. Based on the table we want to fuzz for *current-password*, but with *new-password-1* and *new-password-2* to be different.
+        ```
+        username=carlos&current-password=FUZZ&new-password-1=test&new-password-2=meow
+        ```
+        Filter through size and pick the odd one out as the password.
+
 
 </details>
 
