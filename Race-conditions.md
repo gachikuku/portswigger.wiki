@@ -14,7 +14,7 @@ You can log in to your account with the following credentials: `wiener:peter`.
 <details>
 <summary>
 
-1. Start mitmproxy with a custom script `mitmproxy -s xspa.py`.
+Start mitmproxy with a custom script `mitmproxy -s xspa.py`.
 
 </summary>
 
