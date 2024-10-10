@@ -31,7 +31,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 - Solution
 
     1. Login as `wiener:peter`.
-    2. Do what normally would do if someone lose a password. Study the requests.
+    2. Do what normally would someone do, if password was lost. Study the flow.
     3. Modify the POST request of `/forgot-password` by adding a [`:authority: domain`](https://stackoverflow.com/questions/70502726/what-is-the-purpose-of-http2-pseudo-headers-authority-method) header and changing the username to `carlos`.
     4. Replay (**`r`**) the request and go to logs. A token is received from a different IP. Copy the token and reset the password for `carlos`.
     5. Login as `carlos`.
