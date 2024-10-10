@@ -17,7 +17,6 @@ You can log in to your account with the following credentials: `wiener:peter`.
 1. Start mitmproxy with a custom script `mitmproxy -s xspa.py`.
 
 </summary>
-</details>
 
 ```python
 import mitmproxy.http
@@ -99,6 +98,8 @@ class SinglePacketAttackAddonV1:
 addons = [SinglePacketAttackAddonV1()]
 ```
 xspa.py
+
+</details>
 
 
 > NOTE:<br>
