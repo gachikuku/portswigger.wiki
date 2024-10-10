@@ -175,6 +175,43 @@ This lab is vulnerable to username enumeration. It uses account locking, but thi
 
 </details>
 
+<details>
+<summary>
+
+### Expert [lab](https://portswigger.net/web-security/authentication/password-based/lab-broken-brute-force-protection-multiple-credentials-per-request):<br>Broken brute-force protection, multiple credentials per request
+
+</summary>
+
+This lab is vulnerable due to a logic flaw in its brute-force protection. To solve the lab, brute-force Carlos's password, then access his account page.
+
+- Victim's username: `carlos`
+- [Candidate passwords](https://portswigger.net/web-security/authentication/auth-lab-passwords)
+
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Notice the POST request for `/login` is in a form of json.
+        ```json
+        {
+        "password": "peter",
+        "username": "wiener"
+        }
+        ```
+    3. Modify json file so `username` is `carlos` and it has all the passwords inside it.
+        ```json
+        {
+          "username": "carlos",
+          "password": [
+            "123456",
+            "password",
+            ...
+            "moscow"
+          ]
+        }
+        ```
+    4. If STATUS is `302` or something interesting, login in again and intercept the request so it can be shown in the browser.
+
+</details>
 
 ## multi-factor
 
