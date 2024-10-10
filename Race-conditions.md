@@ -13,7 +13,7 @@ You can log in to your account with the following credentials: `wiener:peter`.
 
 <details>
 <summary>
-1. Start mitmproxy with a custom script `mitmproxy -s xspa.py`.
+1. Start mitmproxy with a custom script (mitmproxy -s xspa.py).
 </summary>
 
 ```python
@@ -99,6 +99,9 @@ xspa.py
 
 </details>
 
+2. Add an item like normally would someone do, applying the coupon at the end.
+3. Cancel the coupon and repeat the request. Single packet attack will be executed and a race condition will be met.
+4. Buy l33t jacket.
 
 > NOTE:<br>
 > Solving this lab requires https://github.com/nxenon/h2spacex/ python library.
