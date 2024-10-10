@@ -16,6 +16,6 @@ To solve the lab, use a WebSocket message to trigger an `alert()` popup in the s
         ```
         {"message":"<img src=x onerror=alert(1)>"}
         ```
-    3. 
+    3. Forward all requests (**`A`**).
 
 </details>
