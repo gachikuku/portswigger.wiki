@@ -358,8 +358,8 @@ This lab's password change functionality makes it vulnerable to brute-force atta
     2. Notice in the POST request `username` is a hidden parameter which we can change.
     3. Modify the POST request *data* `username` from `wiener` to `carlos` and replay (**`r`**) the request to make sure it's status code match the original. Export (**`x4`**) the request for ffuf.
     4. Try changing the password using *Change password* functionality and map out it's permutations.
-         current-password  | new-password-1 | new-password-2 | response          | 
-        | :--------------: | :------------: | :------------: | :---------------: |
+         current-password  | new-password-1 | new-password-2 | response                               | 
+        | :--------------: | :------------: | :------------: | :------------------------------------: |
         | *Valid*          | `test`         | `test`         | `200` *Password changed successfully!* |
         | *Valid*          | `test`         | `meow`         | `200` *New passwords do not match*     |
         | *Invalid*        | `test`         | `test`         | `302`                                  |
@@ -375,5 +375,23 @@ This lab's password change functionality makes it vulnerable to brute-force atta
 
 > NOTE:<br>
 > Good practice is to change the request within mitmproxy first and then export it for fuzzing.
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/authentication/other-mechanisms/lab-password-reset-poisoning-via-middleware):<br>Password reset poisoning via middleware
+
+</summary>
+
+This lab is vulnerable to password reset poisoning. The user `carlos` will carelessly click on any links in emails that he receives. To solve the lab, log in to Carlos's account. You can log in to your own account using the following credentials: `wiener:peter`. Any emails sent to this account can be read via the email client on the exploit server.
+
+- Solution
+    
+    1. Click on *Forgot password?*.
+    2. Enter `wiener`.
+    3. Modify the `/forgot-password` POST request by adding `X-Forwarded-Host: domain` and changing the username to `carlos`.
+    4. Access the logs and use the token generated to reset poor `carlos`'s password and use it to log in as Carlos.
 
 </details>
