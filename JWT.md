@@ -20,4 +20,4 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 > [!CAUTION]
 > *[JWT uses Base64url, which is slightly different from Base64.](https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts#answer-58344036)*<br>
-> See https://b64encode.com/blog/base64url-guide/ for differences.
+> See [image](https://b64encode.com/wp-content/uploads/2023/09/base64-vs-base64url-characters-differences-infographic-min-683x1024.png) for differences.
