@@ -12,12 +12,18 @@ You can log in to your own account using the following credentials: `wiener:pete
 - Solution
 
     1. Log in as `wiener:peter`.
-    2. Notice cookie is a JWT. Run `jwt_tool`.
+    2. Notice in the requests the cookie is a JWT token.
+    3. Try accessing `/admin`, export (**`x4`**) the request.
+    4. Run `jwt_tool`.
         ```sh
-        ./jwt_tool.py <token> -T
-    3. Tamper with it, replacing `wiener` -> `administrator`.
-    4. Open browser's developer tools under the *Storage* tab in cookies, replace the value with the one generated from the tool.
-    5. Delete Carlito.
+        jwt_tool.py -r request.txt
+        ```
+        Observe the decoded token values.
+    5. Run the following.
+        ```sh
+        jwt_tool.py -r request.txt -I -pc sub -pv administrator -v
+        ```
+    6. Copy the tempered value to the browser and go to `/admin`, and delete `carlos`.
 
 </details>
 
