@@ -29,6 +29,4 @@ You can log in to your own account using the following credentials: `wiener:pete
 </details>
 
 > [!CAUTION]
-> *[JWT uses Base64url, which is slightly different from Base64.](https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts#answer-58344036)*<br>
-> <br>
-> `echo -n 'string' | base64 | tr '/+' '_-' | tr -d '='`
+> *[JWT uses Base64url, which is slightly different from Base64.](https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts#answer-58344036)*
