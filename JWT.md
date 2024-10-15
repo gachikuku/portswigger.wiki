@@ -23,7 +23,8 @@ You can log in to your own account using the following credentials: `wiener:pete
         ```sh
         jwt_tool.py -r request.txt -I -pc sub -pv administrator -v
         ```
-    6. Copy the tempered value to the browser and go to `/admin`, and delete `carlos`.
+    6. Go back to mitmproxy, observer the request that was sent using jwt_tool. Copy the cookie value and paste it to browser.
+    7. Access `/admin` panel and delete Carlilto.
 
 </details>
 
