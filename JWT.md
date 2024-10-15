@@ -17,6 +17,7 @@ You can log in to your own account using the following credentials: `wiener:pete
         ./jwt_tool.py <token> -T
     3. Tamper with it, replacing `wiener` -> `administrator`.
     4. Open browser's developer tools under the *Storage* tab in cookies, replace the value with the one generated from the tool.
+    5. Delete Carlito.
 
 </details>
 
