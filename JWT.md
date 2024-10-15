@@ -10,14 +10,13 @@ To solve the lab, modify your session token to gain access to the admin panel at
 You can log in to your own account using the following credentials: `wiener:peter`
 
 
-- Solution (manual)
-
-
-- Solution (jwt_tool)
-
+- Solution
 
 </details>
 
 > [!CAUTION]
 > *[JWT uses Base64url, which is slightly different from Base64.](https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts#answer-58344036)*<br>
-> See [image](https://b64encode.com/wp-content/uploads/2023/09/base64-vs-base64url-characters-differences-infographic-min-683x1024.png) for differences.
+> | First Header  | Second Header |
+> | ------------- | ------------- |
+> | Content Cell  | Content Cell  |
+> | Content Cell  | Content Cell  |
