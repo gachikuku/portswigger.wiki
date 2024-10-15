@@ -16,7 +16,9 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 > [!CAUTION]
 > *[JWT uses Base64url, which is slightly different from Base64.](https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts#answer-58344036)*<br>
-> | First Header  | Second Header |
-> | ------------- | ------------- |
-> | Content Cell  | Content Cell  |
-> | Content Cell  | Content Cell  |
+> *Differences*
+> | Base64  | Base64url |
+> | :-----: | :-------: |
+> |      +  |        -  |
+> |      /  |        _  |
+> |      =  |           |
