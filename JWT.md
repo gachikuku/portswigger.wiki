@@ -176,7 +176,7 @@ You can log in to your own account using the following credentials: `wiener:pete
         jwt_tool.py -r request.txt
         ```
         Observe the decoded token values.
-    5. Check, endpoint `/jkws.json` exist. It can be through discovery.
+    5. Check, endpoint `/jkws.json` exist. It can be found, through discovery.
     6. Copy the key into this python script
         ```python
         import json
