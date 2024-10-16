@@ -220,8 +220,18 @@ You can log in to your own account using the following credentials: `wiener:pete
     8. Go back to mitmproxy, observer the request that was sent using jwt_tool. Copy the cookie value and paste it to browser.
     9. Access `/admin` panel and delete Carlilto.
 
-
     </details>
+
+<details>
+<summary>
+
+### Practitioner [lab]():<br>
+
+</summary>
+
+https://github.com/nu11secur1ty/rsa_sign2n/blob/main/jwt_forgery.py
+
+</details>
 
 > [!NOTE]
 > *[JWT uses Base64url, which is slightly different from Base64.](https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts#answer-58344036)*
