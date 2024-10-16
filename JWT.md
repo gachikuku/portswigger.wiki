@@ -31,7 +31,7 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Practitioner [lab](https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-flawed-signature-verification):<br>JWT authentication bypass via flawed signature verification
+### Apprentice [lab](https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-flawed-signature-verification):<br>JWT authentication bypass via flawed signature verification
 
 </summary>
 
