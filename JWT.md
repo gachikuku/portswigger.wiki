@@ -93,5 +93,37 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass-via-jwk-header-injection):<br>JWT authentication bypass via jwk header injection
+
+</summary>
+
+This lab uses a JWT-based mechanism for handling sessions. The server supports the `jwk` parameter in the JWT header. This is sometimes used to embed the correct verification key directly in the token. However, it fails to check whether the provided key came from a trusted source.<br>
+To solve the lab, modify and sign a JWT that gives you access to the admin panel at `/admin`, then delete the user `carlos`.<br>
+You can log in to your own account using the following credentials: `wiener:peter`
+
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Notice in the requests the cookie is a JWT token.
+    3. Try accessing `/admin`, export (**`x4`**) the request.
+    4. Run `jwt_tool`.
+        ```sh
+        jwt_tool.py -r request.txt
+        ```
+        Observe the decoded token values.
+    5. After some futile attempts one should examine the JWT closer at [jwt.io](https://jwt.io/).
+    6. Change `sub` and `kid` to proper values.
+        ```sh
+        jwt_tool.py -r request.txt -I -pc sub -pv administrator -hc kid -hv jwt_tool -v -X i
+        ```
+    7. Go back to mitmproxy, observer the request that was sent using jwt_tool. Copy the cookie value and paste it to browser.
+    8. Access `/admin` panel and delete Carlilto.
+
+
+</details>
+
 > [!NOTE]
 > *[JWT uses Base64url, which is slightly different from Base64.](https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts#answer-58344036)*
