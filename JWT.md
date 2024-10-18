@@ -225,11 +225,19 @@ You can log in to your own account using the following credentials: `wiener:pete
 <details>
 <summary>
 
-### Practitioner [lab]():<br>
+### Expert [lab](https://portswigger.net/web-security/jwt/algorithm-confusion/lab-jwt-authentication-bypass-via-algorithm-confusion-with-no-exposed-key):<br>JWT authentication bypass via algorithm confusion with no exposed key
 
 </summary>
 
-https://github.com/nu11secur1ty/rsa_sign2n/blob/main/jwt_forgery.py
+This lab uses a JWT-based mechanism for handling sessions. It uses a robust RSA key pair to sign and verify tokens. However, due to implementation flaws, this mechanism is vulnerable to algorithm confusion attacks.<br>
+To solve the lab, first obtain the server's public key. Use this key to sign a modified session token that gives you access to the admin panel at `/admin`, then delete the user `carlos`.<br>
+You can log in to your own account using the following credentials: `wiener:peter`
+
+- Solution
+
+    1.
+    2.
+    3. https://github.com/nu11secur1ty/rsa_sign2n/blob/main/jwt_forgery.py
 
 </details>
 
