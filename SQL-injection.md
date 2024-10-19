@@ -41,8 +41,8 @@ To solve the lab, perform a SQL injection attack that logs in to the application
     4. Visual the query, add `administrator` in the username field and `' or 1=1 --` in the password field.
 
 > NOTE:<br>
-> `'` Closes the string so we are able to tinker the query. 
-> `--` is added always in the end so we comment everything to the right side.
+> `'` Closes the string so we are able to tinker the query.<br>
+> `--` is added always in the end so we comment everything to the right side.<br>
 > Truth value is added for the query logic. If something OR something that is always true like (1=1).
 
 </details>
