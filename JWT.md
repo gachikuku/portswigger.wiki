@@ -133,7 +133,18 @@ You can log in to your own account using the following credentials: `wiener:pete
 
 This lab uses a JWT-based mechanism for handling sessions. The server supports the `jku` parameter in the JWT header. However, it fails to check whether the provided URL belongs to a trusted domain before fetching the key.<br>
 To solve the lab, forge a JWT that gives you access to the admin panel at /admin, then delete the user `carlos`.<br>
-You can log in to your own account using the following credentials: `wiener:pete`r
+You can log in to your own account using the following credentials: `wiener:peter`
+
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Notice in the requests the cookie is a JWT token.
+    3. Try accessing `/admin`, export (**`x4`**) the request.
+    4. Run `jwt_tool`.
+        ```sh
+        jwt_tool.py -r request.txt
+        ```
+        Observe the decoded token values.
 
 </details>
 
