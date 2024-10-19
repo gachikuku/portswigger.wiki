@@ -1,25 +1,24 @@
-## APPRENTICE
-
 <details>
 <summary>
 
-### Lab: [SQL injection vulnerability in WHERE clause allowing retrieval of hidden data](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data)
+### Apprentice [lab](https://portswigger.net/web-security/sql-injection/lab-retrieve-hidden-data):<br>SQL injection vulnerability in WHERE clause allowing retrieval of hidden data
 
 </summary>
 
-***This lab contains a SQL injection vulnerability in the product category filter. When the<br>user selects a category, the application carries out a SQL query like the following:<br>
-`SELECT * FROM products WHERE category = 'Gifts' AND released = 1`<br>
-To solve the lab, perform a SQL injection attack that causes the application to display one<br>or more unreleased products***
+This lab contains a [SQL injection](https://portswigger.net/web-security/sql-injection) vulnerability in the product category filter. When the user selects a category, the application carries out a SQL query like the following:<br>
+```
+SELECT * FROM products WHERE category = 'Gifts' AND released = 1
+```
+To solve the lab, perform a SQL injection attack that causes the application to display one or more unreleased products.
 
 - Solution
-    ```sql
-    'OR 1=1 --
-    ```
 
-- NOTE<br>
-    Modify the `category` parameter, giving it the truthy value.
-    <br>Single quote **'** escapes the quotes and -- adds comments after anything else!
-    <br>`sqlmap -u <URL> --batch` revealed that the DBMS was PostgreSQL.
+    1. Select a *category*.
+    2. Test by adding a `'` at the end. There is status code of 500 meaning internal error.
+    3. Adding `--` at the end of the query, resolves the internal error and nothing is displayed.
+    4. Imagine an SQL query and modify it by finally adding a truthy value too, to the following.
+        ```
+        ' OR 1=1 --
+        ```
+
 </details>
-
-## PRACTITIONER
