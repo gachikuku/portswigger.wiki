@@ -20,10 +20,6 @@ To solve the lab, perform a SQL injection attack that causes the application to 
         ```
         ' OR 1=1 --
         ```
-> NOTE:<br>
-> `'` Closes the string so we are able to tinker the query. 
-> `--` is added always in the end so we comment everything to the right side.
-> Truth value is added for the query logic. If something OR something that is always true like (1=1).
 
 </details>
 
@@ -43,5 +39,10 @@ To solve the lab, perform a SQL injection attack that logs in to the application
     2. Try login as `administrator` but with the `'` appended. Notice the code 500 of internal error which hints an SQL query is taking place in server side.
     3. *Username* and *password* fields are combined to make an SQL query.
     4. Visual the query, add `administrator` in the username field and `' or 1=1 --` in the password field.
+
+> NOTE:<br>
+> `'` Closes the string so we are able to tinker the query. 
+> `--` is added always in the end so we comment everything to the right side.
+> Truth value is added for the query logic. If something OR something that is always true like (1=1).
 
 </details>
