@@ -20,6 +20,10 @@ To solve the lab, perform a SQL injection attack that causes the application to 
         ```
         ' OR 1=1 --
         ```
+> NOTE:<br>
+> `'` Closes the string so we are able to tinker the query. 
+> `--` is added always in the end so we comment everything to the right side.
+> Truth value is added for the query logic. If something OR something that is always true like (1=1).
 
 </details>
 
