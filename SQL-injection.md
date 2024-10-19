@@ -22,3 +22,22 @@ To solve the lab, perform a SQL injection attack that causes the application to 
         ```
 
 </details>
+
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/sql-injection/lab-login-bypass):<br>SQL injection vulnerability allowing login bypass
+
+</summary>
+
+This lab contains a [SQL injection](https://portswigger.net/web-security/sql-injection) vulnerability in the login function.<br>
+To solve the lab, perform a SQL injection attack that logs in to the application as the `administrator` user.
+
+- Solution
+
+    1. Try login at `wiener:peter`
+    2. Try login as `administrator` but with the `'` appended. Notice the code 500 of internal error which hints an SQL query is taking place in server side.
+    3. *Username* and *password* fields are combined to make an SQL query.
+    4. Visual the query, add `administrator` in the username field and `' or 1=1 --` in the password field.
+
+</details>
