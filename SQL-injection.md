@@ -46,3 +46,24 @@ To solve the lab, perform a SQL injection attack that logs in to the application
 > Truth value is added for the query logic. If something OR something that is always true like (1=1).
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/sql-injection/union-attacks/lab-determine-number-of-columns):<br>SQL injection UNION attack, determining the number of columns returned by the query
+
+</summary>
+
+This lab contains a SQL injection vulnerability in the product category filter. The results from the query are returned in the application's response, so you can use a UNION attack to retrieve data from other tables. The first step of such an attack is to determine the number of columns that are being returned by the query. You will then use this technique in subsequent labs to construct the full attack.<br>To solve the lab, determine the number of columns returned by the query by performing a [SQL injection UNION](https://portswigger.net/web-security/sql-injection/union-attacks) attack that returns an additional row containing null values.
+    
+- Solution
+
+    1. Select a category.
+    2. Adding a `'` causes an internal error.
+    3. Use `order by 1` to find out the number of columns.
+    4. Then use the number before the error to use for null.
+        ``` 
+        ' union select null, null, ...,null -- 
+        ```
+
+</details>
