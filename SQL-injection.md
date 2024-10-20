@@ -63,7 +63,7 @@ This lab contains a SQL injection vulnerability in the product category filter. 
     3. Use `order by 1` to find out the number of columns.
     4. Then use the number before the error to use for null.
         ``` 
-        ' union select null, null, ...,null -- 
+        ' union select null, null, ..., null -- 
         ```
 
 </details>
