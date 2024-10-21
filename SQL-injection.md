@@ -138,4 +138,4 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 </details>
 
 [!NOTE]
-> When crafting payloads, portswigger's [cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet) can be used as reference.
+When crafting payloads, portswigger's [cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet) can be used as reference.
