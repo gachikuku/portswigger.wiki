@@ -120,7 +120,7 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
     1. Select a category and try `' --` to observe an internal error.
     2. Find out how many columns are they by using `' union select null from users --`.
     3. After determine the data type of each column `' union select null 'a' from users --`.
-    4. z3nsh3ll has a nice [explaination](https://youtu.be/lu_8CT0JwZs?t=415) on how to derive to the final payload.
+    4. z3nsh3ll has a nice [explaination](https://youtu.be/lu_8CT0JwZs?t=415) on how the final payload can be derived.
     5. Someone can use two payloads.
         1. For usernames
         ```
