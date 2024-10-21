@@ -137,5 +137,18 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab]():<br>
+
+</summary>
+
+- Solution
+    
+    1. Take care how `#` might get represented! url encoded it!
+
+</details>
+
 > [!TIP]
 > When crafting payloads, portswigger's [cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet) can be used as reference.
