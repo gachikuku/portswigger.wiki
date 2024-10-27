@@ -160,3 +160,6 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 
 > [!TIP]
 > When crafting payloads, portswigger's [cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet) can be used as reference.
+
+> [!NOTE]
+> `sqlmap -u 'https://uuid.web-security-academy.net/filter?parameter=' --dump` can automatically solve a lab, it is encourage to manually test though.
