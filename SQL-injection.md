@@ -156,6 +156,8 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
         ' union select null, @@version %23
         ```
 
+</details>
+
 <details>
 <summary>
 
@@ -189,8 +191,6 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 > [NOTE]<br>
 > When making an SQL query using SINGLE quotes not double.<br>
 > Trying different both is encouraged though.
-
-</details>
 
 </details>
 
