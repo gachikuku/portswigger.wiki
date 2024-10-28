@@ -47,6 +47,8 @@ To solve the lab, perform a SQL injection attack that logs in to the application
 
 </details>
 
+## union-attacks
+
 <details>
 <summary>
 
@@ -137,6 +139,8 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 
 </details>
 
+## examining-the-database
+
 <details>
 <summary>
 
@@ -193,6 +197,8 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 > Trying different both is encouraged though.
 
 </details>
+
+## blind
 
 <details>
 <summary>
