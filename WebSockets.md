@@ -28,10 +28,6 @@ To solve the lab, use a WebSocket message to trigger an `alert()` popup in the s
 </summary>
 
 - Solution
-    
-    1. `: set modify_headers /X-Forwarded-For/1.1.1.1`
-        ```
-        ```
 
     1. Go to live chat and try an XSS payload:
         ```
