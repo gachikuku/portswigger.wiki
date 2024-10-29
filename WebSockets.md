@@ -41,5 +41,6 @@ To solve the lab, use a WebSocket message to trigger an `alert()` popup in the s
     4. Trying out obfuscated XSS:
         ```
         <img src=1 oNeRrOr=alert`1`;>
+        ```
 
 </details>
