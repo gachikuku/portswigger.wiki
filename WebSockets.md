@@ -19,3 +19,18 @@ To solve the lab, use a WebSocket message to trigger an `alert()` popup in the s
     3. Forward all requests (**`A`**).
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab]():<br>
+
+</summary>
+
+- Solution
+    
+    1. `: set modify_headers /X-Forwarded-For/1.1.1.1`
+    ```
+    ```
+
+</details>
