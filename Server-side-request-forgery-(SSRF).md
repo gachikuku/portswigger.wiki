@@ -118,3 +118,14 @@
 > Double url encoding is same as base16 encoding
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/ssrf/lab-ssrf-filter-bypass-via-open-redirection):<br>SSRF with filter bypass via open redirection vulnerability
+
+</summary>
+
+- Solution visit [this](https://portswigger.net/web-security/learning-paths/ssrf-attacks/ssrf-attacks-circumventing-defenses/ssrf/lab-ssrf-filter-bypass-via-open-redirection#)
+
+</details>
