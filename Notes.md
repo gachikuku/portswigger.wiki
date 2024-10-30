@@ -40,6 +40,31 @@ Firefox plugins
 
 Commands:
 - 
+request
+```diff
+POST /challenges/challenge-2.php HTTP/1.1
+Host: www.bugbountytraining.com
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:131.0) Gecko/20100101 Firefox/131.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/png,image/svg+xml,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
++ Accept-Encoding: identity
+- Accept-Encoding: gzip, deflate, br, zstd
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 15
+Origin: https://www.bugbountytraining.com
+Connection: keep-alive
+Referer: https://www.bugbountytraining.com/challenges/challenge-2.php
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: same-origin
+Sec-Fetch-User: ?1
+Priority: u=0, i
+
+imageClass=img1
+
+```
+
 ```sh
 cat request.txt | socat - openssl:www.bugbountytraining.com:443,commonname=www.bugbountytraining.com > test.html && open -a Firefox test.html
 ```
