@@ -7,6 +7,6 @@
 
 - Solution
 
-    1. check https://github.com/0xInfection/XSRFProbe
+    1. https://tools.nakanosec.com/csrf/
 
 </details>
