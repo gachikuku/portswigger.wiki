@@ -110,5 +110,11 @@
             .o
         )
         ```
+    2. Another way
+        ```python
+        import codecs
+
+        f = lambda u: (b'%25' + codecs.encode(u.encode('ASCII'), 'hex')).decode('ASCII')
+        ```
 
 </details>
