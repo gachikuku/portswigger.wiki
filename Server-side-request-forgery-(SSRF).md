@@ -90,3 +90,25 @@
     > `ips.txt` is a custom wordlist for ip addresses.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/ssrf/lab-ssrf-with-blacklist-filter):<br>SSRF with blacklist-based input filter
+
+</summary>
+
+- Solution
+
+    1. Double url encoding is same as base16 encoding
+        ```python
+        from chepy import Chepy
+
+        result = (
+            Chepy("%a")
+            .to_base16()
+            .o
+        )
+        ```
+
+</details>
