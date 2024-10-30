@@ -38,3 +38,8 @@ Firefox plugins
 - Foxyproxy (remember to turn no proxy in the firefox settings and set it up in HTTP no HTTPS!)
 
 
+Commands:
+- 
+    ```sh
+    cat request.txt | socat - openssl:www.bugbountytraining.com:443,commonname=www.bugbountytraining.com > test.html && open -a Firefox test.html
+    ```
