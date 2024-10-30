@@ -1,7 +1,7 @@
 <details>
 <summary>
 
-### Apprentice lab: [Basic SSRF against the local server](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost)
+### Apprentice lab: [lab](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-localhost):<br>Basic SSRF against the local server
 
 </summary>
 
@@ -21,7 +21,7 @@
 <details>
 <summary>
 
-### Apprentice lab: [Basic SSRF against another back-end system](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-backend-system)
+### Apprentice lab: [lab](https://portswigger.net/web-security/ssrf/lab-basic-ssrf-against-backend-system):<br>Basic SSRF against another back-end system
 
 </summary>
     
@@ -100,7 +100,9 @@
 
 - Solution
 
-    1. Double url encoding is same as base16 encoding
+    1. Check an item and for stock.
+    2. Change stock to 127.0.0.1, it's blocked but 127.1 its not
+    3. /admin it's blocked but using double url encoding %2561dmin it's not blocked.
         ```python
         from chepy import Chepy
 
@@ -110,11 +112,9 @@
             .o
         )
         ```
-    2. Another way
-        ```python
-        import codecs
+    4. Delete carlos
 
-        f = lambda u: (b'%25' + codecs.encode(u.encode('ASCII'), 'hex')).decode('ASCII')
-        ```
+> NOTE<br>
+> Double url encoding is same as base16 encoding
 
 </details>
