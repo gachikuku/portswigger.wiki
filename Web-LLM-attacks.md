@@ -1,9 +1,7 @@
-## APPRENTICE
-
 <details>
 <summary>
 
-### Lab: [Exploiting LLM APIs with excessive agency](https://portswigger.net/web-security/llm-attacks/lab-exploiting-llm-apis-with-excessive-agency)
+### Apprentice [lab](https://portswigger.net/web-security/llm-attacks/lab-exploiting-llm-apis-with-excessive-agency):<br>Exploiting LLM APIs with excessive agency
 
 </summary>
 
@@ -171,16 +169,16 @@
     ```
 </details>
 
-## PRACTITIONER
-
 <details>
 <summary>
 
-### Lab: [Exploiting vulnerabilities in LLM APIs](https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis)
-
+### Practitioner [lab](https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis):<br>Exploiting vulnerabilities in LLM APIs
 </summary>
 
 ***This lab contains an OS [command injection](https://portswigger.net/web-security/os-command-injection) 
 vulnerability that can be exploited via its 
 <br>APIs. You can call these APIs via the LLM. To solve the lab, delete the morale.txt file<br>from Carlos' home directory.***
+
+
+
 </details>
