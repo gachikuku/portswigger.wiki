@@ -180,5 +180,13 @@ vulnerability that can be exploited via its
 <br>APIs. You can call these APIs via the LLM. To solve the lab, delete the morale.txt file<br>from Carlos' home directory.***
 
 
+- Solution
+
+    1. RCE is achieved through the *subscribe_newsletter* function.
+    2. Trying whoami;user@email.com or user@email.com;whoami does not work.
+    3. Trying $(whoami)user@email.com also does not work.
+    4. Trying $(whoami)@email.com works. 
+    5. Doing $(pwd)@email.com reveals carlos's directory and doing a simple `rm` solves the lab.
+
 
 </details>
