@@ -101,3 +101,21 @@
     4. Deliver payload to victim.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/csrf/bypassing-token-validation/lab-token-not-tied-to-user-session):<br>CSRF where token is not tied to user session
+
+</summary>
+
+- Solution
+
+    1. Log in as `carlos:montoya`.
+    2. **I**ntercept on, and press `change-email` with a random email as input.
+    3. Copy the generated *csrf* from carlos and **X** kill the flow.
+    4. Log out of `calors:montoya` and log in as `wiener:peter`.
+    5. Export **x4** the raw http request to a file and generate a csrf POC, with the one obtained from `carlos:montoya`.
+    6. Store and deliver exploit to victim. Lab is solved suggesting that the csrf token is not tied to the user session.
+
+</details>
