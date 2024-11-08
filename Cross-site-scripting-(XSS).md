@@ -1,4 +1,4 @@
-## reflected
+## [reflected](https://portswigger.net/web-security/cross-site-scripting/reflected)
 
 <details>
 <summary>
@@ -22,7 +22,7 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
 
 </details>
 
-## stored
+## [stored](https://portswigger.net/web-security/cross-site-scripting/stored)
 
 <details>
 <summary>
@@ -47,7 +47,7 @@ viewed.***
 
 </details>
 
-## [dom-based](https://portswigger.net/web-security/cross-site-scripting/dom-based#exploiting-dom-xss-with-different-sources-and-sinks)
+## [dom-based](https://portswigger.net/web-security/cross-site-scripting/dom-based)
 
 <details>
 <summary>
