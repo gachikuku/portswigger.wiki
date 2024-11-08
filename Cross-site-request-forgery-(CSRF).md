@@ -85,3 +85,19 @@
     Note: make sure you play with the email addresses in the lab because sometimes the payload doesn't work if it's your own or vice versa.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/csrf/bypassing-token-validation/lab-token-validation-depends-on-token-being-present):<br>CSRF where token validation depends on token being present
+
+</summary>
+
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Delete the csrf token and test if request valid.
+    3. Go to online csrf poc site and make adjustments and correct any mistakes. Usually incorrect url, %40 has to be @ and auto-submit script.
+    4. Deliver payload to victim.
+
+</details>
