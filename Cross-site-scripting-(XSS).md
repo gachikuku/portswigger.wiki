@@ -3,7 +3,7 @@
 <details>
 <summary>
 
-### Apprentice lab:<br> [Reflected XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded)
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/reflected/lab-html-context-nothing-encoded):<br>Reflected XSS into HTML context with nothing encoded
 
 </summary>
 
@@ -27,7 +27,7 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
 <details>
 <summary>
 
-### Apprentice lab:<br> [Stored XSS into HTML context with nothing encoded](https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded)
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/stored/lab-html-context-nothing-encoded):<br>Stored XSS into HTML context with nothing encoded
 
 </summary>
 
@@ -52,7 +52,7 @@ viewed.***
 <details>
 <summary>
 
-### Apprentice lab:<br> [DOM XSS in `document.write` sink using source `location.search`](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink)
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink):<br>DOM XSS in `document.write` sink using source `location.search`
 
 </summary>
 
@@ -111,7 +111,7 @@ viewed.***
 <details>
 <summary>
 
-### Practitioner lab:<br> [DOM XSS in `document.write` sink using source `location.search` inside a select element](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element)
+### Practitioner [lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-document-write-sink-inside-select-element):<br>DOM XSS in `document.write` sink using source `location.search` inside a select element
 
 </summary>
 
@@ -150,7 +150,7 @@ viewed.***
 <details>
 <summary>
 
-### Apprentice lab:<br> [DOM XSS in `innerHTML` sink using source `location.search`](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-innerhtml-sink)
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-innerhtml-sink):<br>DOM XSS in `innerHTML` sink using source `location.search`
 
 </summary>
 
@@ -179,7 +179,7 @@ viewed.***
 <details>
 <summary>
 
-### Apprentice lab:<br> [DOM XSS in jQuery anchor `href` attribute sink using `location.search` source](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink)
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-href-attribute-sink):<br>DOM XSS in jQuery anchor `href` attribute sink using `location.search` source
 
 </summary>
 
@@ -210,7 +210,7 @@ viewed.***
 <details>
 <summary>
 
-### Apprentice lab:<br> [DOM XSS in jQuery selector sink using a hashchange event](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-selector-hash-change-event)
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-jquery-selector-hash-change-event):<br>DOM XSS in jQuery selector sink using a hashchange event
 
 </summary>
 
