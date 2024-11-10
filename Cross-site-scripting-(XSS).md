@@ -60,6 +60,12 @@ viewed.***
 
 - Solution
 
+    1. Do a random search i.e. `test123`.
+    2. (Firefox) Open Inspect Element with `⌘ ⌥ C` and use search with `⌘ F`
+    3. Craft XSS payload, based on js script.
+
+- Solution (second way)
+
     1. Do a random search query.
     2. Open Firefox's *Debugger* `⌘ ⌥ Z` and use search [`⌘ ⇧ F`](https://firefox-source-docs.mozilla.org/devtools-user/keyboard_shortcuts/index.html#debugger).
     3. Search for `location.search`. Observe the vulnerable code snippet.
