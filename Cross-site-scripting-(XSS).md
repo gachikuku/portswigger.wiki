@@ -61,7 +61,7 @@ viewed.***
 - Solution
 
     1. Do a random search i.e. `test123`.
-    2. (Firefox) Open Inspect Element with `⌘ ⌥ C` and use search with `⌘ F`
+    2. (Firefox) open inspector with `⌘ ⌥ C` and use search with `⌘ F`
     3. Craft XSS payload, based on js script.
 
 - Solution (second way)
