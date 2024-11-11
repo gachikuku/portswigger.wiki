@@ -45,6 +45,13 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
         ```javascript
         "onmouseover="alert(1)
         ```
+    5. Payload works because:
+        ```html
+        <form action=/ method=GET>
+            <input type=text placeholder='Search the blog...' name=search value=""onmouseover="alert(1)">
+            <button type=submit class=button>Search</button>
+        </form>
+        ```
 
 </details>
 
