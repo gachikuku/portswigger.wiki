@@ -22,6 +22,32 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
 
 </details>
 
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-attribute-angle-brackets-html-encoded):<br>Reflected XSS into attribute with angle brackets HTML-encoded
+
+</summary>
+
+- Solution
+
+    1. Use the search bar and type a alphanumeric value, i.e. `test123`.
+    2. Use inspector with `⌘ ⌥ C` and search with `⌘ F` for `test123`.
+    3. Analyse the code that `test123` is found in.
+        ```html
+        <form action=/ method=GET>
+            <input type=text placeholder='Search the blog...' name=search value="test123">
+            <button type=submit class=button>Search</button>
+        </form>
+        ```
+        Notice *test123* is enclosed inside parenthesis.
+    4. Craft an XSS payload to escape parenthesis. Payload:
+        ```javascript
+        "onmouseover="alert(1)
+        ```
+
+</details>
+
 ## [stored](https://portswigger.net/web-security/cross-site-scripting/stored)
 
 <details>
