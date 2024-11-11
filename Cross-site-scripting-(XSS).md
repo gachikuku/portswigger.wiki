@@ -31,8 +31,8 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
 
 - Solution
 
-    1. Use the search bar and type a alphanumeric value, i.e. `test123`.
-    2. Use inspector with `⌘ ⌥ C` and search with `⌘ F` for `test123`.
+    1. Use the search bar and type an alphanumeric value, i.e. `test123`.
+    2. Use Firefox's inspector with `⌘ ⌥ C` and search with `⌘ F` for `test123`.
     3. Analyse the code that `test123` is found in.
         ```html
         <form action=/ method=GET>
