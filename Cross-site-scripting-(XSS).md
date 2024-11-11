@@ -41,7 +41,7 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
         </form>
         ```
         Notice *test123* is enclosed inside parenthesis.
-    4. Craft an XSS payload to escape parenthesis. Payload:
+    4. Craft an XSS payload to escape parenthesis. Payload example:
         ```javascript
         "onmouseover="alert(1)
         ```
