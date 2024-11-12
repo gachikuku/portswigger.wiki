@@ -80,6 +80,31 @@ viewed.***
 
 </details>
 
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-href-attribute-double-quotes-html-encoded):<br>Stored XSS into anchor href attribute with double quotes HTML-encoded
+
+</summary>
+
+- Solution
+    
+    1. Use placeholder values to find out how the input data is handledl
+    2. Use Firefox's inspector with `⌘ ⌥ C` and search with `⌘ F` for the placeholder values.
+    3. Identify a vulnerable code snippet.
+        ```html
+        <section class="comment">
+            <p>
+                <img src="/resources/images/avatarDefault.svg" class="avatar">                            <a id="author" href="website">name</a> | 12 November 2024
+            </p>
+            <p>comment</p>
+            <p></p>
+        </section>
+        ```
+    4. Replace *"website"* with *javascript:alert(1)*. This will store an XSS inside the link *name*.
+
+</details>
+
 ## [dom-based](https://portswigger.net/web-security/cross-site-scripting/dom-based)
 
 <details>
