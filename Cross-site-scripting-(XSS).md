@@ -95,7 +95,7 @@ viewed.***
         ```html
         <section class="comment">
             <p>
-                <img src="/resources/images/avatarDefault.svg" class="avatar">                            <a id="author" href="website">name</a> | 12 November 2024
+                <img src="/resources/images/avatarDefault.svg" class="avatar"> <a id="author" href="website">name</a> | 12 November 2024
             </p>
             <p>comment</p>
             <p></p>
