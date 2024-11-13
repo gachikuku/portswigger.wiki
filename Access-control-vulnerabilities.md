@@ -212,7 +212,7 @@ To solve the lab, access the admin panel and delete the user `carlos`.***
 
 - Solution
 
-    1. Read up on [OWASP for *Testing for Bypassing Authorization Schema*](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema) 
+    1. Read up on [OWASP for *Testing for Bypassing Authorization Schema*](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema#testing-for-special-request-header-handling) 
     2. Common mistake is when error `missing username` is found the attacker is adding the query to data INSTEAD on the URL.
 
 </details>
