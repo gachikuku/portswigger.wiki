@@ -210,4 +210,9 @@ Solve the lab by finding the password for the user `carlos`, and logging into th
 ***This website has an unauthenticated admin panel at `/admin`, but a front-end system has been configured to block external access to that path. However, the back-end application is built on a framework that supports the `X-Original-URL` header.<br>
 To solve the lab, access the admin panel and delete the user `carlos`.***
 
+- Solution
+
+    1. Read up on [OWASP for *Testing for Bypassing Authorization Schema*](https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema) 
+    2. Common mistake is when error `missing username` is found the attacker is adding the query to data INSTEAD on the URL.
+
 </details>
