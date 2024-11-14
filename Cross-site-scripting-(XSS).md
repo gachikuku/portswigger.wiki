@@ -55,6 +55,21 @@ So by encapsulating `alert(1)` within script tags we pass the lab.
 
 </details>
 
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-javascript-string-angle-brackets-html-encoded):<br>Reflected XSS into a JavaScript string with angle brackets HTML encoded
+
+</summary>
+
+- Solution
+
+    1. Test with `test1234`.
+    2. Open developer tool to view script.
+    3. [z3nsh3ll](https://youtu.be/eIHGNgibcjA?t=200)'s explanation for crafting an XSS payload.
+
+</details>
+
 ## [stored](https://portswigger.net/web-security/cross-site-scripting/stored)
 
 <details>
