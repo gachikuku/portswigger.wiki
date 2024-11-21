@@ -16,3 +16,19 @@
     5. Go to shop cart and click on *Place order*.
     
 </details>
+
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-high-level):<br>High-level logic vulnerability
+
+</summary>
+
+- Solution
+
+    1. Log in `wiener:peter`.
+    2. Add stuff to cart.
+    3. Modify `POST` request and change parameter `quantity` to something else.
+    4. Refresh page and notice it's reflected to the website, indicating that price can be controlled.
+
+</details>
