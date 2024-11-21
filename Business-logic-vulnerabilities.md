@@ -32,3 +32,19 @@
     4. Refresh page and notice it's reflected to the website, indicating that price can be controlled.
 
 </details>
+
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-inconsistent-security-controls):<br>Inconsistent security controls
+
+</summary>
+
+- Solutiion
+
+    1. Register.
+    2. Change email to required usergroup *@dontwannacry.com*.
+    3. Access `/admin`.
+    4. Delete carlito.
+
+</details>
