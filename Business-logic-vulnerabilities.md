@@ -48,3 +48,19 @@
     4. Delete carlito.
 
 </details>
+
+<details>
+<summary>
+
+### Apprentice [lab](https://portswigger.net/web-security/logic-flaws/examples/lab-logic-flaws-flawed-enforcement-of-business-rules):<br>Flawed enforcement of business rules
+
+</summary>
+
+- Solution
+
+    1. Log in as `wiener:peter`.
+    2. Add to cart the hax0r jacket.
+    3. Apply a coupon, then apply a different one, alternating.
+    4. boom.
+
+</details>
