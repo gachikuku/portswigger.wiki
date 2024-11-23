@@ -62,5 +62,5 @@
 
 </details>
 
-[!Note]
+> [!NOTE]
 > Always use Chromium from Clickjacking labs!
