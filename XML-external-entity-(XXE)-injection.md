@@ -24,3 +24,24 @@
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-interaction):<br>Blind XXE with out-of-band interaction (Pro)
+
+</summary>
+
+******
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/xxe/blind/lab-xxe-with-out-of-band-interaction-using-parameter-entities):<br>Blind XXE with out-of-band interaction via XML parameter entities (Pro)
+
+</summary>
+
+******
+
+</details>

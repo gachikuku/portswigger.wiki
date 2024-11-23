@@ -129,3 +129,16 @@
 - Solution visit [this](https://portswigger.net/web-security/learning-paths/ssrf-attacks/ssrf-attacks-circumventing-defenses/ssrf/lab-ssrf-filter-bypass-via-open-redirection#)
 
 </details>
+
+## blind
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/ssrf/blind/lab-out-of-band-detection):<br>Blind SSRF with out-of-band detection (Pro)
+
+</summary>
+
+******
+
+</details>

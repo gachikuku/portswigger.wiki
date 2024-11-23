@@ -216,5 +216,27 @@ To solve the lab, perform a [SQL injection UNION](https://portswigger.net/web-se
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/sql-injection/blind/lab-out-of-band):<br>Blind SQL injection with out-of-band interaction (Pro)
+
+</summary>
+
+******
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/sql-injection/blind/lab-out-of-band-data-exfiltration):<br>Blind SQL injection with out-of-band data exfiltration (Pro)
+
+</summary>
+
+******
+
+</details>
+
 > [!TIP]
 > When crafting payloads, portswigger's [cheat sheet](https://portswigger.net/web-security/sql-injection/cheat-sheet) can be used as reference.

@@ -18,3 +18,25 @@ To solve the lab, execute the whoami command to determine the name of the curren
 > Simply setting the parameter to the command does not work.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band):<br>Blind OS command injection with out-of-band interaction (Pro)
+
+</summary>
+
+******
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/os-command-injection/lab-blind-out-of-band-data-exfiltration):<br>Blind OS command injection with out-of-band data exfiltration (Pro)
+
+</summary>
+
+******
+
+</details>
