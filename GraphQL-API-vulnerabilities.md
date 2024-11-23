@@ -13,8 +13,8 @@
     4. Paste the response from the full introspection query into a [GraphQL Visualizer](http://nathanrandal.com/graphql-visualizer/).
     5. Notice there is a field `postPassword`.
     6. Add a `postPassword` field in the GraphQL query, notice the response will show the `"postPassword":null`.
-    7. Fuzz for post `id`.
-        ffuf -request request.txt -w range.txt -fr "null"
+    7. Fuzz for post `id`.<br>
+        `ffuf -request request.txt -w range.txt -fr "null"`<br>
         request.txt
         ```
         POST https://uuid.web-security-academy.net/graphql/v1 HTTP/2.0
