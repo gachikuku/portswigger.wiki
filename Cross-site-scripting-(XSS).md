@@ -120,6 +120,17 @@ viewed.***
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/cross-site-scripting/exploiting/lab-capturing-passwords):<br>Exploiting cross-site scripting to capture passwords (Pro optional)
+
+</summary>
+
+******
+
+</details>
+
 ## [dom-based](https://portswigger.net/web-security/cross-site-scripting/dom-based)
 
 <details>
