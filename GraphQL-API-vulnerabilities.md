@@ -15,7 +15,7 @@
     6. Add a `postPassword` field in the GraphQL query, notice the response will show the `"postPassword":null`.
     7. Fuzz for post `id`.<br>
         `ffuf -request request.txt -w range.txt -fr "null"`<br>
-        request.txt
+        *request.txt*
         ```
         POST https://uuid.web-security-academy.net/graphql/v1 HTTP/2.0
         user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:132.0) Gecko/20100101 Firefox/132.0
