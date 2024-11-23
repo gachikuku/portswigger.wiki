@@ -32,6 +32,17 @@
     5. Lab is solved.
 
 > NOTE:<br>
-> Burp swithces protocols automatically.
+> Burp switches protocols automatically.
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/oauth/openid/lab-oauth-ssrf-via-openid-dynamic-client-registration):<br>SSRF via OpenID dynamic client registration (Pro)
+
+</summary>
+
+******
 
 </details>

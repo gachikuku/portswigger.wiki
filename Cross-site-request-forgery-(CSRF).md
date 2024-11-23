@@ -119,3 +119,14 @@
     6. Store and deliver exploit to victim. Lab is solved suggesting that the csrf token is not tied to the user session.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/csrf/bypassing-samesite-restrictions/lab-samesite-strict-bypass-via-sibling-domain):<br>SameSite Strict bypass via sibling domain (Pro)
+
+</summary>
+
+******
+
+</details>

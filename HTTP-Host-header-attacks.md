@@ -37,3 +37,25 @@ You can log in to your own account using the following credentials: `wiener:pete
     5. Login as `carlos`.
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-routing-based-ssrf):<br>Routing-based SSRF (Pro)
+
+</summary>
+
+******
+
+</details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/host-header/exploiting/lab-host-header-ssrf-via-flawed-request-parsing):<br>SSRF via flawed request parsing (Pro)
+
+</summary>
+
+******
+
+</details>
