@@ -403,17 +403,16 @@ viewed.***
         if (this.readyState == 4 && this.status == 200){
             console.log(this.response);
 
-            //let myObj = this.reponse;
-
-            //Correct way without using eval.
-            //let myObj = JSON.parse(this.reponse);
-
             // Check type of data.
             //console.log(typeof this.reponse);
+
+            //Correct way without using eval. Without JSON parse data will be JSON not string.
+            //let myObj = JSON.parse(this.reponse);
 
             //VULNERABILITY eval
             eval('let myObj = ' + this.reponse);
 
+            // Render data to the DOM
             //document.getElementById('page').innerText = myObj.information;
         }
     }
