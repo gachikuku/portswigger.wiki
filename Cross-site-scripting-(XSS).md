@@ -385,18 +385,3 @@ viewed.***
 ******
 
 </details>
-
-## Scripts
-
-- Fetch vulnerable code found inbetween *script* tags.<br>
-  Limitations: Does not work on parameters or input fields.<br>
-  Usage: `fetch.sh https://uuid.web-security-academy.net/`
-    ```sh
-    #!/bin/bash
-    domains=$(echo "$1" | hakrawler | sort -u)
-    for domain in $domains
-    do
-        echo "$domain"
-        curl -s "$domain" | sed -n '/<script>/,/<\/script>/p'
-    done
-    ```
