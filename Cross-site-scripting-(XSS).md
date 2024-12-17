@@ -340,7 +340,7 @@ viewed.***
         ```js
         {{$eval.constructor('alert()')()}}
         ```
-    4. [z3nsh3ll's explaination](https://youtu.be/QpQp2JLn6JA?t=726) for the payload.
+    4. [z3nsh3ll's explaination](https://youtu.be/QpQp2JLn6JA?t=245) for the payload.
     5. angular.html for experimentation.
         ```html
         <!DOCTYPE html>
