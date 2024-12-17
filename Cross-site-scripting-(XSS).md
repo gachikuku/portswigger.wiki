@@ -390,7 +390,7 @@ viewed.***
     2. Checking reponses under network tab study the response from `searchResults.js` and notice an `eval`.
     3. See why [`eval`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable.
     4. The input `test123` is also reflected as JSON in the `search-results` query.
-    5. Craft XSS payload by:
+    5. Craft an XSS payload by:
         1. Adding a double quote: `test123"`. Notice `\` is added automatically.
         2. Append javascript: `test123\"-alert(1)`.
         3. Add a squarly bracket and comment every out: `test123\"-alert(1)}//`
