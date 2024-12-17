@@ -336,7 +336,7 @@ viewed.***
 
     1. Look at the source, notice within the head tags there is a CDN for AngularJS.
     2. Test for `{{1+1}}` in search bar.
-    3. Since there is 2 in the search call then we could investigate furhter and paste the payload.
+    3. Since there is 2 in the search call then we could investigate further and paste the payload.
         ```js
         {{$eval.constructor('alert()')()}}
         ```
@@ -387,13 +387,14 @@ viewed.***
 - Solution
 
     1. In the search input type `test123`.
-    2. Checking reponses under network tab study the response from `searchResults.js` and notice an `eval`.
+    2. Checking responses under network tab study the response from `searchResults.js` and notice an `eval`.
     3. See why [`eval`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/eval) is vulnerable.
     4. The input `test123` is also reflected as JSON in the `search-results` query.
     5. Craft an XSS payload by:
         1. Adding a double quote: `test123"`. Notice `\` is added automatically.
-        2. Append javascript: `test123\"-alert(1)`.
-        3. Add a squarly bracket and comment every out: `test123\"-alert(1)}//`
+        2. Append JavaScript: `test123\"-alert(1)`.
+        3. Add a curly bracket and comment every out: `test123\"-alert(1)}//`
+    6. Paste `test123\"-alert(1)}//` in the search input of the website, achieving a reflected DOM XSS.
 
 - Experimentation (lab recreation)
 
