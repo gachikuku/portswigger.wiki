@@ -167,34 +167,34 @@ viewed.***
         /?search="><script>alert(1)</script>
         ```
 
-> NOTE:<br>
-> Use below for experimentation.
->   ```html
->   <!DOCTYPE html>
->   <html lang="en">
->       <head>
->           <meta charset="UTF-8">
->           <meta name="viewport" content="width=device-width, initial-scale=1.0">
->           <title>Search Tracker</title>
->       </head>
->       <body>
->           <form id="search-form" action="" method="get">
->               <input type="text" name="search" placeholder="Enter search query" required>
->               <button type="submit">Search</button>
->           </form>
->           <div id="message"></div>
->           <script>
->           function trackSearch(query) {
->               document.write('<img src="/resources/images/tracker.gif?searchTerms='+query+'">');
->           }
->           var query = (new URLSearchParams(window.location.search)).get('search');
->           if(query) {
->               trackSearch(query);
->           }
->           </script>
->       </body>
->   </html>
->   ```
+- Experimentation
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Search Tracker</title>
+    </head>
+    <body>
+        <form id="search-form" action="" method="get">
+            <input type="text" name="search" placeholder="Enter search query" required>
+            <button type="submit">Search</button>
+        </form>
+        <div id="message"></div>
+        <script>
+        function trackSearch(query) {
+            document.write('<img src="/resources/images/tracker.gif?searchTerms='+query+'">');
+        }
+        var query = (new URLSearchParams(window.location.search)).get('search');
+        if(query) {
+            trackSearch(query);
+        }
+        </script>
+    </body>
+</html>
+```
 
 </details>
 
@@ -341,7 +341,10 @@ viewed.***
         {{$eval.constructor('alert()')()}}
         ```
     4. [z3nsh3ll's explaination](https://youtu.be/QpQp2JLn6JA?t=245) for the payload.
-    5. angular.html for experimentation.
+
+- Experimentation
+
+    1. angular.html.
         ```html
         <!DOCTYPE html>
         <html>
@@ -366,7 +369,8 @@ viewed.***
         
         </html>
         ```
-    6. Check out methods for calling the function constructor.
+
+    2. Check out methods for calling the function constructor.
         ```js
         let scope = angular.element(document.getElementById('test')).scope();
         ```
