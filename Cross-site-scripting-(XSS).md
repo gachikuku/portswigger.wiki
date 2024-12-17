@@ -425,7 +425,7 @@ viewed.***
             eval('let myObj = ' + this.reponse);
 
             // Render data to the DOM
-            //document.getElementById('page').innerText = myObj.information;
+            document.getElementById('page').innerText = myObj.information;
         }
     }
 
