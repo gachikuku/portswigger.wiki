@@ -377,6 +377,68 @@ viewed.***
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-dom-xss-reflected):<br>Reflected DOM XSS
+
+</summary>
+
+- Experimentation (lab recreation)
+
+    1. index.html
+    ```html
+    <!DOCTYPE html>
+    <html>
+        <body>
+            <h1> eval </h1>
+            <p id="page"></p>
+        </body>
+    <script>
+
+    var xmlhttp = new XMLHttpRequest();
+    var url = 'http://localhost:8000/data.json';
+
+    xmlhttp.onreadystatechange = function(){
+        if (this.readyState == 4 && this.status == 200){
+            console.log(this.response);
+
+            //let myObj = this.reponse;
+
+            //Correct way without using eval.
+            //let myObj = JSON.parse(this.reponse);
+
+            // Check type of data.
+            //console.log(typeof this.reponse);
+
+            //VULNERABILITY eval
+            eval('let myObj = ' + this.reponse);
+
+            //document.getElementById('page').innerText = myObj.information;
+        }
+    }
+
+    xmlhttp.open('GET', url, true);
+    xmlhttp.send();
+
+    </script>
+    </html>
+    ```
+
+    2. data.json
+    ```json
+    {
+        "information" : "test123"
+    }
+    ```
+
+    3. Run everything using
+    ```sh
+    php -S localhost:8000
+    ```
+
+</details>
+
 ## [content-security-policy](https://portswigger.net/web-security/cross-site-scripting/content-security-policy)
 
 <details>
