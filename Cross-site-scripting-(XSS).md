@@ -341,7 +341,7 @@ viewed.***
         {{$eval.constructor('alert()')()}}
         ```
     4. [z3nsh3ll's explaination](https://youtu.be/QpQp2JLn6JA?t=726) for the payload.
-    5. angular.html
+    5. angular.html for experimentation.
         ```html
         <!DOCTYPE html>
         <html>
@@ -365,6 +365,10 @@ viewed.***
         </script>
         
         </html>
+        ```
+    6. Check out methods for calling the function constructor.
+        ```js
+        let scope = angular.element(document.getElementById('test')).scope();
         ```
 
 </details>
