@@ -9,12 +9,9 @@ Tomnomnom's one liner for github repo secrets:
 IRC > (discord) channels:
 - https://www.ircdriven.com
 - https://www.irchelp.org/
-- https://github.com/sm00th/bitlbee-discord/
-- https://www.hackint.org/faq
-- https://old.reddit.com/r/onions/comments/11b0dmm/irc_solid_server_multiple_hidden_services_been_up/
-- https://github.com/progval/matrix2051/tree/pantalaimon
     "f_  If you want to install it on your VPS be sure to not open ports M51 listens to to the public"
     "f_  M51 is not multiuser                                                                        "
+- Reference: https://blog.x-e.ro/irc_reference
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
