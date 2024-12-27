@@ -12,6 +12,7 @@ IRC > (discord) channels:
     "f_  If you want to install it on your VPS be sure to not open ports M51 listens to to the public"
     "f_  M51 is not multiuser                                                                        "
 - Reference: https://blog.x-e.ro/irc_reference
+- Check that out https://static.pwn.college/modules/intro/phisher-hackback.txt
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
