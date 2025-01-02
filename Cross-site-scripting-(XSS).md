@@ -450,6 +450,21 @@ viewed.***
 
 </details>
 
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/cross-site-scripting/dom-based/lab-dom-xss-stored):<br>Stored DOM XSS
+
+</summary>
+
+- Solution
+
+    1. Post a normal comment.
+    2. Inspect the request made
+    3. `:set filetype=javascript`
+
+</details>
+
 ## [content-security-policy](https://portswigger.net/web-security/cross-site-scripting/content-security-policy)
 
 <details>
