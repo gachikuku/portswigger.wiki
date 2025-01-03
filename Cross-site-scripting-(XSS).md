@@ -467,7 +467,7 @@ viewed.***
             return html.replace('<', '&lt;').replace('>', '&gt;');
         }
         ```
-    4. It might look because it attempts to encode angle brackets but it's not, because *["only the first occurrence will be replaced"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace)*.
+    4. It might look secure, because it attempts to encode angle brackets. It's not, because *["only the first occurrence will be replaced"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace)*.
     5. After trying `<h1><h1>asdf1234<h1/><h1/>` and observing that it works, an XSS can be crafted.
     6. XSS
         ```html
