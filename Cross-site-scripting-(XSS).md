@@ -468,7 +468,7 @@ viewed.***
         }
         ```
     4. It might look because it attempts to encode angle brackets but it's not, because *["only the first occurrence will be replaced"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace)*.
-    5. After trying `<h1><h1><h1/><h1/>` and observing that it works, an XSS can be crafted.
+    5. After trying `<h1><h1>asdf1234<h1/><h1/>` and observing that it works, an XSS can be crafted.
     6. XSS
         ```html
         <h1><img src="0" onerror="alert(document.domain)">meow</img></h1>
