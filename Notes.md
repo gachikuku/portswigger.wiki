@@ -14,6 +14,7 @@ IRC > (discord) channels:
 - Reference: https://blog.x-e.ro/irc_reference
 - Check that out https://static.pwn.college/modules/intro/phisher-hackback.txt
 - bitreich training gym! ssh://training-center@bitreich.org
+- There is an attack in irc.supernets.org #5000 Joined too many channels? buffer overflow
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
