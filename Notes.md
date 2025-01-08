@@ -15,6 +15,9 @@ IRC > (discord) channels:
 - Check that out https://static.pwn.college/modules/intro/phisher-hackback.txt
 - bitreich training gym! ssh://training-center@bitreich.org
 - There is an attack in irc.supernets.org #5000 Joined too many channels? buffer overflow
+- obtaining cert using libressl
+    `openssl s_client -connect irc.Prison.NET:6697  -showcerts </dev/null | openssl x509 -fingerprint -sha512 -noout`
+- For efnet you have to hack your way in, via ban evasion.
 
 mitmproxy > (burp, zap, caido) imo
 - `set modify_headers /X/meow` (set X:meow header to any request)
