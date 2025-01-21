@@ -5,7 +5,7 @@
 
 </summary>
 
-- Temporary solution (hopefully *sigh*)
+- Temporary solution (hopefully \*sigh\*)
 
     See [discusion](https://github.com/mitmproxy/mitmproxy/discussions/7462)
 
