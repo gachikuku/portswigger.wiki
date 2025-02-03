@@ -35,3 +35,6 @@ Advanced topics:
 * [[JWT]]
 * [[Prototype pollution]]
 * [[Essential skills]]
+
+N/A:
+* [[Notes]]
