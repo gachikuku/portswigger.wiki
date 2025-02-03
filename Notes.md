@@ -7,19 +7,9 @@ Tomnomnom's one liner for github repo secrets:
     ```
 
 IRC > (discord) channels:
-- https://www.ircdriven.com
-- https://www.irchelp.org/
-    "f_  If you want to install it on your VPS be sure to not open ports M51 listens to to the public"
-    "f_  M51 is not multiuser                                                                        "
-- Reference: https://blog.x-e.ro/irc_reference
-- Check that out https://static.pwn.college/modules/intro/phisher-hackback.txt
-- bitreich training gym! ssh://training-center@bitreich.org
-- There is an attack in irc.supernets.org #5000 Joined too many channels? buffer overflow
-- obtaining cert using libressl
-    `openssl s_client -connect irc.Prison.NET:6697  -showcerts </dev/null | openssl x509 -fingerprint -sha512 -noout`
 - For efnet you have to hack your way in, via ban evasion.
 
-mitmproxy > (burp, zap, caido) imo
+mitmproxy
 - `set modify_headers /X/meow` (set X:meow header to any request)
 - ~u .* & ~q (intercept all requests and not responses)
 - https://quickref.me/mitmproxy.html
@@ -86,5 +76,3 @@ Collaborator labs<br>`find . -type f -exec grep -H --colour=always '(Pro)' {} ';
 
 Apple's annoying certificate pinning:
 - https://github.com/nabla-c0d3/ssl-kill-switch2?tab=readme-ov-file
-
-meow
