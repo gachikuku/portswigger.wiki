@@ -40,3 +40,23 @@
         ```
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab]()https://portswigger.net/web-security/server-side-template-injection/exploiting/lab-server-side-template-injection-using-documentation:<br>Server-side template injection using documentation
+
+</summary>
+
+- Solution
+
+    1. Log in with credentials.
+    2. Modify a post.
+    3. Generate an error, and take note of the framework used (this is case "freemarker").
+    4. use [HackTricks for freemarker](https://book.hacktricks.wiki/en/pentesting-web/ssti-server-side-template-injection/index.html#freemarker-java) to craft a payload.
+    5. payload
+        ```
+        <#assign ex = "freemarker.template.utility.Execute"?new()>${ ex("ls")}
+        ```
+
+</details>
