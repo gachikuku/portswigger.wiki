@@ -8,6 +8,7 @@ Tomnomnom's one liner for github repo secrets:
 
 IRC > (discord) channels:
 - For efnet you have to hack your way in, via ban evasion.
+- Web irc! https://hashcss.com/rules/
 
 mitmproxy
 - `set modify_headers /X/meow` (set X:meow header to any request)
