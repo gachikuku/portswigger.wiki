@@ -14,6 +14,7 @@ Server-side topics:
 * [[XML external entity (XXE) injection]]
 * [[NoSQL injection]]
 * [[API testing]]
+* [[Web cache deception]]
 
 Client-side topics:
 * [[Cross-site scripting (XSS)]]
