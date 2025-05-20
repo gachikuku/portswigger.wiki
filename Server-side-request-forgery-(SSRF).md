@@ -142,3 +142,14 @@
 ******
 
 </details>
+
+<details>
+<summary>
+
+### Practitioner [lab](https://portswigger.net/web-security/ssrf/blind/lab-shellshock-exploitation):<br>Blind SSRF with Shellshock exploitation (Pro)
+
+</summary>
+
+******
+
+</details>
